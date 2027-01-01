@@ -1206,7 +1206,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | Ester | HʼEster | Est. 4:5 |
 | Mordokai | Mordekai | Est. 4:1 |
-| kuningatar | hơbia | Est. 4:14 |
+| kuningatar, prinsessa | hơbia | Est. 4:14, 2 Moos. 2:5 |
 | palatsi, kuninkaan talo | sang pơtao | Est. 4:2 |
 | juutalaiset (Esterin kirjassa) | ƀing Yudah | Est. 4:3 |
 | kirje, kuninkaan käsky | hră pơtă | Est. 4:8 |
@@ -3024,11 +3024,62 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kurkku | đŏk | Room. 3:13 |
 | käärmeen myrkky | ia bi̱h ala | Room. 3:13 |
 
+### Lasten kertomuksia: Mooses vauvana korissa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tämä vauva on kaunis | ană nge anai hiam | 2 Moos. 2:2 |
+| hän piilotti vauvan kolme kuukautta | ñu pơdŏp hĭ gơ̆ amăng klâo blan | 2 Moos. 2:2 |
+| isosisko katsoi kaukaa | amai ñu dŏ lăng mơ̆ng ataih | 2 Moos. 2:4 |
+| vauva itkee | ană nge anai hlak hia | 2 Moos. 2:6 |
+| saanko lähteä hakemaan jonkun? | dưi mơ̆ kâo nao hơduah? | 2 Moos. 2:7 |
+| hoida tätä lasta minulle, niin minä maksan sinulle | mă bĕ ană nge anai hăng rŏng ñu brơi kơ kâo, laih anŭn kâo či apăh ih | 2 Moos. 2:9 |
+| minä vedin hänet vedestä | kâo hơmâo ba đĭ laih ñu mơ̆ng ia | 2 Moos. 2:10 |
+| kätilö | mă ƀuai | 2 Moos. 1:17 |
+| Jumala kuuli heidän valituksensa | Ơi Adai hơmư̆ tơlơi pơkrao gơñu | 2 Moos. 2:24 |
+
+### Arki: Koti: arjen kysymyksiä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| miksi te tulitte tänään niin pian kotiin? | yua hơget ƀing gih wơ̆t glaĭ tañ đơi hrơi anai lĕ? | 2 Moos. 2:18 |
+| missä hän on? | pơpă pô anŭn lĕ? | 2 Moos. 2:20 |
+| kutsukaa hänet syömään | jak iâu bĕ gơ̆ mŭt huă ƀơ̆ng | 2 Moos. 2:20 |
+| olen vieras vieraassa maassa | kâo jing sa čô tuai amăng sa boh anih lŏn tuai | 2 Moos. 2:22 |
+| raskas työ | bruă kơtraŏ tơnap | 2 Moos. 1:14 |
+| mistä sinä olet kotoisin? | mơ̆ng pă Ih rai lĕ? | Joh. 19:9 |
+| minulla on jano | kâo mơhao ia | Joh. 19:28 |
+| hapan | mơsăm | Joh. 19:29 |
+| täti | neh | Joh. 19:25 |
+
+### Rukous: Ps. 24 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| maa ja kaikki, mitä siinä on, kuuluu Herralle | lŏn tơnah laih anŭn abih bang kơyâo pơtâo mơnơ̆ng mơnuă amăng anŭn jing lŏm kơ Yahweh | Ps. 24:1 |
+| kuka saa nousta Herran vuorelle? | hlơi hơmâo tơlơi dưi kiăng đĭ nao pơ Ziôn jing bŏl čư̆ Yahweh lĕ? | Ps. 24:3 |
+| ne, jotka etsivät Jumalaa | ƀing mơnuih hơduah sem Ơi Adai | Ps. 24:6 |
+| avatkaa portit, te porttien vartijat | pŏk prŏng phing phang bĕ, Ơ ƀing wai khul amăng ja̱ng hơi | Ps. 24:7 |
+| kunnian kuningas | pơtao ang yang prŏng | Ps. 24:7 |
+| kuka on kunnian kuningas? | hlơi jing pô Pơtao ang yang prŏng anai lĕ? | Ps. 24:8 |
+
+### Pääsiäinen: Joh. 19, Jeesus ristillä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| katso ihmistä | lăng bĕ mơnuih anai | Joh. 19:5 |
+| Jeesus kantoi itse ristinsä | Yêsu glăm kơyâo bơrơkal Ñu pô | Joh. 19:17 |
+| Jeesus Nasaretilainen, juutalaisten kuningas | Yêsu plei Nazaret, pơtao ƀing Yehudah | Joh. 19:19 |
+| äiti, tämä on poikasi | Ơ amĭ ăh, pô ding kơna anŭn jing kar hăng ană đah rơkơi ih | Joh. 19:26 |
+| pidä hänestä huolta kuin äidistäsi | răk wai bĕ pô anŭn jing kar hăng amĭ ih | Joh. 19:27 |
+| se on täytetty | abih bruă Kâo pơgiŏng hĭ laih | Joh. 19:30 |
+| hän painoi päänsä ja antoi henkensä | Ñu akŭp akŏ Ñu laih anŭn tơĭ pran | Joh. 19:30 |
+| verta ja vettä | drah hăng ia | Joh. 19:34 |
+| hautaluola, kalliohauta | pa̱r pơsat | Joh. 19:41 |
+| pellavakangas | bơnăl ƀlĭ | Joh. 19:40 |
+| mitä kirjoitin, sen kirjoitin | hơget tơlơi kâo hơmâo čih laih, kâo ƀu pơplih hĭ dơ̆ng tah | Joh. 19:22 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 21, 1 Moos. 22, 1 Moos. 24, 1 Moos. 28, 1 Moos. 32, 1 Moos. 37, 1 Moos. 45, 1 Moos. 50, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 19, Ps. 23, Ps. 25, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 118, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 9, Jes. 40, Jes. 43, Jes. 53, Jes. 55, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 6, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 3, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 1, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 1, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 21, 1 Moos. 22, 1 Moos. 24, 1 Moos. 28, 1 Moos. 32, 1 Moos. 37, 1 Moos. 45, 1 Moos. 50, 2 Moos. 1, 2 Moos. 2, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 19, Ps. 23, Ps. 24, Ps. 25, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 118, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 9, Jes. 40, Jes. 43, Jes. 53, Jes. 55, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 6, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 19, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 3, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 1, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 1, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
