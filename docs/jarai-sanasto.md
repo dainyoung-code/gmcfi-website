@@ -2400,11 +2400,73 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Hanna (naisprofeetta) | HʼAnna | Luuk. 2:36 |
 | Jeesus oli kaksitoistavuotias | Yêsu hơmâo pluh-dua thŭn laih | Luuk. 2:42 |
 
+### Rukous: Matt. 6, miten rukoilla (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kun rukoilette | tơdang ƀing gih iâu laĭ | Matt. 6:5 |
+| mene huoneeseesi ja sulje ovi | mŭt nao bĕ amăng anih gih, krư̆ hĭ bah amăng | Matt. 6:6 |
+| Isä tietää, mitä te tarvitsette | Ama ta thâo laih hơget tơlơi ƀing gih kiăng | Matt. 6:8 |
+| paastota | iâu laĭ kŏm ƀơ̆ng huă | Matt. 6:16 |
+| päästä meidät pahasta | pơklaih hĭ bĕ ƀing gơmơi mơ̆ng Pô sat ƀai | Matt. 6:13 |
+
+### Saarna: Matt. 6, älkää huolehtiko (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| älkää huolehtiko huomisesta | anăm ƀlơ̆ng bơngơ̆t ôh kơ hrơi pơgi | Matt. 6:34 |
+| mitä me syömme? | hơget ƀing ta či ƀơ̆ng lĕ? | Matt. 6:31 |
+| mitä me juomme? | hơget ƀing ta či mơñum lĕ? | Matt. 6:31 |
+| katsokaa taivaan lintuja | lăng bĕ khul čim brĭm pơ adai adih | Matt. 6:26 |
+| katsokaa kedon kukkia | lăng bĕ kơ khul bơnga pông yang amăng đang hơma | Matt. 6:28 |
+| etsikää ensin Jumalan valtakuntaa | hơduah sem bĕ kiăng kơ dưi jing ƀing ană plei Dêh Čar Hlŏng Lar Ñu | Matt. 6:33 |
+| kerätkää aarteita taivaaseen | pơkom pioh bĕ mŭk dram gih pơ adai adih | Matt. 6:20 |
+| kukaan ei voi palvella kahta herraa | ƀu hơmâo ding kơna pă ôh dưi mă bruă kơ dua čô khua | Matt. 6:24 |
+| vasen käsi | tơngan gah ieo | Matt. 6:3 |
+| oikea käsi | tơngan gah hơnuă | Matt. 6:3 |
+
+### Joulu: Matt. 2, itämaan tietäjät (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kaukaa idästä | mơ̆ng čar ataih gah ngŏ̱ | Matt. 2:1 |
+| missä juutalaisten kuningas on syntynyt? | pơpă anih arăng tơkeng laih kơ pô či jing pơtao ƀing Yehudah lĕ? | Matt. 2:2 |
+| me näimme hänen tähtensä | ƀing gơmơi ƀuh laih pơtŭ ñu | Matt. 2:2 |
+| kuningas Herodes | pơtao Hêrôd | Matt. 2:3 |
+| he näkivät lapsen ja hänen äitinsä Marian | ƀuh Ană Nge anŭn tơdang dŏ hăng amĭ Ñu HʼMari | Matt. 2:11 |
+| kultaa, suitsuketta ja mirhaa | mah, tơpŭng kơyâo ƀâo mơngưi laih anŭn kơtăk jrao phĭ̱ ƀâo hiam | Matt. 2:11 |
+| he palasivat toista tietä | glaĭ pơ lŏn čar gơñu pô ƀơi jơlan pơkŏn | Matt. 2:12 |
+| paeta Egyptiin | đuaĭ kơdŏp pơ lŏn čar Êjip | Matt. 2:13 |
+
+### Pääsiäinen: Luuk. 24 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hän ei ole täällä, hän on noussut kuolleista | ñu ƀu dŏ pơ anai dơ̆ng tah! Ñu hơmâo hơdip glaĭ laih | Luuk. 24:6 |
+| miksi etsitte elävää kuolleiden joukosta? | yua hơget ƀing gih hơduah sem mơnuih hơdip amăng anih mơnuih djai lĕ? | Luuk. 24:5 |
+| jää meidän luoksemme | rơkâo kơ ih dŏ glaĭ hăng ƀing gơmơi bĕ | Luuk. 24:29 |
+| ilta tulee | klăm mơmŏt laih | Luuk. 24:29 |
+| hän mursi leivän | wŏk ƀañ tơpŭng | Luuk. 24:30 |
+| Herra on todella noussut | sĭt Khua ta hơmâo hơdip glaĭ laih | Luuk. 24:34 |
+| rauha olkoon teidän kanssanne | rơkâo tơlơi rơnŭk rơno̱m dŏ hăng ƀing gih | Luuk. 24:36 |
+| katsokaa minun käsiäni ja jalkojani | lăng bĕ ƀơi tơkai tơngan rơka Kâo anai | Luuk. 24:39 |
+| onko teillä täällä mitään syötävää? | ƀing gih hơmâo gơnam ƀơ̆ng hơget mơ̆ pơ anai kiăng kơ ƀơ̆ng? | Luuk. 24:41 |
+| paistettu kala | akan ŏm | Luuk. 24:42 |
+| te olette tämän todistajia | ƀing gih yơh jing ƀing ngă gơ̆ng jơlan | Luuk. 24:48 |
+| Emmaus | Emmaus | Luuk. 24:13 |
+
+### Saarna: Joh. 3, uudestisyntyminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Nikodemos | Nikodêmos | Joh. 3:1 |
+| syntyä Pyhästä Hengestä | tŭ tơkeng dơ̆ng kơ phrâo mơ̆ng Yang Bơngăt Hiam | Joh. 3:7 |
+| tuuli puhaltaa, missä tahtoo | angĭn thut pơ anih pă ñu kiăng thut | Joh. 3:8 |
+| miten se voi tapahtua? | hiư̆m pă tơlơi anŭn dưi truh lĕ? | Joh. 3:9 |
+| valo on tullut maailmaan | tơlơi bơngač hơmâo rai laih pơ lŏn tơnah anai | Joh. 3:19 |
+| Isä rakastaa Poikaa | Yang Ama khăp kơ Yang Ană | Joh. 3:35 |
+| hänen tulee kasvaa, minun vähetä | Yêsu khŏm jing yom prŏng tui; kâo khŏm jing ƀu yom tui | Joh. 3:30 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 4, Matt. 5, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Joh. 1, Joh. 2, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: Ps. 119, Sananl. 3, Saarn. 3, Mal. 3, Matt. 2, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: Ps. 119, Sananl. 3, Saarn. 3, Mal. 3, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 11, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
