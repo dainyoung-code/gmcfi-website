@@ -150,7 +150,7 @@ export const DEFAULT_CONTENT = {
     text: {
       fi: "Sillä niin on Jumala maailmaa rakastanut, että hän antoi ainokaisen Poikansa, ettei yksikään, joka häneen uskoo, hukkuisi, vaan hänellä olisi iankaikkinen elämä.",
       en: "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
-      vi: "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.", jra: "Kơ dư̱ Ơi Adai khăp kơ mơnuih mơnam amăng lŏn tơnah biă mă, tơl Ñu brơi Ană Tơkông Ñu, kiăng kơ hlơi pô đaŏ kơ Ñu ƀu rơngiă hĭ ôh, samơ̆ hơmâo tơlơi hơdip hlŏng lar.",
+      vi: "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.", jra: "Ơi Adai khăp biă mă kơ abih bang mơnuih mơnam tơl Ñu pha brơi Ană Ñu kơnơ̆ng hơmâo ha čô, kiăng kơ hlơi pô đaŏ kơ Ană anŭn, ñu anŭn ƀu či răm rơngiă hĭ ôh samơ̆ či hơdip hlŏng lar hăng Ơi Adai amăng plei hiam yơh.",
     },
     ref: { fi: "Johannes 3:16", en: "John 3:16", vi: "Giăng 3:16", jra: "Yôhan 3:16" },
   },
