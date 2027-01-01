@@ -497,11 +497,156 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | pysykää lujina uskossa | dŏ kơjăp bĕ amăng tơlơi đaŏ kơnang | 1 Piet. 5:9 |
 | palvelkaa Herraa | mă bruă bĕ kơ Khua Yang | Room. 12:11 |
 
+### Arki: Minä, sinä, hän (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| minä | kâo | Joh. 21:3 |
+| sinä | ih | Ruut 1:16 |
+| hän | ñu | Joh. 21:7 |
+| me (sinä et kuulu mukaan) | ƀing gơmơi | Joh. 21:3 |
+| me (sinäkin kuulut mukaan) | ƀing ta | Joh. 11:7 |
+| te | ƀing gih | Joh. 21:5 |
+| he | ƀing gơñu | Joh. 21:5 |
+| Jeesuksesta ja Jumalasta isolla kirjaimella | Kâo, Ih, Ñu | Joh. 21:15-17 |
+
+### Arki: Kysymykset ja vastaukset (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kuka | hlơi, hlơi pô | Joh. 21:12 |
+| mikä, mitä | hơget | Joona 1:8 |
+| milloin | hơbĭn | Matt. 25:37 |
+| missä | pơpă anih | Joh. 11:34 |
+| miten | hiư̆m pă | Luuk. 10:26 |
+| miksi | yua hơget | Ruut 1:11 |
+| kysymyksen loppusana | mơ̆? | Joh. 21:15 |
+| kyllä / ei | Ơ / Ơ ơh | Jaak. 5:12 |
+| ei (verbin kanssa) | ƀu ... ôh | Joh. 21:5 |
+| älä, älkää | anăm ... ôh | Ruut 1:16 |
+
+### Arki: Tervehdykset ja lyhyet lauseet (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tervehtikää | pơhiăp kơkuh bĕ kơ | Room. 16:5 |
+| rauha teille | rơnŭk rơnua dŏ hăng ƀing gih | Matt. 28:9 |
+| Herran Jeesuksen armo olkoon teidän kanssanne | Rơkâo tơlơi khăp pap Khua Yang ta Yang Yêsu dŏ hrŏm hăng ƀing gih | Room. 16:20 |
+| hyvin tehty | hiam biă mă yơh | Matt. 25:21 |
+| minä menen sinun kanssasi | kâo nao hrŏm hăng ih | Ruut 1:16 |
+| minä rakastan sinua | kâo khăp kơ ih | Joh. 21:15 |
+| tulkaa aamiaiselle | rai ƀơ̆ng mơguah bĕ | Joh. 21:12 |
+
+### Arki: Keho (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| pää | akŏ | 1 Kor. 12:21 |
+| silmä | mơta | 1 Kor. 12:16 |
+| korva | tơngia | 1 Kor. 12:16 |
+| kasvot | ƀô̆ mơta | Matt. 6:17 |
+| hiukset | ƀŭk | Joh. 11:2 |
+| suu | bah, amăng bah | Jes. 53:7 |
+| käsi | tơngan | 1 Kor. 12:15 |
+| sormi | čơđe̱ng tơngan | Luuk. 15:22 |
+| jalka | tơkai | 1 Kor. 12:15 |
+| luu | tơlang | 1 Moos. 2:23 |
+| veri | drah | 1 Kor. 11:25 |
+| oikea / vasen puoli | gah hơnuă / gah ieo | Matt. 25:33 |
+
+### Arki: Koti, ruoka ja vaatteet (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ovi | bah amăng | Matt. 25:10 |
+| avata / sulkea | pŏk / krư̆ | Matt. 25:10-11 |
+| syödä | ƀơ̆ng, ƀơ̆ng huă | Luuk. 15:23 |
+| juoda | mơñum | Matt. 25:35 |
+| nälkäinen | rơpa | Matt. 25:35 |
+| janoinen | mơhao | Matt. 25:35 |
+| kala | akan | Joh. 21:9 |
+| aamiainen | ƀơ̆ng mơguah | Joh. 21:12 |
+| tuli | apui | Joh. 21:9 |
+| vaatteet | sum ao | Matt. 25:36 |
+| kengät | tơkhŏ | Luuk. 15:22 |
+| nukkua | pĭt | Mark. 4:27 |
+| nousta ylös | tơgŭ | Sananl. 31:15 |
+| anoppi | tơhmua | Ruut 1:14 |
+| isosisko | amai | Joh. 11:1 |
+
+### Arki: Työ ja raha (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tehdä työtä | mă bruă | Sananl. 31:17 |
+| työ | bruă | Sananl. 31:15 |
+| ahkera | triăng | Room. 16:6 |
+| laiska | alah | Matt. 25:26 |
+| ostaa / myydä | blơi / sĭ | Matt. 25:9, Mark. 10:21 |
+| käydä kauppaa | sĭ mơnia | Matt. 25:16 |
+| voitto | kơmlai | Matt. 25:20 |
+| maksaa | kla | Jaak. 5:4 |
+| pelto | đang hơma | Sananl. 31:16 |
+| maanviljelijä | mơnuih ngă hơma | Jaak. 5:7 |
+| istuttaa | pla | Saarn. 3:2 |
+| kalastaa | trah akan | Joh. 21:3 |
+| luotettava | tŏng ten | Matt. 25:21 |
+
+### Arki: Tavallisia verbejä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mennä / tulla | nao / rai | Ruut 1:16, Joh. 21:12 |
+| palata | wơ̆t glaĭ | Ruut 1:6 |
+| vierailla | čuă ngui | Matt. 25:36 |
+| auttaa | djru | Room. 16:2 |
+| antaa / ottaa | brơi / mă | Matt. 25:28 |
+| nähdä | ƀuh | Matt. 25:37 |
+| tietää | thâo | Joh. 21:15 |
+| puhua | pơhiăp | Saarn. 3:7 |
+| olla hiljaa | dŏ rơiăt | Saarn. 3:7 |
+| kirjoittaa | čih | Room. 16:22 |
+| kysyä / vastata | tơña / laĭ glaĭ | Joh. 21:15-16 |
+| etsiä | hơduah | Saarn. 3:6 |
+| odottaa | dŏ tơguan | Jaak. 5:7 |
+| nauraa / itkeä | klao / hia | Saarn. 3:4 |
+| unohtaa / muistaa | wơr / hơdơr | Sananl. 31:7 |
+| elää | hơdip | Ruut 1:16 |
+
+### Arki: Tunteet (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| iloinen | mơak | Joh. 11:15 |
+| surullinen | rơngot hơning | Mark. 10:22 |
+| vihainen | hil | Luuk. 15:28 |
+| peloissaan | huĭ | Matt. 28:4 |
+| huolissaan | ƀlơ̆ng bơngơ̆t | Luuk. 10:41 |
+| mieli pahoittui | ruă pran | Joh. 21:17 |
+
+### Arki: Vastakohtia (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| iso / pieni | prŏng / anet | 1 Moos. 1:16 |
+| paljon / vähän | lu / ƀiă | Luuk. 10:2 |
+| uusi / vanha (asia) | phrâo / hơđăp | Kol. 3:9-10 |
+| nuori / vanha (ihminen) | hlak ai / tha | Joh. 21:18 |
+| hyvä / paha | hiam / sat | 1 Moos. 2:17 |
+| rikas / köyhä | pơdrŏng / ƀun rin | Mark. 10:21-25 |
+| kaukana / lähellä | ataih / jĕ | Joh. 21:8, Joh. 21:1 |
+| viisas / tyhmä | rơgơi / mlŭk | Matt. 25:2 |
+| sisällä / ulkona | amăng / gah rơngiao | Matt. 25:10, 30 |
+
+### Arki: Aika: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| nyt | ră anai | Ef. 5:8 |
+| ennen | hlâo adih | Ef. 5:8 |
+| sen jälkeen | tơdơi kơ anŭn | Joh. 21:1 |
+| aina | nanao | Fil. 4:4 |
+| pian, nopeasti | tañ | 1 Tim. 3:14 |
+| aika, hetki | gưl | Saarn. 3:1 |
+| keskiyö | tŏng krah mlam | Matt. 25:6 |
+| aikaisin aamulla | mơguah ưm | Joh. 21:4 |
+| kolme kertaa | klâo wơ̆t | Joh. 21:17 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 1, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Jes. 53, Joona 1, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Sam. 17, Dan. 6, Matt. 2, Matt. 5, Matt. 6, Mark. 4, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ruut 1, Ps. 1, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 25, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Sam. 17, Saarn. 3, Dan. 6, Matt. 2, Matt. 5, Matt. 6, Mark. 4, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
