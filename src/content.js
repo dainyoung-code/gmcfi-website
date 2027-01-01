@@ -224,7 +224,7 @@ export const UI = {
   },
   // Jrai – luonnos, tarkistettava äidinkielisellä puhujalla.
   jra: {
-    nextService: "Hrơi kơkuh pơpŭ truh", at: "mông",
+    nextService: "Hrơi kơkuh pơpŭ pơanăp", at: "mông",
     nav: { pray: "Iâu laĭ", serve: "Djru", give: "Brơi", about: "Kơ ƀing gơmơi", believe: "Tơlơi đaŏ", activities: "Bruă", gallery: "Rup", audio: "Tơlơi pơtô", contact: "Pơhiăp hrŏm" },
     discover: "Thâo krăn Sang Ơi Adai", readMore: "Đŏk dơ̆ng", moreInfo: "Thâo tui",
     newsLabel: "TƠLƠI PHRÂO", newsTitle: "Tơlơi phrâo", church: "SANG ƠI ADAI",

@@ -69,6 +69,7 @@ ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma 
 
 ## Seurakunnan vahvistamat
 - sunnuntai = Hrơi Tơjuh
+- seuraava jumalanpalvelus = Hrơi kơkuh pơpŭ pơanăp (kirjoitusasu pơanăp: Ef. 2:7)
 - nuoret = Ƀing hlak ai (sivustolla käytössä)
 - nuori mies = tơdăm (myös oikein, Ap. t. 20:9)
 
