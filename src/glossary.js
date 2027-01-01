@@ -29,7 +29,7 @@ export const fold = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036
 function topicOf(heading) {
   const h = heading.replace(/\s*\(.*$/, "");
   const hit = TOPICS.find(([re]) => re.test(h));
-  return hit ? hit[1] : h.replace(/^Arki:\s*/, "").replace(/: lisää$/, "");
+  return hit ? hit[1] : h.replace(/^Arki:\s*/, "").replace(/: lisää( \d+)?$/, "");
 }
 
 function parse(text) {

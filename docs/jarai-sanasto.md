@@ -1000,11 +1000,150 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Herra kuulee rukouksen | Yahweh hơmư̆ tơlơi iâu laĭ | Sananl. 15:29 |
 | omaisuus | mŭk dram | Sananl. 15:16 |
 
+### Lasten kertomuksia: taivasten valtakunnan vertaukset (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kylväjän vertaus | tơlơi pơhơmutu pô sai pơjĕh | Matt. 13:18 |
+| tien vieri | tơlo̱ng jơlan | Matt. 13:4 |
+| kivinen maa | anih lŏn rơga | Matt. 13:5 |
+| ohdakkeet, piikkikasvit | rơ̆k drơi | Matt. 13:7 |
+| juuri (kasvin) | akha | Matt. 13:6 |
+| jyvä | sar | Matt. 13:8 |
+| taimi | anăh | Matt. 13:6 |
+| aitta, varasto | atông | Matt. 13:30 |
+| hapate, hiiva | tơpơi | Matt. 13:33 |
+| jauho | tơpŭng | Matt. 13:33 |
+| aarre | gơnam yom biă mă | Matt. 13:44 |
+| helmi | añŭ plĕr | Matt. 13:45 |
+| ymmärrättekö? | Ƀing gih thâo hluh mơ̆? | Matt. 13:51 |
+| puuseppä | pô trah kơyâo | Matt. 13:55 |
+| maailman loppu | hrơi đŭt lŏn tơnah | Matt. 13:39 |
+
+### Lasten kertomuksia: kaksi rakentajaa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rakentaa talo | pơdơ̆ng đĭ sang | Matt. 7:24 |
+| kallio | boh pơtâo kơjăp | Matt. 7:24 |
+| hiekkamaa | lŏn čuah | Matt. 7:26 |
+| perustus | atur | Matt. 7:25 |
+| rankkasade | hơjan prŏng | Matt. 7:25 |
+| talo kaatui | sang anŭn či rơbuh glưh hĭ | Matt. 7:27 |
+| viisas ihminen | mơnuih rơgơi | Matt. 7:24 |
+| tyhmä ihminen | mơnuih mlŭk | Matt. 7:26 |
+
+### Lasten kertomuksia: lähtö Egyptistä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| farao | Pharaoh | 2 Moos. 12:29 |
+| Aaron | A̱rôn | 2 Moos. 12:1 |
+| happamaton leipä | ƀañ tơpŭng ƀu hơmâo tơpơi | 2 Moos. 12:15 |
+| pääsiäinen (ohi kulkeminen) | Tơlơi Găn | 2 Moos. 12:11 |
+| pääsiäislammas, karitsa | ană triu | 2 Moos. 12:3 |
+| karvaat yrtit | añăm tăm phĭ̱ | 2 Moos. 12:8 |
+| sauva | gai jra | 2 Moos. 12:11 |
+| olkapää, selkä (kantaa) | bra | 2 Moos. 12:34 |
+| kiireesti | ječ ameč | 2 Moos. 12:11 |
+| orja | hlŭn | 2 Moos. 12:44 |
+| lähteä ulos | tơbiă đuaĭ | 2 Moos. 12:41 |
+
+### Lasten kertomuksia: Paavali ja Silas vankilassa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Paavali | Paul | Ap. t. 16:1 |
+| Silas | Silas | Ap. t. 16:1 |
+| Timoteus | Timothe | Ap. t. 16:1 |
+| Lyydia | HʼLudia | Ap. t. 16:14 |
+| vangit | ƀing mơnă | Ap. t. 16:25 |
+| vanginvartija | pô khua sang mơnă | Ap. t. 16:27 |
+| kahleet | hrĕ čuăk | Ap. t. 16:26 |
+| maanjäristys | tơlơi pơpư̆ lŏn | Ap. t. 16:26 |
+| ovet avautuivat | bah amăng pŏk hĭ | Ap. t. 16:26 |
+| haava | rơka | Ap. t. 16:33 |
+| näky | tơlơi pơƀuh | Ap. t. 16:9 |
+| mitä minun pitää tehdä, että pelastun? | hơget tơlơi kâo khŏm ngă kiăng kơ dưi klaih? | Ap. t. 16:30 |
+| usko Herraan Jeesukseen | Đaŏ bĕ kơ Khua Yang Yêsu | Ap. t. 16:31 |
+| pyytää anteeksi | rơkâo tơlơi pap mơñai | Ap. t. 16:39 |
+| menkää rauhassa | nao rơnŭk rơnua bĕ | Ap. t. 16:36 |
+| tule ja auta meitä | rai hăng djru kơ ƀing gơmơi đa | Ap. t. 16:9 |
+
+### Hautajaiset ja lohdutus: Joh. 14 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| älköön sydämenne olko levoton | anăm ƀlơ̆ng bơngơ̆t ôh | Joh. 14:1 |
+| uskokaa Jumalaan | đaŏ kơnang bĕ kơ Ơi Adai | Joh. 14:1 |
+| Isäni koti | anih Ama Kâo dŏ | Joh. 14:2 |
+| valmistaa paikka | prap pre sa boh anih | Joh. 14:2 |
+| minä tulen takaisin | Kâo či wơ̆t glaĭ | Joh. 14:3 |
+| en jätä teitä orvoiksi | Kâo ƀu či lui raih hĭ ƀing gih dŏ tơhrit tơhruai ôh | Joh. 14:18 |
+| lähettää | pơkiaŏ | Joh. 14:26 |
+| muistuttaa | pơhơdơr | Joh. 14:26 |
+| riittää | djŏp | Joh. 14:8 |
+| opetuslapsi Tuomas | Thômas | Joh. 14:5 |
+
+### Rukous: Herran siunaus ja Ps. 46 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra siunatkoon teitä | Yahweh bơni hiam kơ ƀing gih | 4 Moos. 6:24 |
+| ja varjelkoon teitä | răk wai ƀing gih | 4 Moos. 6:24 |
+| antakoon teille rauhan | brơi tơlơi rơnŭk rơno̱m kơ ƀing gih | 4 Moos. 6:26 |
+| Jumala on turvamme ja voimamme | Ơi Adai jing Pô pơgang laih anŭn Pô pơkơtang ƀing ta | Ps. 46:1 |
+| Herra Sebaot on meidän kanssamme | Yahweh Dưi Kơtang dŏ hăng ƀing ta | Ps. 46:7 |
+| linnoitus | kơđông | Ps. 46:7 |
+| minä olen Jumala | Kâo yơh jing Ơi Adai | Ps. 46:10 |
+| sota | tơlơi pơblah wang | Ps. 46:9 |
+| pyytäkää, niin te saatte | rơkâo nanao bĕ, tui anŭn ƀing gih či hơmâo | Matt. 7:7 |
+| etsikää, niin te löydätte | hơduah nanao bĕ, tui anŭn ƀing gih či hơduah ƀuh | Matt. 7:7 |
+| kolkuttaa | khŏk bah amăng | Matt. 7:7 |
+
+### Usko ja elämä: pelastus ja usko (Room. 10) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jeesus on Herra | Yêsu jing Khua Yang | Room. 10:9 |
+| uskoa sydämessään | đaŏ kơnang amăng pran jua | Room. 10:9 |
+| tunnustaa suullaan | pơhaih hăng amăng bah | Room. 10:9 |
+| pelastua, tulla vapaaksi | dưi klaih | Room. 10:9 |
+| usko tulee kuulemisesta | tơlơi đaŏ tơbiă rai mơ̆ng tơlơi hơmư̆ | Room. 10:17 |
+| joka huutaa avuksi Herran nimeä, pelastuu | hlơi pô kwưh iâu ƀơi anăn Khua Yang či dưi klaih | Room. 10:13 |
+| Jumalan sana on lähellä sinua | boh hiăp Ơi Adai dŏ jĕ ih | Room. 10:8 |
+| häpeä | tơlơi mlâo mlañ | Room. 10:11 |
+| innokas | hur har | Room. 10:2 |
+| älkää tuomitko | anăm klă̱ kơđi kơ ƀing arăng ôh | Matt. 7:1 |
+| ahdas portti | amăng ja̱ng gơniă | Matt. 7:13 |
+| väärä profeetta | pô pơala ƀlŏr | Matt. 7:15 |
+| tuomiopäivä | Hrơi Phat Kơđi Prŏng | Matt. 7:22 |
+| taivaallinen Isä (teidän) | Ama gih dŏ pơ adai adih | Matt. 7:11 |
+
+### Arki: Keho: lisää 2 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hampaat | tơgơi | Matt. 13:42 |
+| kämmen | plă̱ tơngan | 4 Moos. 6:19 |
+| jalkapohja, jalkaterä | plă̱ tơkai | 2 Moos. 12:11 |
+| leikata hiukset | yuă ƀŭk | 4 Moos. 6:5 |
+
+### Arki: Luonto ja eläimet: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| koira | asâo | Matt. 7:6 |
+| karitsa | ană triu | 4 Moos. 6:12 |
+| saari | plao ia | Ap. t. 16:11 |
+| viinirypäle | boh kơƀâo | 4 Moos. 6:3 |
+| kuiva | krô | 4 Moos. 6:3 |
+| leveä / kapea | hluai / gơniă | Matt. 7:13 |
+
+### Numerot: lisää 2 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| 14 | pluh-pă̱ | 2 Moos. 12:6 |
+| 21 | duapluh-sa | 2 Moos. 12:18 |
+| 430 | pă̱-rơtuh klâopluh | 2 Moos. 12:40 |
+| 600 000 | năm-rơtuh-rơbâo | 2 Moos. 12:37 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, Joos. 1, Ruut 1, 1 Sam. 16, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 53, Joona 1, Matt. 9, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Joh. 4, Joh. 6, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, Ps. 1, Ps. 23, Ps. 46, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Joh. 4, Joh. 6, Joh. 14, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
