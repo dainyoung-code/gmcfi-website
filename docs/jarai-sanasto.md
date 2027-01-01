@@ -1371,11 +1371,103 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | 99 | duapănpluh-duapăn | Matt. 18:12 |
 | 120 | sa-rơtuh duapluh | Ap. t. 1:15 |
 
+### Lasten kertomuksia: Jeesus tyynnyttää myrskyn (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| aallot | jơlah ia păh pung | Luuk. 8:24 |
+| Jeesus nukkui | Yêsu lê̆ pĭt | Luuk. 8:23 |
+| herättää (joku) | râo mơdưh | Luuk. 8:24 |
+| me hukumme | ƀing ta jĕ či tram | Luuk. 8:24 |
+| järvi tyyntyi | jơlah ia dŏ hơđơ̆ng | Luuk. 8:24 |
+| eikö teillä ole uskoa? | ƀing gih ƀu hơmâo tơlơi đaŏ ôh hă? | Luuk. 8:25 |
+| soutaa, mennä veneellä | waih | Luuk. 8:22 |
+| mennään järven toiselle puolelle | ƀing ta nao bĕ pơ ha̱ng gah adih ia dơnao | Luuk. 8:22 |
+| mene rauhassa | nao rơnŭk rơnua bĕ | Luuk. 8:48 |
+| älä itke, älkää itkekö | anăm hia ôh | Luuk. 8:52 |
+| Maria Magdaleena | HʼMari Magdalênê | Luuk. 8:2 |
+
+### Lasten kertomuksia: Abraham ja Iisak (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tässä minä olen | Kâo yơh anai | 1 Moos. 22:1 |
+| isä (puhuttelu) | Ơ ama | 1 Moos. 22:7 |
+| poikani (puhuttelu) | Ơ ană | 1 Moos. 22:8 |
+| veitsi | thŏng | 1 Moos. 22:6 |
+| hakata puita | blah djŭh | 1 Moos. 22:3 |
+| uhri, polttouhri | gơnam pơyơr čuh | 1 Moos. 22:2 |
+| Jumala pitää huolen uhrilampaasta | Ơi Adai Pô yơh či pha brơi triu | 1 Moos. 22:8 |
+| Herra pitää huolen (paikan nimi) | Yahweh Či Pha Brơi | 1 Moos. 22:14 |
+| koetella | lông lăng | 1 Moos. 22:1 |
+| sarvi | tơki | 1 Moos. 22:13 |
+| pässi | triu tơno | 1 Moos. 22:13 |
+| Rebekka | HʼRebekah | 1 Moos. 22:23 |
+
+### Pääsiäinen: tyhjä hauta ja Tuomas (Joh. 20) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tyhjä hauta | anih pơsat hŏng | Joh. 20:1 |
+| miksi sinä itket? | yua hơget ih hia lĕ? | Joh. 20:13 |
+| ketä sinä etsit? | ih hlak hơduah sem hlơi lĕ? | Joh. 20:15 |
+| minä olen nähnyt Herran | kâo hơmâo ƀuh laih Khua Yang | Joh. 20:18 |
+| rauha teille (Jeesus tervehtii) | tơlơi rơnŭk rơnua dŏ hăng ƀing gih | Joh. 20:26 |
+| ottakaa Pyhä Henki | tŭ mă bĕ Yang Bơngăt Hiam | Joh. 20:22 |
+| minun Herrani ja minun Jumalani | Ơ Khua kâo, Ơi Adai kâo | Joh. 20:28 |
+| naulan jäljet | nam rơka kơđĭn | Joh. 20:25 |
+| kylki | djeo | Joh. 20:27 |
+| epäillä | đing đaŏ | Joh. 20:27 |
+| ovi on lukossa | bah amăng krư̆ kăl hĭ | Joh. 20:19 |
+
+### Usko ja elämä: sovitus ja rauha Jumalan kanssa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rauha Jumalan kanssa | tơlơi rơnŭk rơno̱m hăng Ơi Adai | Room. 5:1 |
+| ahdistus, koettelemus | tơlơi gleh tơnap | Room. 5:3 |
+| Kristus kuoli meidän puolestamme | Krist djai hrua brơi kơ ƀing ta | Room. 5:8 |
+| vanhurskaaksi luettu uskosta | yap tơpă hơnơ̆ng yua mơ̆ng tơlơi đaŏ kơnang | Room. 5:1 |
+| sovittaa, tehdä rauha | pơrơno̱m glaĭ | 2 Kor. 5:18 |
+| antakaa sovittaa itsenne Jumalan kanssa | tŭ pơrơno̱m glaĭ hăng Ơi Adai bĕ | 2 Kor. 5:20 |
+| uusi luomus | djuai mơnơ̆ng phrâo | 2 Kor. 5:17 |
+| olla Kristuksessa | dŏ amăng Krist | 2 Kor. 5:17 |
+| vanha on mennyt, uusi on tullut | tơlơi hơđăp rơgao hĭ, tơlơi phrâo hơmâo truh laih | 2 Kor. 5:17 |
+| me elämme uskosta | ƀing ta hơdip hăng tơlơi đaŏ kơnang | 2 Kor. 5:7 |
+| Kristuksen lähettiläs | pô pơala brơi kơ Krist | 2 Kor. 5:20 |
+| Kristuksen rakkaus | tơlơi khăp Krist | 2 Kor. 5:14 |
+
+### Saarna: Jaak. 1 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| jos joltakulta puuttuu viisautta | tơdah hlơi pô kơƀah tơlơi rơgơi | Jaak. 1:5 |
+| nopea kuulemaan | tañ hơmư̆ | Jaak. 1:19 |
+| hidas puhumaan | sui pơhiăp | Jaak. 1:19 |
+| tehkää, mitä sana sanoo | ngă tui bĕ boh hiăp | Jaak. 1:22 |
+| älkää olko vain sanan kuulijoita | anăm ƀing gih kơnơ̆ng hơmư̆ boh hiăp đôč ôh | Jaak. 1:22 |
+| peili | mơnĭl | Jaak. 1:23 |
+| elämän kruunu | guang muk tơlơi hơdip | Jaak. 1:12 |
+| himo, halu | tơlơi amoaih kluh | Jaak. 1:14 |
+| kiusaus | tơlơi plư | Jaak. 1:12 |
+| pitää huolta orvoista ja leskistä | lăng ba bĕ ƀing tơhrit hăng ƀing đah kơmơi kơmai | Jaak. 1:27 |
+| orvot | ƀing tơhrit | Jaak. 1:27 |
+
+### Rukous: Ps. 27 ja Ps. 34 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra on valoni ja pelastajani | Yahweh yơh jing Pô pha brơi tơlơi bơngač kơ jơlan kâo laih anŭn jing Pô pơklaih kâo | Ps. 27:1 |
+| ketä minä pelkäisin? | kâo či huĭ kơ hlơi pô lĕ? | Ps. 27:1 |
+| kuule minua, Herra, kun rukoilen | Ơ Yahweh ăh, hơmư̆ kâo bĕ tơdang kâo iâu laĭ kơ Ih | Ps. 27:7 |
+| älä hylkää äläkä jätä minua | anăm hơngah hĭ kâo laih anŭn đuaĭ lui hĭ kâo ôh | Ps. 27:9 |
+| opeta minulle tiesi | pơtô brơi kơ kâo bĕ hơdră jơlan Ih | Ps. 27:11 |
+| luottakaa Herraan | đaŏ kơnang bĕ amăng Yahweh | Ps. 27:14 |
+| älä lannistu | anăm tah hơtai ôh | Ps. 27:14 |
+| ylistäkäämme yhdessä hänen nimeään | brơi ƀing ta hrŏm hơbĭt pơpŭ bơni bĕ kơ anăn Ñu | Ps. 34:3 |
+| Herra vastasi minulle | Ñu laĭ glaĭ laih kơ kâo | Ps. 34:4 |
+| Herra on lähellä murtuneita | Yahweh dŏ jĕ hlơi pô hơtah hơtai amăng pran jua | Ps. 34:18 |
+| etsiä rauhaa | hơduah bĕ tơlơi rơnŭk rơno̱m | Ps. 34:14 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 12, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, 1 Kun. 17, Est. 4, Ps. 1, Ps. 23, Ps. 46, Ps. 51, Ps. 91, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 18, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 19, Joh. 1, Joh. 4, Joh. 6, Joh. 13, Joh. 14, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 11, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 12, 1 Moos. 22, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, 1 Kun. 17, Est. 4, Ps. 1, Ps. 23, Ps. 27, Ps. 34, Ps. 46, Ps. 51, Ps. 91, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 18, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 8, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 19, Joh. 1, Joh. 4, Joh. 6, Joh. 13, Joh. 14, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 5, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 11, Jaak. 1, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
