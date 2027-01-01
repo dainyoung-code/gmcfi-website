@@ -9,7 +9,6 @@ function Row({ w }) {
     <li className="g-row">
       <span className="g-fi">{w.fi}</span>
       <span className="g-jra" lang="jra">{w.jra}</span>
-      <span className="g-ref">{w.ref}</span>
     </li>
   );
 }
@@ -42,8 +41,8 @@ export default function Glossary() {
         @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
         *{box-sizing:border-box;margin:0;padding:0}
         .g-wrap{max-width:820px;margin:0 auto;padding:0 20px}
-        .g-row{display:grid;grid-template-columns:1fr 1.2fr 150px;gap:4px 20px;padding:13px 0;border-bottom:1px solid #eee;list-style:none;align-items:baseline}
-        .g-fi{font-size:16px}.g-jra{font-size:18px;font-weight:600;color:${RED};overflow-wrap:anywhere}.g-ref{font-size:13px;color:#6b6b6b}
+        .g-row{display:grid;grid-template-columns:1fr 1.2fr;gap:4px 20px;padding:13px 0;border-bottom:1px solid #eee;list-style:none;align-items:baseline}
+        .g-fi{font-size:16px}.g-jra{font-size:18px;font-weight:600;color:${RED};overflow-wrap:anywhere}
         .g-field{width:100%;height:48px;font:inherit;font-size:16px;padding:0 14px;border:1px solid #b9b0a8;border-radius:4px;background:#fff;color:#222}
         .g-field:focus-visible,.g-link:focus-visible{outline:3px solid ${RED};outline-offset:2px}
         .g-tools{display:grid;grid-template-columns:1.6fr 1fr;gap:12px}

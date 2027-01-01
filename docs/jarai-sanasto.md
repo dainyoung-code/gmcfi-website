@@ -1767,7 +1767,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Lasten kertomuksia: Gideon (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| Gideon (Tuom. 7) | Gideôn | Tuom. 7:1 |
+| Gideon (toinen kirjoitusasu) | Gideôn | Tuom. 7:1 |
 | 300 miestä | klâo-rơtuh čô | Tuom. 7:6 |
 | soihtu | apui arôk | Tuom. 7:16 |
 | saviruukku | ge̱t lŏn | Tuom. 7:16 |
