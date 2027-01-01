@@ -67,9 +67,12 @@ ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma 
 
 Älä käytä: "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 
+## Seurakunnan vahvistamat
+- nuoret = Ƀing hlak ai (sivustolla käytössä)
+- nuori mies = tơdăm (myös oikein, Ap. t. 20:9)
+
 ## Tarkistamatta (kysy seurakunnalta)
 - sunnuntai = Hrơi Khua Yang (arkikielessä?)
 - pyhäkoulu = Sang hrăm Hrơi Khua Yang
-- nuoret = Ƀing hlak ai
 - "Armo riittää" = Tơlơi khăp pap Ơi Adai djŏp
 - ylläpito = Pơkă, ja muut valikkojen ja painikkeiden sanat
