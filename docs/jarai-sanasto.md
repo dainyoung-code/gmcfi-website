@@ -835,11 +835,176 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | tehdä työtä yhdessä | mă bruă hrŏm hơbĭt | 3 Joh. 1:8 |
 | vieraat | ƀing tuai | 3 Joh. 1:5 |
 
+### Arki: Ilmansuunnat ja paikat (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| itä | gah ngŏ̱ | Joos. 1:15 |
+| länsi | gah yŭ̱ | Joos. 1:15 |
+| pohjoinen | gah dư̱r | Joos. 1:4 |
+| etelä | gah thu̱ng | Joos. 1:4 |
+| auringonnousun suunta | gah yang hrơi ƀlĕ | Joos. 1:15 |
+| maan raja | guai lŏn | Joos. 1:4 |
+| ranta | ha̱ng ia | Joh. 6:25 |
+| järvi | ia dơnao | Joh. 6:1 |
+| kaivo | ia dơmun | Joh. 4:6 |
+| pääkaupunki | plei phŭn | Joh. 4:20 |
+| vankila | sang mơnă | Mark. 1:14 |
+| täällä | pơ anai | Joh. 6:9 |
+| siellä | pơ anŭn | Joh. 4:6 |
+| minne | pơpă | Ps. 139:7 |
+| hiekka | čuah | Ps. 139:18 |
+
+### Värit: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| keltainen | kơñĭ | 3 Moos. 13:30 |
+| punertavan valkoinen | mriah kô̱̆ | 3 Moos. 13:19 |
+
+### Arki: Keho: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| iho, nahka | klĭ | 3 Moos. 13:3 |
+| otsa | athơi | 3 Moos. 13:41 |
+| leuka, parta | aka̱ng | 3 Moos. 13:29 |
+| kalju | klo | 3 Moos. 13:40 |
+| kieli (suussa) | jơlah | Ps. 139:4 |
+| huuli | tơƀông bah | Sananl. 15:7 |
+| vatsa | hlŭng | 1 Moos. 3:14 |
+| kohtu | kian | Ps. 139:13 |
+| vyötärö | kơiăng | Mark. 1:6 |
+| kantapää | kơđŭl tơkai | 1 Moos. 3:15 |
+| siipi | čăng | Ps. 139:9 |
+| hiki | ia hâŏ | 1 Moos. 3:19 |
+| alasti | mơhlŭn | 1 Moos. 3:7 |
+| väsynyt | gleh rơmơ̆n | Joh. 4:6 |
+
+### Arki: Ruoka, vaatteet ja kotityöt: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hunaja | ia hơni | Mark. 1:6 |
+| pestä vaatteet | bŏh sum ao | 3 Moos. 13:6 |
+| kangas | bơnăl | 3 Moos. 13:48 |
+| lanka | mơrai | 3 Moos. 13:48 |
+| kutoa | mơñam | 3 Moos. 13:48 |
+| home | kơmao | 3 Moos. 13:49 |
+| polttaa | čuh | 3 Moos. 13:52 |
+| hakea vettä | sŏ ia | Joh. 4:7 |
+| vesiruukku | čeh ia | Joh. 4:28 |
+| kori | bai | Joh. 6:13 |
+| tulla kylläiseksi | ƀơ̆ng trơi | Joh. 6:12 |
+| herkullinen | jơma̱n | 1 Moos. 3:6 |
+| poimia hedelmä | pĕ boh kơyâo | 1 Moos. 3:6 |
+| lehti (puun) | hla kơyâo | 1 Moos. 3:7 |
+| ostaa ruokaa | blơi gơnam ƀơ̆ng | Joh. 4:8 |
+| palkka | nua apăh | Joh. 6:7 |
+| verkko (kalastajan) | jal | Mark. 1:16 |
+| kalastaja | mơnuih trah akan | Mark. 1:16 |
+
+### Arki: Lyhyitä lauseita (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| anna minulle vettä juoda | pha brơi kơ Kâo mơñum ia đa | Joh. 4:7 |
+| opettaja, syö | Ơ Nai ăh, ƀơ̆ng huă bĕ | Joh. 4:31 |
+| minä se olen, älkää pelätkö | Kâo yơh anai, anăm huĭ ôh | Joh. 6:20 |
+| missä sinä olet? | pơpă ih dŏ lĕ? | 1 Moos. 3:9 |
+| miksi sinä teit sen? | yua hơget ih hơmâo ngă laih tui anŭn lĕ? | 1 Moos. 3:13 |
+| istukaa | dŏ be̱r bĕ | Joh. 6:10 |
+| ole hiljaa | dŏ rơiăt bĕ | Mark. 1:25 |
+| mitä meidän pitää tehdä? | hơget tơlơi ƀing gơmơi khŏm ngă? | Joh. 6:28 |
+
+### Lasten kertomuksia: Aadam ja Eeva (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Aadam | Adam | 1 Moos. 3:20 |
+| Eeva | HʼEwơ | 1 Moos. 3:20 |
+| Eedenin puutarha | Đang Iden | 1 Moos. 3:23 |
+| elämän puu | kơyâo tơlơi hơdip | 1 Moos. 3:22 |
+| käärme petti minut | ala plư kâo | 1 Moos. 3:13 |
+| piiloutua | đuaĭ kơdŏp | 1 Moos. 3:8 |
+| kirous | tơlơi hơtŏm păh | 1 Moos. 3:14 |
+| maan tomu | ƀruih lŏn | 1 Moos. 3:19 |
+| vihollinen | rŏh ayăt | 1 Moos. 3:15 |
+
+### Lasten kertomuksia: Daavid voidellaan kuninkaaksi (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Samuel | Samuêl | 1 Sam. 16:1 |
+| Iisai | Yisai | 1 Sam. 16:1 |
+| Saul | Saul | 1 Sam. 16:1 |
+| voidella öljyllä (kuninkaaksi) | trôč ia jâo | 1 Sam. 16:3 |
+| minä katson sydämeen (Herra puhuu) | Kâo lăng ƀơi pran jua | 1 Sam. 16:7 |
+| ihminen katsoo ulkonäköä | mơnuih mơnam lăng ƀơi gah rơngiao | 1 Sam. 16:7 |
+| vartioida lampaita | wai triu | 1 Sam. 16:11 |
+| soittaa harppua | pĕ go̱ng trưng | 1 Sam. 16:16 |
+| Herra on hänen kanssaan | Yahweh dŏ hrŏm hăng ñu | 1 Sam. 16:18 |
+
+### Lasten kertomuksia: viisi leipää ja kaksi kalaa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| viisi leipää | rơma tơlŏ ƀañ tơpŭng | Joh. 6:9 |
+| kaksi pientä kalaa | dua drơi akan anet | Joh. 6:9 |
+| viisituhatta | rơma-rơbâo | Joh. 6:10 |
+| kaksitoista koria | pluh-dua boh bai | Joh. 6:13 |
+| jakaa kaikille | pơpha brơi | Joh. 6:11 |
+| kävellä veden päällä | rơbat ƀơi jơlah ia | Joh. 6:19 |
+| ihme, tunnusteko | tơlơi mơsêh mơyang | Joh. 6:14 |
+
+### Usko ja elämä: Jeesus, elämän leipä ja elävä vesi (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| elävä vesi | ia hơdip | Joh. 4:11 |
+| elämän leipä | ƀañ tơlơi hơdip | Joh. 6:51 |
+| Messias | Pô Messiah | Joh. 4:25 |
+| maailman Vapahtaja | Pô dưi pơklaih hĭ abih bang mơnuih mơnam | Joh. 4:42 |
+| Jumala on henki | Ơi Adai jing yang bơngăt | Joh. 4:24 |
+| Ihmisen Poika | Ană Mơnuih | Joh. 6:27 |
+| Jumalan Pyhä | Pô Rơgoh Hiam Ơi Adai | Joh. 6:69 |
+| viimeinen päivä | hrơi hơnăl tuč | Joh. 6:39 |
+| iankaikkisen elämän sanat | boh hiăp kơ tơlơi kiăng kơ hơdip hlŏng lar | Joh. 6:68 |
+| katukaa | kơhma̱l bĕ | Mark. 1:15 |
+| Sinä olet minun rakas Poikani | Ih jing Ană Kâo, jing Pô Kâo khăp biă mă | Mark. 1:11 |
+| paha henki | yang sat | Mark. 1:26 |
+| ajaa ulos pahoja henkiä | puh pơđuaĭ hĭ ƀing yang sat | Mark. 1:39 |
+| kyyhkynen | čim pơrơgŏm | Mark. 1:10 |
+| esi-isät | ƀing ơi adon | Joh. 4:20 |
+
+### Rukous: Ps. 139 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| sinä tunnet minut | Ih thâo krăn kâo | Ps. 139:1 |
+| tutki minua, Jumala | Ơ Ơi Adai hơi, kơsem lăng kâo bĕ | Ps. 139:23 |
+| johdata minua iankaikkisella tiellä | dui ba kâo bĕ amăng jơlan hlŏng lar Ih | Ps. 139:24 |
+| sinä loit minut äitini kohdussa | Ih yơh ma̱n pơjing laih kâo amăng kian amĭ kâo | Ps. 139:13 |
+| minä ylistän sinua | Kâo bơni hơơč kơ Ih | Ps. 139:14 |
+| herätä (aamulla) | mơdưh mơguah | Ps. 139:18 |
+
+### Saarna: Joosuan rohkaisu (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Joosua | Yôsua | Joos. 1:1 |
+| ole rohkea ja vahva | khĭn kơtang bĕ | Joos. 1:9 |
+| Herra on sinun kanssasi, minne menetkin | Yahweh Ơi Adai ih, či dŏ hrŏm hăng ih pơpă anih ih nao | Joos. 1:9 |
+| minä en hylkää sinua | Kâo ƀu či lui raih hĭ ih ôh | Joos. 1:5 |
+| Jordanjoki | krong Yurdan | Joos. 1:2 |
+| luvattu maa | anih lŏn Kâo ƀuăn brơi | Joos. 1:6 |
+| menestyä | đĭ kơyar | Joos. 1:8 |
+
+### Usko ja elämä: Sananl. 15 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lempeä vastaus | tơlơi laĭ glaĭ tơdu rơun | Sananl. 15:1 |
+| iloinen sydän | pran jua mơak mơai | Sananl. 15:13 |
+| iloiset kasvot | ƀô̆ mơta klao mơak | Sananl. 15:13 |
+| neuvo | tơlơi djru pơmĭn | Sananl. 15:22 |
+| Herran pelko | huĭ pơpŭ kơ Yahweh | Sananl. 15:16 |
+| Herra kuulee rukouksen | Yahweh hơmư̆ tơlơi iâu laĭ | Sananl. 15:29 |
+| omaisuus | mŭk dram | Sananl. 15:16 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, 2 Moos. 25, Ruut 1, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 9, Matt. 25, Matt. 28, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, Joos. 1, Ruut 1, 1 Sam. 16, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 53, Joona 1, Matt. 9, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Joh. 4, Joh. 6, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -854,7 +1019,6 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 
 ## Tarkistamatta (kysy seurakunnalta)
 - kiitos (arkikielessä): bơni kơ ih?
-- keltainen
 - viikonpäivät ma–la sivuston ajoissa: Hrơi Sa, Dua, Klâo, Pă, Rơma, Năm (eivät ole Raamatusta). Älä käytä "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
 - ilmoitukset = Tơlơi pơthâo (jumalanpalveluksen ohjelmassa)

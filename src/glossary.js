@@ -15,8 +15,10 @@ const TOPICS = [
   [/^(Pyhäkoulu|Lasten|Nooan|Joona|Laupias|Hyvä paimen|Luominen)/, "Lapset ja Raamatun kertomukset"],
   [/^Ihmiset/, "Ihmiset ja perhe"],
   [/^Numerot/, "Numerot"],
-  [/^(Viikonpäivät|Arki: Aika|Aika, luonto)/, "Aika, luonto ja paikka"],
+  [/^(Arki: Aika|Aika, luonto|Arki: Ilmansuunnat)/, "Aika, luonto ja paikka"],
   [/^(Tekeminen|Arki: Tavallisia)/, "Verbit"],
+  [/^Arki: (Tervehdykset|Lyhyitä)/, "Tervehdykset ja lyhyet lauseet"],
+  [/^Arki: (Koti|Ruoka)/, "Koti, ruoka ja vaatteet"],
 ];
 const SKIP = /^(Epävarmat|Tarkistamatta|Luetut|Säännöt)/;
 
