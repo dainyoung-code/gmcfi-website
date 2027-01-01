@@ -1139,11 +1139,138 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | 430 | pă̱-rơtuh klâopluh | 2 Moos. 12:40 |
 | 600 000 | năm-rơtuh-rơbâo | 2 Moos. 12:37 |
 
+### Lasten kertomuksia: uskon sankarit (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| uskon kautta | yua mơ̆ng tơlơi đaŏ | Hepr. 11:3 |
+| Abraham | Abraham | Hepr. 11:8 |
+| Saara | HʼSarah | Hepr. 11:11 |
+| Iisak | Isa̱k | Hepr. 11:9 |
+| Jaakob | Yakôb | Hepr. 11:9 |
+| Eesau | Esâo | Hepr. 11:20 |
+| Kain | Kain | Hepr. 11:4 |
+| Abel | Abel | Hepr. 11:4 |
+| Henok | Enôk | Hepr. 11:5 |
+| Gideon | Gideôni | Hepr. 11:32 |
+| Simson | Samsôn | Hepr. 11:32 |
+| Rahab | HʼRahab | Hepr. 11:31 |
+| Jeriko | plei Yerêhô | Hepr. 11:30 |
+| Punainen meri | Rơsĭ Mriah | Hepr. 11:29 |
+| kaupungin muuri | pơnăng plei | Hepr. 11:30 |
+| teltta | sang khăn | Hepr. 11:9 |
+| vakoojat | ƀing kơnuă | Hepr. 11:31 |
+| ennen vanhaan | amăng rơnŭk đưm hlâo adih | Hepr. 11:2 |
+| miellyttää Jumalaa | pơmơak kơ Ơi Adai | Hepr. 11:6 |
+
+### Lasten kertomuksia: Sakkeus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Sakkeus | Zakkhaios | Luuk. 19:2 |
+| veronkerääjien päällikkö | khua ring jia | Luuk. 19:2 |
+| lyhyt ihminen | mơnuih be̱r | Luuk. 19:3 |
+| kiivetä puuhun | đĭ ƀơi phŭn kơyâo | Luuk. 19:4 |
+| tule heti alas | trŭn tañ mơtam bĕ | Luuk. 19:5 |
+| puolet | sămkrah | Luuk. 19:8 |
+| neljä kertaa enemmän | pă̱ wơ̆t lu hloh | Luuk. 19:8 |
+| maksaa takaisin | kla glaĭ | Luuk. 19:8 |
+| etsiä ja pelastaa | hơduah sem kiăng kơ pơklaih | Luuk. 19:10 |
+
+### Pääsiäinen: palmusunnuntai (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| aasin varsa | ană aseh glai | Luuk. 19:30 |
+| siunattu on kuningas, joka tulee Herran nimessä | Bơni hiam yơh kơ Pơtao rai amăng anăn Khua Yang | Luuk. 19:38 |
+| Öljymäki | bŏl čư̆ Ôliwơ | Luuk. 19:29 |
+| temppeli | Sang Yang | Luuk. 19:45 |
+| minun huoneeni on rukouksen huone | Sang kâo jing sang iâu laĭ | Luuk. 19:46 |
+| ylipapit | ƀing khua ngă yang prŏng | Luuk. 19:47 |
+
+### Pääsiäinen: ylösnousemus (1 Kor. 15) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kuolleiden ylösnousemus | tơlơi hơdip glaĭ mơ̆ng mơnuih djai | 1 Kor. 15:12 |
+| Kristus kuoli syntiemme tähden | Krist djai yuakơ tơlơi soh ta | 1 Kor. 15:3 |
+| hänet haudattiin | Ñu tŭ arăng dơ̱r | 1 Kor. 15:4 |
+| Kristus on noussut kuolleista | Krist hơmâo hơdip glaĭ laih mơ̆ng mơnuih djai | 1 Kor. 15:12 |
+| ilmestyä | pơƀuh rai | 1 Kor. 15:5 |
+| voitto (taistelussa) | tơlơi dưi hĭ | 1 Kor. 15:57 |
+| kiitos Jumalalle (huudahdus) | bơni kơ Ơi Adai yơh | 1 Kor. 15:57 |
+| viimeinen vihollinen | rŏh ayăt hơnăl tuč | 1 Kor. 15:26 |
+| silmänräpäyksessä | tañ kar hăng kơhơñet mơta | 1 Kor. 15:52 |
+| olkaa lujat | ƀing gih dŏ kơjăp bĕ | 1 Kor. 15:58 |
+| Jumalan armosta | yua mơ̆ng tơlơi khăp pap Ơi Adai | 1 Kor. 15:10 |
+| turha, turhaan | đôč đač | 1 Kor. 15:58 |
+
+### Lasten kertomuksia: Ester (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Ester | HʼEster | Est. 4:5 |
+| Mordokai | Mordekai | Est. 4:1 |
+| kuningatar | hơbia | Est. 4:14 |
+| palatsi, kuninkaan talo | sang pơtao | Est. 4:2 |
+| juutalaiset (Esterin kirjassa) | ƀing Yudah | Est. 4:3 |
+| kirje, kuninkaan käsky | hră pơtă | Est. 4:8 |
+| säkkivaate | ao tâo | Est. 4:1 |
+| tuhka | hơbâo tơpur | Est. 4:1 |
+| paastotkaa minun puolestani | kŏm ƀơ̆ng huă bĕ brơi kơ kâo | Est. 4:16 |
+
+### Rukous: Ps. 100 ja Ps. 127 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| riemuitkaa Herralle | ur dreo hơ̆k mơak bĕ kơ Yahweh | Ps. 100:1 |
+| palvelkaa Herraa iloiten | kơkuh pơpŭ bĕ kơ Yahweh hăng tơlơi hơ̆k kơdơ̆k | Ps. 100:2 |
+| iloiset laulut | khul tơlơi adoh mơak mơai | Ps. 100:2 |
+| me olemme hänen kansansa | ƀing ta jing ană plei Ñu | Ps. 100:3 |
+| Herra on hyvä | Ñu jing hiam klă | Ps. 100:5 |
+| jos Herra ei rakenna taloa | tơdah Yahweh ƀu ma̱n pơdơ̆ng đĭ sang ôh | Ps. 127:1 |
+| siunaus Herralta | tơlơi bơni hiam mơ̆ng Yahweh | Ps. 127:3 |
+| nuoli | ƀrŏm hraŏ | Ps. 127:4 |
+
+### Hautajaiset ja lohdutus: Jes. 40 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lohduttakaa minun kansaani | pơjuh pơalum bĕ ană plei Kâo | Jes. 40:1 |
+| Jumalan sana pysyy ikuisesti | boh hiăp Ơi Adai ta ăt dŏ kơjăp hlŏng lar | Jes. 40:8 |
+| valmistakaa tie Herralle | prap pre bĕ kơ jơlan Yahweh rai | Jes. 40:3 |
+| ruoho kuivuu | rơ̆k gliu hĭ | Jes. 40:7 |
+| kukka | bơnga | Jes. 40:7 |
+| kotka | čim si̱ng | Jes. 40:31 |
+| hän antaa väsyneelle voimaa | Ñu pha brơi tơlơi kơtang kơ pô gleh | Jes. 40:29 |
+| odottaa Herraa | čang tơguan amăng Yahweh | Jes. 40:31 |
+| lentää | pŏr | Jes. 40:31 |
+| käsivarsi | hơpăl tơngan | Jes. 40:11 |
+| vaaka | gai kơnăng | Jes. 40:12 |
+
+### Usko ja elämä: valossa vaeltaminen (1 Joh. 1) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jumala on valo | Ơi Adai jing tơlơi bơngač | 1 Joh. 1:5 |
+| vaeltaa valossa | rơbat amăng tơlơi bơngač | 1 Joh. 1:7 |
+| Jeesuksen veri puhdistaa meidät | drah Yang Yêsu pơrơgoh hĭ ƀing ta | 1 Joh. 1:7 |
+| jos me tunnustamme syntimme | tơdah ƀing ta pơhaih khul tơlơi soh ta | 1 Joh. 1:9 |
+| elämän sana | boh hiăp tơlơi hơdip | 1 Joh. 1:1 |
+| yhteys Isän kanssa | pơgop pơlir hăng Yang Ama | 1 Joh. 1:3 |
+| valehdella | ƀlŏr | 1 Joh. 1:6 |
+
+### Arki: Aika: lisää 2 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| huomenna | hrơi pơgi | 1 Kor. 15:32 |
+| 30 päivää | klâopluh hrơi | Est. 4:11 |
+| joka hetki | rĭm mông | 1 Kor. 15:30 |
+
+### Arki: Lyhyitä lauseita: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| korottakaa äänenne, älkää pelätkö | pơyơ̆ng đĭ bĕ asăp gih, anăm huĭ bra̱l ôh | Jes. 40:9 |
+| kuunnelkaa | hơmư̆ bĕ | 1 Kor. 15:51 |
+| minä lupaan | kâo ƀuăn | Luuk. 19:8 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, Ps. 1, Ps. 23, Ps. 46, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Joh. 4, Joh. 6, Joh. 14, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, Est. 4, Ps. 1, Ps. 23, Ps. 46, Ps. 51, Ps. 91, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 19, Joh. 4, Joh. 6, Joh. 14, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 11, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
