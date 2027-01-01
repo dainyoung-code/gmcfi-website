@@ -60,19 +60,19 @@ Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 | seurakunnan vanhimmat | ƀing kŏng tha Sang Ơi Adai | Ap. t. 20:17 |
 | uskovat | ƀing đaŏ | Ap. t. 20:7 |
 | nuori mies | tơdăm | Ap. t. 20:9 |
-| Herran päivä | Hrơi Khua Yang | Ilm. 1:10 |
+| Herran päivä (ei viikonpäivän nimenä) | Hrơi Khua Yang | Ilm. 1:10 |
 
 ## Viikonpäivät (VOV:n jarainkieliset uutiset)
-ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm
+ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm · su Hrơi Tơjuh (seurakunta)
 
 Älä käytä: "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 
 ## Seurakunnan vahvistamat
+- sunnuntai = Hrơi Tơjuh
 - nuoret = Ƀing hlak ai (sivustolla käytössä)
 - nuori mies = tơdăm (myös oikein, Ap. t. 20:9)
 
 ## Tarkistamatta (kysy seurakunnalta)
-- sunnuntai = Hrơi Khua Yang (arkikielessä?)
-- pyhäkoulu = Sang hrăm Hrơi Khua Yang
+- pyhäkoulu = Sang hrăm Hrơi Tơjuh
 - "Armo riittää" = Tơlơi khăp pap Ơi Adai djŏp
 - ylläpito = Pơkă, ja muut valikkojen ja painikkeiden sanat

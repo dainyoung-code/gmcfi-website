@@ -57,11 +57,11 @@ export const DEFAULT_CONTENT = {
   ],
   news: {
     label: { fi: "JUMALANPALVELUS", en: "WORSHIP SERVICE", vi: "THỜ PHƯỢNG", jra: "KƠKUH PƠPŬ" },
-    title: { fi: "Sunnuntain jumalanpalvelus", en: "Sunday worship service", vi: "Buổi thờ phượng Chủ nhật", jra: "Kơkuh pơpŭ Hrơi Khua Yang" },
+    title: { fi: "Sunnuntain jumalanpalvelus", en: "Sunday worship service", vi: "Buổi thờ phượng Chủ nhật", jra: "Kơkuh pơpŭ Hrơi Tơjuh" },
     text: {
       fi: "Kokoonnumme joka sunnuntai klo 10:00 yhteiseen jumalanpalvelukseen osoitteessa Kulmakatu 8, Raahe. Saarna, rukous, ylistys ja ehtoollinen. Kaikki ovat tervetulleita!",
       en: "We gather every Sunday at 10:00 for worship at Kulmakatu 8, Raahe. Preaching, prayer, praise and Holy Communion. Everyone is welcome!",
-      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!", jra: "Ƀing gơmơi pơjơnum hrŏm hơbĭt kơkuh pơpŭ rĭm Hrơi Khua Yang mông 10:00 pơ Kulmakatu 8, Raahe. Pơtô boh hiăp Ơi Adai, iâu laĭ, bơni hơơč laih anŭn Tơlơi Ƀơ̆ng Pơgop Khua Yang. Ƀing gơmơi tŭ ju̱m abih bang mơnuih!",
+      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!", jra: "Ƀing gơmơi pơjơnum hrŏm hơbĭt kơkuh pơpŭ rĭm Hrơi Tơjuh mông 10:00 pơ Kulmakatu 8, Raahe. Pơtô boh hiăp Ơi Adai, iâu laĭ, bơni hơơč laih anŭn Tơlơi Ƀơ̆ng Pơgop Khua Yang. Ƀing gơmơi tŭ ju̱m abih bang mơnuih!",
     },
     image: "",
   },
@@ -96,7 +96,7 @@ export const DEFAULT_CONTENT = {
   ],
   activities: [
     {
-      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Khua Yang" }, time: "10:00–12:00",
+      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Tơjuh" }, time: "10:00–12:00",
       title: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng", jra: "Kơkuh pơpŭ" },
       desc: {
         fi: "Yhteinen jumalanpalvelus saarnalla, rukouksella ja ylistyksellä.",
@@ -106,8 +106,8 @@ export const DEFAULT_CONTENT = {
       image: "", video: "",
     },
     {
-      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Khua Yang" }, time: "10:00–10:45",
-      title: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Khua Yang" },
+      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Tơjuh" }, time: "10:00–10:45",
+      title: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Tơjuh" },
       desc: {
         fi: "Lasten pyhäkoulu raamatunkertomuksin ja askarteluin.",
         en: "Sunday school for children with Bible stories and crafts.",
@@ -139,7 +139,7 @@ export const DEFAULT_CONTENT = {
   gallery: [
     { caption: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng", jra: "Kơkuh pơpŭ" }, image: "" },
     { caption: { fi: "Ylistys", en: "Praise", vi: "Ngợi khen", jra: "Bơni hơơč" }, image: "" },
-    { caption: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Khua Yang" }, image: "" },
+    { caption: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Tơjuh" }, image: "" },
     { caption: { fi: "Raamattupiiri", en: "Bible study", vi: "Học Kinh Thánh", jra: "Hrăm Hră Ơi Adai" }, image: "" },
     { caption: { fi: "Nuoret", en: "Youth", vi: "Thanh niên", jra: "Ƀing hlak ai" }, image: "" },
     { caption: { fi: "Yhteinen ateria", en: "Shared meal", vi: "Bữa ăn thông công", jra: "Ƀơ̆ng huă hrŏm" }, image: "" },
@@ -240,7 +240,7 @@ export const UI = {
     contactLabel: "PƠHIĂP HRŎM", contactTitle: "Pơhiăp hrŏm ƀing gơmơi",
     address: "ANIH DŎ", email: "EMAIL", phone: "TELEPHONE", service: "KƠKUH PƠPŬ",
     weekly: (day, time) => `Rĭm ${day} mông ${time}`,
-    weekdays: ["Hrơi Khua Yang", "Hrơi Sa", "Hrơi Dua", "Hrơi Klâo", "Hrơi Pă", "Hrơi Rơma", "Hrơi Năm"],
+    weekdays: ["Hrơi Tơjuh", "Hrơi Sa", "Hrơi Dua", "Hrơi Klâo", "Hrơi Pă", "Hrơi Rơma", "Hrơi Năm"],
     site: "WEB", admin: "Pơkă", close: "Pơđut", language: "Tơlơi pơhiăp",
   },
 };
