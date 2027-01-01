@@ -502,5 +502,9 @@ ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma 
 - nuori mies = tơdăm (myös oikein, Ap. t. 20:9)
 
 ## Tarkistamatta (kysy seurakunnalta)
+- alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
+- ilmoitukset = Tơlơi pơthâo (jumalanpalveluksen ohjelmassa)
+- kolehti = Gơnam pơyơr (Raamatussa: uhrilahja, Fil. 4:18)
+- saarnaaja = Pô pơtô (Raamatussa: opettaja)
 - pyhäkoulu = Sang hrăm Hrơi Tơjuh
 - ylläpito = Pơkă, ja muut valikkojen ja painikkeiden sanat
