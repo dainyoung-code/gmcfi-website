@@ -6,6 +6,7 @@ Luvun teksti: `https://www.bible.com/bible/894/<KIRJA>.<LUKU>.JBSV14` (esim. `1C
 Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 
 ## Säännöt
+0. Sanastoon kerätään sanoja vain Raamatusta (JBSV14). Ei uutisista eikä muista sanakirjoista.
 1. Käytä ensin tämän taulukon sanoja ja täsmälleen samoja merkkejä (ơ, ư, ƀ, ŏ, ĭ, ơ̆, ju̱m).
 2. Jos sana puuttuu, etsi se Raamatusta. Jos sitä ei löydy, lisää se kohtaan "Tarkistamatta".
 3. Seurakunnan jaraita puhuvan korjaus menee aina tämän listan edelle.
@@ -747,59 +748,101 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | laskea kädet päälle | ăh tơngan | Ap. t. 8:17 |
 | ottaa vastaan Pyhä Henki | tŭ mă Yang Bơngăt Hiam | Ap. t. 8:15 |
 
+### Arki: Tervehdykset ja kiitos (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tervehdys sinulle | Kơkuh kơ ih | Luuk. 1:28 |
+| terveisiä, tervehdys (viestissä) | tơlơi pơhiăp kơkuh | 3 Joh. 1:15 |
+| kiittää Jeesusta | bơni kơ Yêsu | Luuk. 17:16 |
+| kiittää, ylistää Jumalaa | bơni hơơč kơ Ơi Adai | Luuk. 17:18 |
+| mene hyvin (hyvästely) | nao hiam | Luuk. 17:19 |
+| rauha olkoon sinulle | rơkâo tơlơi rơnŭk rơno̱m dŏ hăng ih | 3 Joh. 1:15 |
+| rakas ystävä (puhuttelu) | Ơ gơyut khăp hơi | 3 Joh. 1:2 |
+| armahda meitä | pap mơñai brơi kơ ƀing gơmơi đa | Matt. 9:27 |
+| anna minulle anteeksi | rơkâo ih pap brơi kơ kâo đa | Luuk. 17:4 |
+
+### Arki: Sairaus ja paraneminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lääkäri | nai pơjrao | Matt. 9:12 |
+| terve | hiam drơi jan | Matt. 9:12 |
+| halvaantunut | rơwen rơwo | Matt. 9:2 |
+| sokea | bum mơta | Matt. 9:27 |
+| mykkä | kơmlô | Matt. 9:32 |
+| spitaalinen | ruă phŭng | Luuk. 17:12 |
+| paarit, makuumatto | kiao | Matt. 9:6 |
+| nouse ja kävele | tơgŭ bĕ laih anŭn rơbat nao bĕ | Matt. 9:5 |
+| ole rohkealla mielellä | dŏ kơjăp pran jua bĕ | Matt. 9:22 |
+| hän nukkuu | ñu dŏ pĭt | Mark. 5:39 |
+
 ### Värit (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| punainen | mriah | Matt. 27:28 |
-| valkoinen | kô̱̆ | Ps. 51:7 |
+| punainen | mriah | Ilm. 6:4 |
+| valkoinen | kô̱̆ | Ilm. 6:2 |
+| musta | jŭ̱ | Ilm. 6:5 |
+| kalpea | pur | Ilm. 6:8 |
 | vihreä, tuore | mơtah | 1 Moos. 1:30 |
+| sininen lanka | mơrai mik | 2 Moos. 25:4 |
+| purppuralanka | mơrai mla̱ng | 2 Moos. 25:4 |
+| helakanpunainen lanka | mơrai mriah huč | 2 Moos. 25:4 |
 
-### Arki: Tervehdykset ja lyhyet lauseet (VOV:n uutiset ja Glosbe, kirjoitusasu voi vaihdella)
+### Arki: Esineitä ja aineita (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| hei, tervehdys sinulle | Kơkuh kơ ih | Luuk. 1:28, Glosbe |
-| hei, opettaja | Kơkuh kơ nai pơtô | Glosbe |
-| anteeksi | pap mơñai | Glosbe |
-| ole hyvä, pyydän | rơkâo | Glosbe |
-| kiittää jotakuta | bơni kơ | Room. 16:4 |
+| hopea | amrăk | 2 Moos. 25:3 |
+| pronssi | ko̱ng | 2 Moos. 25:3 |
+| rauta | pơsơi | Mark. 5:4 |
+| pöytä | kơƀa̱ng | 2 Moos. 25:23 |
+| lampunjalka | tơkai kơđen | 2 Moos. 25:31 |
+| rengas | kong | 2 Moos. 25:12 |
+| kynä | gai čih | 3 Joh. 1:13 |
+| muste | ia hră | 3 Joh. 1:13 |
+| miekka | đao | Ilm. 6:4 |
+| sika | bơbui | Mark. 5:11 |
+| vene | sŏng | Mark. 5:2 |
 
-### Nykyajan sanat (VOV:n uutiset ja Glosbe, kirjoitusasu voi vaihdella)
+### Usko ja elämä: armo ja usko (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| koulu | sang hră | VOV |
-| oppilas | čơđai sang hră | VOV |
-| opiskella | hrăm hră | VOV |
-| sairaala, terveysasema | sang ia jrao | VOV |
-| lääkäri (mies) | ơi ia jrao | VOV |
-| lääkäri | nai ia jrao | Glosbe |
-| terveys | tơlơi suaih pral | VOV |
-| puhelin | telephôn | VOV |
-| älypuhelin | telephôn rơgơi | VOV |
-| sähkö | apui lơtrik | VOV |
-| internet | plang internet | VOV |
-| auto, ajoneuvo | rơdêh | VOV |
+| lisää meille uskoa | djru pơkơtang brơi tơlơi đaŏ gơmơi bĕ | Luuk. 17:5 |
+| uskosi on parantanut sinut | tơlơi đaŏ ih hơmâo pơsuaih hĭ laih ih | Matt. 9:22 |
+| älä pelkää, usko vain | anăm huĭ ôh, kơnơ̆ng đaŏ kơnang đôč | Mark. 5:36 |
+| syntisi annetaan sinulle anteeksi | tơlơi soh ih Kâo pap brơi laih | Matt. 9:2 |
+| katua syntiä | kơhma̱l tơlơi soh | Luuk. 17:3 |
+| vanhurskaat | ƀing mơnuih tơpă hơnơ̆ng | Matt. 9:13 |
+| syntiset | ƀing mơnuih soh sat | Matt. 9:13 |
+| liiton arkki | Hip Tơlơi Pơgop | 2 Moos. 25:10 |
+| Karitsa (Jeesus) | Ană Triu | Ilm. 6:1 |
+| valtaistuin | grê pơtao | Ps. 103:19 |
+
+### Rukous: Ps. 103 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ylistä Herraa | bơni hơơč bĕ kơ Yahweh | Ps. 103:1 |
+| pyhä nimi | anăn rơgoh hiam | Ps. 103:1 |
+| älä unohda | anăm wơr bĭt hĭ ôh | Ps. 103:2 |
+| Herra on armollinen ja laupias | Yahweh thâo pap laih anŭn thâo glưh pran jua | Ps. 103:8 |
+| hidas vihastumaan | akaih hil | Ps. 103:8 |
+
+### Seurakunta: sadonkorjuu ja työ (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| sadonkorjuun aika | bơyan pĕ hơpuă | Matt. 9:38 |
+| työntekijät | ƀing mă bruă | Matt. 9:37 |
+| palvelija | ding kơna | Luuk. 17:10 |
+| synagoga | sang pơjơnum | Matt. 9:35 |
+| tehdä työtä yhdessä | mă bruă hrŏm hơbĭt | 3 Joh. 1:8 |
+| vieraat | ƀing tuai | 3 Joh. 1:5 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ruut 1, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 104, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 25, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, 2 Moos. 25, Ruut 1, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 103, Ps. 104, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 9, Matt. 25, Matt. 28, Mark. 5, Luuk. 10, Luuk. 15, Luuk. 17, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
-
-## Viikonpäivät (VOV:n jarainkieliset uutiset)
-| Suomi | Jarai | Kohta |
-|---|---|---|
-| maanantai | Hrơi Sa | VOV |
-| tiistai | Hrơi Dua | VOV |
-| keskiviikko | Hrơi Klâo | VOV |
-| torstai | Hrơi Pă | VOV |
-| perjantai | Hrơi Rơma | VOV |
-| lauantai | Hrơi Năm | VOV |
-| sunnuntai | Hrơi Tơjuh | Seurakunta |
-
-Älä käytä: "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 
 ## Seurakunnan vahvistamat
 | Suomi | Jarai | Kohta |
@@ -811,8 +854,8 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 
 ## Tarkistamatta (kysy seurakunnalta)
 - kiitos (arkikielessä): bơni kơ ih?
-- näkemiin
-- musta, sininen, keltainen
+- keltainen
+- viikonpäivät ma–la sivuston ajoissa: Hrơi Sa, Dua, Klâo, Pă, Rơma, Năm (eivät ole Raamatusta). Älä käytä "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
 - ilmoitukset = Tơlơi pơthâo (jumalanpalveluksen ohjelmassa)
 - saarnaaja = Pô pơtô (Raamatussa: opettaja)
