@@ -192,11 +192,75 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | joka päivä | rĭm hrơi | Ap. t. 2:47 |
 | ruoka | gơnam ƀơ̆ng huă | Matt. 6:11 |
 
+### Joulu (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jeesus-lapsi | Ană Nge | Matt. 2:11 |
+| Maria / Joosef | HʼMari / Yôsêp | Matt. 2:11, 13 |
+| Betlehem | plei Bêtlehem | Matt. 2:5 |
+| tietäjät | ƀing rơgơi | Matt. 2:7 |
+| tähti | pơtŭ | Matt. 2:2 |
+| kuningas | pơtao | Matt. 2:2 |
+| profeetta | pô pơala | Matt. 2:5 |
+| lahjat | gơnam brơi pơyơr | Matt. 2:11 |
+| kulta | mah | Matt. 2:11 |
+
+### Pääsiäinen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hän on noussut kuolleista | Ñu hơmâo hơdip glaĭ laih | Luuk. 24:6 |
+| hauta | pơsat | Luuk. 24:2 |
+| kolmantena päivänä | ƀơi hrơi tal klâo | Luuk. 24:7 |
+| ristiinnaulita | pŏng ƀơi kơyâo bơrơkal | Luuk. 24:7 |
+| kivi | boh pơtâo | Luuk. 24:2 |
+| varhain aamulla | ưm mơguah | Luuk. 24:1 |
+| yksitoista apostolia | pluh-sa čô ding kơna pơjao | Luuk. 24:9 |
+
+### Häät ja avioliitto (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| aviomies / vaimo | rơkơi / bơnai | Ef. 5:22-25 |
+| aviopari | rơkơi bơnai | Mark. 10 (otsikko) |
+| mennä naimisiin, ottaa puoliso | pơdŏ rơkơi bơnai | 1 Tim. 4:3 |
+| morsian | neh hơđŭ | Ilm. 21:2, 9 |
+| yhdeksi tuleminen | pơgop sa | Ef. 5:31 |
+| he tulevat yhdeksi lihaksi | dua gơñu jing hĭ sa drơi jan | 1 Moos. 2:24 |
+| sopiva auttaja | pô djru djơ̆ lăp | 1 Moos. 2:18 |
+| erottaa | pơčơlah | Mark. 10:9 |
+
+### Hautajaiset ja toivo (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| suru | tơlơi rơngot hơning | 1 Tess. 4:13 |
+| itku | tơlơi čŏk hia | Ilm. 21:4 |
+| kyyneleet | ia mơta | Ilm. 21:4 |
+| kipu | tơlơi ruă nuă | Ilm. 21:4 |
+| kuolema | tơlơi djai | Ilm. 21:4 |
+| ikuisesti Herran kanssa | hrŏm hơbĭt hăng Khua Yang hlŏng lar | 1 Tess. 4:17 |
+| Jeesus tulee takaisin | Yang Yêsu či rai dơ̆ng | 1 Tess. 4 (otsikko) |
+| rohkaiskaa toisianne | pơtrŭt pơkơjăp bĕ kơ tơdruă | 1 Tess. 4:18 |
+| uusi taivas, uusi maa | adai phrâo, lŏn tơnah phrâo | Ilm. 21:1 |
+| taivaassa | amăng adai adih | Mark. 10:21 |
+
+### Pyhäkoulu ja lapset (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jeesus siunaa lapsia | Yêsu bơni hiam kơ ƀing čơđai | Mark. 10 (otsikko) |
+| antakaa lasten tulla | brơi bĕ kơ ƀing čơđai rai | Mark. 10:14 |
+| opettaja | nai | Mark. 10:17 |
+| laulut | tơlơi adoh | Ef. 5:19 |
+| puutarha | đang | 1 Moos. 2:8 |
+| joki | ia krong | 1 Moos. 2:10 |
+| sade | ia hơjan | 1 Moos. 2:5 |
+| lintu | čim brĭm | 1 Moos. 2:19 |
+| villieläimet / kotieläimet | hlô mơnơ̆ng glai / hlô mơnơ̆ng rong | 1 Moos. 2:20 |
+| hedelmä | boh čroh | 1 Moos. 2:16 |
+
 ### Epävarmat (älä käytä tarkistamatta)
-ilta = klăm · hedelmä = boh čroh · tähdet = khul pơtŭ · esimerkki = tơlơi hơmutu
+ilta = klăm · esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 2 Moos. 20, Ps. 23, Matt. 28, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 6, 1 Tim. 4, 1 Joh. 4. Osittain: Matt. 6, Ap. t. 20, 2 Kor. 12, Ef. 2.
+Kokonaan tekstinä: 1 Moos. 2, 2 Moos. 20, Ps. 23, Matt. 28, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, 1 Tess. 4, 1 Tim. 4, 1 Joh. 4. Osittain: Matt. 2, Matt. 6, Mark. 10, Luuk. 24, Ap. t. 20, 2 Kor. 12, Ef. 2, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
