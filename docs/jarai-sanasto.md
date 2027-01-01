@@ -6714,7 +6714,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | prostituoitu | đah kơmơi rĭh răm | 3 Moos. 21:7 |
 | vauras, hyvinvoiva | jơna̱p | 5 Moos. 31:20 |
 
-### Arki: Koulu: kirja ja oppiminen (luettu suoraan JBSV14:stä)
+### Arki: Oppiminen: kirja ja lukeminen (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
 | viisas ja oppinut | rơgơi kơhơnâo | Dan. 1:4 |

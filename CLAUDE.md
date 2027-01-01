@@ -11,3 +11,4 @@ Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-san
 - Sanat tulevat suoraan tiedostosta `docs/jarai-sanasto.md`, joten uusi sana näkyy julkaisun jälkeen. Lukua ja jaetta ei näytetä (käyttäjän toive).
 - Kääntäjä tarvitsee pikkusanat: pidä osio "Pikkusanat" ajan tasalla.
 - Fontti `src/fonts/` on Noto Sansista leikattu: jos sanastoon tulee uusi kirjain, tarkista että se on fontissa.
+- Uusien sanojen keruu: `tools/uudet-sanat.js` näyttää luvusta vain sanat, joita sanastossa ei ole; `tools/lisaa-sanat.py tiedosto.txt` lisää ne (`# Otsikko`, `suomi | jarai | Kohta`, `& luku` = uudet sanat poimittu, `@ luku` = luettu kokonaan). Katso ensin sanaston lopusta, mitkä luvut on jo käyty läpi.
