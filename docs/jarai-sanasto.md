@@ -846,7 +846,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | maan raja | guai lŏn | Joos. 1:4 |
 | ranta | ha̱ng ia | Joh. 6:25 |
 | järvi | ia dơnao | Joh. 6:1 |
-| kaivo | ia dơmun | Joh. 4:6 |
+| kaivo | ia dơmun, ia dơmŭn | Joh. 4:6, 1 Moos. 21:19 |
 | pääkaupunki | plei phŭn | Joh. 4:20 |
 | vankila | sang mơnă | Mark. 1:14 |
 | täällä | pơ anai | Joh. 6:9 |
@@ -1575,7 +1575,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Arki: Esineitä ja aineita: lisää (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| syntymäpäivä | hrơi tơkeng | Matt. 14:6 |
+| syntymäpäivä | hrơi tơkeng, hrơi hơdơr kơ hrơi tơkeng | Matt. 14:6, Mark. 6:21 |
 | maito | ia tơsâo | 2 Moos. 3:8 |
 | neula | jrum | Luuk. 18:25 |
 | kirje | hră | 2 Kun. 5:6 |
@@ -2786,11 +2786,75 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kesyttää | pơsăng | Jaak. 3:7 |
 | myrkky | ia akăm djai | Jaak. 3:8 |
 
+### Lasten kertomuksia: Iisak syntyy (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra teki Saaralle niin kuin oli luvannut | Ñu hơmâo ngă brơi kơ HʼSarah kar hăng Ñu hơmâo ƀuăn laih | 1 Moos. 21:1 |
+| Abraham oli sata vuotta vanha | Abraham hlak sa-rơtuh thŭn | 1 Moos. 21:5 |
+| Jumala on antanut minulle syyn nauraa | Ơi Adai hơmâo ngă brơi kơ kâo klao mơak | 1 Moos. 21:6 |
+| Ismael | Yismaêl | 1 Moos. 21:9 |
+| Hagar | HʼHagar | 1 Moos. 21:9 |
+| lapsi kasvoi | čơđai anŭn prŏng tui | 1 Moos. 21:8 |
+| vesi loppui | ia mơñum abih laih | 1 Moos. 21:15 |
+| Jumala kuuli pojan itkun | Ơi Adai hơmư̆ asăp Yismaêl hia | 1 Moos. 21:17 |
+| mikä sinun on? | hơget hơmâo tơlơi truh lĕ? | 1 Moos. 21:17 |
+| Jumala avasi hänen silmänsä | Ơi Adai pŏk mơta HʼHagar | 1 Moos. 21:19 |
+| Jumala on sinun kanssasi kaikessa, mitä teet | Ơi Adai dŏ hrŏm hăng ih amăng abih bang tơlơi ih ngă | 1 Moos. 21:22 |
+| iankaikkinen Jumala | Ơi Adai Hlŏng Lar | 1 Moos. 21:33 |
+
+### Saarna: Jes. 43, älä pelkää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| älä pelkää, minä olen lunastanut sinut | anăm huĭ ôh, yuakơ Kâo hơmâo song mă laih ƀing gih | Jes. 43:1 |
+| te kuulutte minulle | ƀing gih jing lŏm kơ Kâo | Jes. 43:1 |
+| kun te kuljette syvien vesien läpi, minä olen teidän kanssanne | tơdang ƀing gih rơbat găn khul ia dơlăm, Kâo či dŏ hăng ƀing gih | Jes. 43:2 |
+| te olette minulle kalliita | ƀing gih jing yom pơphan ƀơi anăp Kâo | Jes. 43:4 |
+| te olette minun todistajiani | ƀing gih yơh jing ƀing ngă gơ̆ng jơlan Kâo | Jes. 43:10 |
+| ei ole muuta pelastajaa kuin minä | rơngiao kơ Kâo ƀu hơmâo pô pơklaih pă dơ̆ng tah | Jes. 43:11 |
+| katsokaa, minä teen uutta | lăng bĕ, ră anai Kâo hlak ngă sa tơlơi phrâo | Jes. 43:19 |
+| tie autiomaahan | jơlan amăng tơdron ha̱r | Jes. 43:19 |
+| Herra antaa teidän rikkomuksenne anteeksi | Kâo, Yahweh yơh, jing Pô pap brơi khul tơlơi wĕ wŏ gih | Jes. 43:25 |
+
+### Lasten kertomuksia: viisi leipää ja kaksi kalaa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tulkaa hiljaiseen paikkaan ja levätkää vähän | rai hrŏm hăng Kâo bĕ pơ anih rơiăt laih anŭn pơdơi ƀiă | Mark. 6:31 |
+| he olivat kuin lampaat ilman paimenta | ƀing gơñu kar hăng triu ƀu hơmâo pô wai | Mark. 6:34 |
+| on jo myöhä | mông anai klăm mơmŏt laih | Mark. 6:35 |
+| antakaa te heille syötävää | ƀing gih yơh pha brơi kơ ƀing gơñu gơnam ƀơ̆ng | Mark. 6:37 |
+| montako leipää teillä on? | hơdôm tơlŏ ƀañ tơpŭng ƀing gih hơmâo lĕ? | Mark. 6:38 |
+| viisi leipää ja kaksi kalaa | rơma tơlŏ ƀañ tơpŭng hăng dua drơi akan | Mark. 6:38 |
+| istua vihreälle ruoholle | dŏ be̱r ƀơi rơ̆k mơda | Mark. 6:39 |
+| kaikki söivät ja tulivat kylläisiksi | abih bang ƀing mơnuih lu anŭn ƀơ̆ng trơi hrăp | Mark. 6:42 |
+| kaksitoista korillista | pluh-dua bai | Mark. 6:43 |
+| viisituhatta miestä | rơma-rơbâo čô | Mark. 6:44 |
+| Jeesus käveli veden päällä | Yêsu rơbat ƀơi ngŏ jơlah ia | Mark. 6:49 |
+| olkaa rauhassa, minä tässä | dŏ hơđơ̆ng bĕ! Kâo yơh anai | Mark. 6:50 |
+| soutaa | waih sŏng | Mark. 6:48 |
+
+### Arki: Aika: syntymäpäivä ja ostokset (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kutsuvieraat juhlassa | ƀing tuai rai ƀơ̆ng huă | Mark. 6:22 |
+| pyydä minulta, mitä haluat | rơkâo kơ kâo bĕ hơget tơlơi ih kiăng | Mark. 6:22 |
+| tori, kauppapaikka | anih sĭ mơnia | Mark. 6:56 |
+| ympäristön kylät | plei pla jum dar anai | Mark. 6:36 |
+
+### Saarna: 2 Tim. 1 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| minä kiitän Jumalaa | kâo bơni kơ Ơi Adai | 2 Tim. 1:3 |
+| muistan sinua rukouksissani yötä päivää | tơdang hrơi hăng mlam yơh kâo hơdơr nanao iâu laĭ kơ ih | 2 Tim. 1:3 |
+| isoäiti | yă | 2 Tim. 1:5 |
+| Jumala ei tee meitä pelkureiksi | Ơi Adai ƀu pơhuĭ kơ ƀing ta kiăng kơ mă bruă kơ Ñu ôh | 2 Tim. 1:7 |
+| älä häpeä todistaa Herrastamme | anăm mlâo ôh kiăng kơ ngă gơ̆ng jơlan kơ tơlơi Khua Yang ta | 2 Tim. 1:8 |
+| minä tiedän, keneen uskon | kâo thâo krăn hlơi pô kâo hơmâo đaŏ kơnang laih | 2 Tim. 1:12 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 9, Jes. 40, Jes. 53, Jes. 55, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 21, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 9, Jes. 40, Jes. 43, Jes. 53, Jes. 55, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 6, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 1, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -2806,6 +2870,7 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 ## Tarkistamatta (kysy seurakunnalta)
 - kesä, kuiva kausi: Raamatussa kaksi kirjoitustapaa, phang (Sananl. 6:8) ja pha̱ng (1 Moos. 8:22). Kysy puhujalta, kumpi on oikein.
 - kerjätä: Raamatussa kaksi kirjoitustapaa, da̱n (Ap. t. 3:2, Mark. 10:46) ja dan (Luuk. 18:35). Kysy puhujalta, kumpi on oikein.
+- kaivo: Raamatussa kaksi kirjoitustapaa, dơmun (Joh. 4:6) ja dơmŭn (1 Moos. 21:19). Kysy puhujalta, kumpi on oikein.
 - kiitos (arkikielessä): bơni kơ ih? (Raamatussa 1 Moos. 18:5 vieraat vastaavat kutsuun: bơni kơ ih yơh; Joh. 11:41 Jeesus kiittää Isää: Kâo bơni kơ Ih. Kysy puhujalta, sanotaanko näin arjessa.)
 - viikonpäivät ma–la sivuston ajoissa: Hrơi Sa, Dua, Klâo, Pă, Rơma, Năm (eivät ole Raamatusta). Älä käytä "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
