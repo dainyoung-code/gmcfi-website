@@ -317,11 +317,68 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | vuori, kukkula | čư̆, bŏl čư̆ | Matt. 5:1, 14 |
 | aurinko / kuu | yang hrơi / yang blan | Ps. 121:6 |
 
+### Seurakunta: lisää tehtäviä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| pastori | pô pơtô pơjao | Ef. 4:11 |
+| opettaja (seurakunnassa) | nai pơtô | Ef. 4:11 |
+| evankelista | pô hyu pơlar tơlơi pơthâo hiam | Ef. 4:11 |
+| ylin paimen (Kristus) | Pô Khua Wai Triu | 1 Piet. 5:4 |
+| armolahja | tơlơi brơi pơyơr | 1 Kor. 12:4 |
+| ruumiin jäsen, osa | črăn | 1 Kor. 12:12 |
+| te olette Kristuksen ruumis | ƀing gih jing drơi jan Krist | 1 Kor. 12:27 |
+| yksi Herra, yksi usko, yksi kaste | sa Khua Yang, sa tơlơi đaŏ, sa tơlơi baptem | Ef. 4:5 |
+| tervehtikää toisianne | pơhiăp kơkuh bĕ kơ tơdruă | 1 Piet. 5:14 |
+
+### Usko ja uusi elämä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| syntyä uudesti | tŭ tơkeng dơ̆ng kơ phrâo | Joh. 3:3 |
+| ainoa Poika | Ană kơnơ̆ng ha čô | Joh. 3:18 |
+| uskoa minuun | đaŏ kơnang kơ Kâo | Joh. 3:15 |
+| pysyä yhdessä (Kristuksessa) | dŏ kle̱p pơgop sa | Joh. 15:4 |
+| viinipuu / oksa | phŭn hrĕ boh kơƀâo / than | Joh. 15:5 |
+| kantaa hedelmää | pơtơbiă rai boh čroh | Joh. 15:5 |
+| rakastakaa toisianne | khăp bĕ kơ tơdruă gih | Joh. 15:12 |
+| valita | ruah mă | Joh. 15:16 |
+| turvapaikka | anih dŏ kơđap | Ps. 91:2 |
+| Kaikkivaltias | Pô Dưi Kơtang | Ps. 91:1, Ilm. 1:8 |
+| Korkein | Pô Glông Hloh | Ps. 91:1 |
+| huoli | tơlơi ƀlơ̆ng bơngơ̆t | 1 Piet. 5:7 |
+
+### Nooan arkki (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Nooa | Noah | 1 Moos. 7:1 |
+| arkki, laiva | kŏmpăn | 1 Moos. 7:1 |
+| vedenpaisumus | ia li̱ng | 1 Moos. 7:6 |
+| uros ja naaras (pari) | tơno ania | 1 Moos. 7:2 |
+| 40 päivää ja 40 yötä | pă̱pluh hrơi pă̱pluh mlam | 1 Moos. 7:12 |
+| miniä | hơđŭ | 1 Moos. 7:7 |
+
+### Numerot (luettu suoraan JBSV14:stä)
+| Numero | Jarai | Kohta |
+|---|---|---|
+| 1 | sa | Ef. 4:5 |
+| 2 | dua | Luuk. 15:11 |
+| 3 | klâo | 1 Moos. 7:13 |
+| 4 | pă̱ | 1 Moos. 2:10 |
+| 5 | rơma | Ap. t. 20:6 |
+| 6 | năm | 2 Moos. 20:9 |
+| 7 | tơjuh | 1 Moos. 7:4 |
+| 8 | sapăn | Luuk. 13:11 (pluh-sapăn = 18) |
+| 9 | duapăn | Luuk. 15:4 (duapănpluh-duapăn = 99) |
+| 10 | pluh | Luuk. 15:8 |
+| 11 | pluh-sa | Luuk. 24:9 |
+| 40 | pă̱pluh | 1 Moos. 7:12 |
+| 100 | sa-rơtuh | Luuk. 15:4 |
+| 1000 | sa-rơbâo | Ps. 91:7 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 ilta = klăm · esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 2, 2 Moos. 20, Ps. 23, Ps. 121, Ps. 150, Matt. 28, Luuk. 15, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Joh. 4. Osittain: Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 24, Ap. t. 20, 2 Kor. 12, Ef. 2, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Matt. 28, Luuk. 15, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Piet. 5, 1 Joh. 4. Osittain: Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 24, Joh. 3, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
