@@ -1904,7 +1904,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | elämän veden virta | krong ia tơlơi hơdip | Ilm. 22:1 |
 | yötä ei enää ole | ƀu hơmâo mơmŏt mlam dơ̆ng tah | Ilm. 22:5 |
 | he näkevät hänen kasvonsa | ƀing gơñu či ƀuh ƀô̆ mơta Ñu | Ilm. 22:4 |
-| minä tulen pian | Kâo či rai tañ biă mă | Ilm. 22:12 |
+| minä tulen pian | Kâo či rai tañ biă mă, Kâo či rai tañ yơh | Ilm. 22:12, Ilm. 3:11 |
 | Alfa ja Omega | Alpha laih anŭn Omega | Ilm. 22:13 |
 | ensimmäinen ja viimeinen | Pô Blung Hlâo laih anŭn Pô Hơnăl Tuč | Ilm. 22:13 |
 | kointähti | Pơtŭ Sêng Guah | Ilm. 22:16 |
@@ -2525,7 +2525,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | miksi te pelkäätte? | yua hơget ƀing gih huĭ bra̱l lĕ? | Mark. 4:40 |
 | tuuli ja aallotkin tottelevat häntä | angĭn hăng jơlah ia ăt gưt tui Ñu | Mark. 4:41 |
 | kylvää siemeniä | sai pơjĕh | Mark. 4:3 |
-| jolla on korvat, se kuulkoon | hlơi pô hơmâo tơngia kiăng kơ hơmư̆, brơi kơ ñu pơđi̱ng hơmư̆ bĕ | Mark. 4:23 |
+| jolla on korvat, se kuulkoon | hlơi pô hơmâo tơngia kiăng kơ hơmư̆, brơi kơ ñu pơđi̱ng hơmư̆ bĕ, hlơi pô hơmâo tơngia kiăng kơ hơmư̆, brơi kơ ñu hơmư̆ bĕ | Mark. 4:23, Ilm. 3:6 |
 | tähkä | mŭng | Mark. 4:28 |
 
 ### Seurakunta: Mark. 10, lasten siunaaminen ja avioliitto (luettu suoraan JBSV14:stä)
@@ -2628,7 +2628,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | uudeksi minä teen kaiken | Kâo pơjing abih bang tơlơi mơnơ̆ng jing phrâo | Ilm. 21:5 |
 | minä olen alku ja loppu | Kâo jing Pô Blung Hlâo laih anŭn Hơnăl Tuč | Ilm. 21:6 |
 | siellä ei ole yötä | ƀu hơmâo mlam dơ̆ng tah pơ anih anŭn | Ilm. 21:25 |
-| elämän kirja | hră tơlơi hơdip | Ilm. 21:27 |
+| elämän kirja | hră tơlơi hơdip, sŏp hră tơlơi hơdip | Ilm. 21:27, Ilm. 3:5 |
 
 ### Arki: Tervehdykset: terveiset ja hyvästit (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -4938,7 +4938,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Suomi | Jarai | Kohta |
 |---|---|---|
 | aamulla, päivällä ja illalla | mơguah, hrơi dơ̆ng laih anŭn mơmŏt | Ps. 55:17 |
-| joka aamu | rĭm mơguah | Ps. 88:13 |
+| joka aamu | rĭm mơguah, amăng rĭm mơguah | Ps. 88:13, Ps. 92:2 |
 
 ### Arki: Luonto ja eläimet: lisää 13 (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -5108,11 +5108,248 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | likaiset, huonot vaatteet | sum ao djăh djap | Jaak. 2:2 |
 | aamutähti | pơtŭ sing guah | 2 Piet. 1:19 |
 
+### Seurakunta: jumalanpalveluksen aloitus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mennään Herran huoneeseen | brơi kơ ƀing ta đĭ nao bĕ pơ Sang Yang Yahweh | Ps. 122:1 |
+| nyt me olemme tulleet tänne | ră anai ƀing gơmơi truh pơ anai laih | Ps. 122:2 |
+| lähestykäämme Jumalaa | brơi bĕ kơ ƀing ta nao jĕ pơ Ơi Adai | Hepr. 10:22 |
+| älkäämme jättäkö seurakunnan yhteisiä kokouksia | ƀing ta anăm ngă ngưi ngai hĭ ôh kơ tơlơi pơjơnum hrŏm hơbĭt | Hepr. 10:25 |
+| rohkaiskaamme toisiamme | brơi kơ ƀing ta pơtrŭt pơđu̱r bĕ kơ tơdruă ta | Hepr. 10:25 |
+| armo ja rauha Jumalalta, meidän Isältämme | tơlơi khăp pap hăng tơlơi rơnŭk rơno̱m mơ̆ng Ơi Adai Ama ta | Room. 1:7 |
+| olkoon teidän kanssanne | dŏ hrŏm hăng ƀing gih | Room. 1:7 |
+
+### Seurakunta: ylistys ja laulu (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| laulakaa Herralle uusi laulu | adoh bơni bĕ kơ Yahweh sa tơlơi adoh phrâo | Ps. 96:1 |
+| julistakaa joka päivä hyvää sanomaa | amăng rĭm hrơi pơhiăp pơhaih bĕ tơlơi hiam | Ps. 96:2 |
+| tuokaa lahjanne Herralle | ba rai bĕ gơnam pơyơr gih | Ps. 96:8 |
+| Herra on kuningas | Yahweh yơh git gai wai lăng | Ps. 96:10 |
+| laulakaa ja soittakaa Herralle | adoh bơni bĕ kơ Yahweh hăng go̱ng trưng | Ps. 98:5 |
+| hän on tehnyt ihmeellisiä tekoja | Ñu hơmâo ngă laih khul tơlơi bruă yom pơphan | Ps. 98:1 |
+| kohottakaa kätenne | yơr đĭ bĕ tơngan gih | Ps. 134:2 |
+| ylistän sinua, Herra, koko sydämestäni | kâo či bơni hơơč kơ Ih, Ơ Yahweh hơi, hăng abih pran jua kâo | Ps. 138:1 |
+| kun rukoilin, sinä vastasit minulle | tơdang kâo kwưh iâu, Ih laĭ glaĭ kơ kâo | Ps. 138:3 |
+| ylistäkää hänen nimeään tanssien | bơni hơơč bĕ kơ anăn Ñu hăng tơlơi yŭn suang | Ps. 149:3 |
+| Herra iloitsee kansastaan | Ñu hơ̆k mơak hăng ƀing ană plei Ñu | Ps. 149:4 |
+| sinä olet arvollinen | Ih yơh jing Pô năng lăp | Ilm. 5:9 |
+| Karitsa on arvollinen | năng lăp yơh jing Ană Triu | Ilm. 5:12 |
+| ylistys, kunnia ja kirkkaus | tơlơi bơni hơơč, tơlơi pơpŭ pơyom, tơlơi ang yang | Ilm. 5:13 |
+
+### Seurakunta: siunaus ja lähettäminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herran Jeesuksen Kristuksen armo | tơlơi khăp pap Khua Yang Yêsu Krist | 2 Kor. 13:14 |
+| Pyhän Hengen osallisuus | tơlơi pơgop pơlir Yang Bơngăt Hiam | 2 Kor. 13:14 |
+| olkoon teidän kaikkien kanssa | dŏ hrŏm hăng abih bang ƀing gih | 2 Kor. 13:14 |
+| rakkauden ja rauhan Jumala on teidän kanssanne | Ơi Adai tơlơi khăp hăng tơlơi rơnŭk rơno̱m či dŏ hăng ƀing gih | 2 Kor. 13:11 |
+| olkaa yksimielisiä ja eläkää rauhassa | pơtŭ ư hăng tơdruă, hơdip rơnŭk rơno̱m | 2 Kor. 13:11 |
+| kaikki uskovat lähettävät teille terveisiä | abih bang ƀing đaŏ mơit hơdôm tơlơi pơhiăp kơkuh gơñu kơ ƀing gih | 2 Kor. 13:13 |
+| voikaa hyvin! | dŏ hiam hŏ | Ap. t. 15:29 |
+
+### Seurakunta: seurakunnan elämä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Kristukseen uskovat, kristityt | Ƀing Đaŏ Krist | Ap. t. 11:26 |
+| uskovat veljet ja sisaret | ƀing ayŏng adơi đaŏ | Ap. t. 11:29 |
+| monet tulivat uskoon | hơmâo lu mơnuih biă mă mŭt đaŏ kơnang kơ Khua Yang | Ap. t. 11:24 |
+| pysykää Herrassa koko sydämestänne | tŏ tui đaŏ kơnang hlo̱m ƀo̱m kơ Khua Yang | Ap. t. 11:23 |
+| lähettää rahaa uskovien avuksi | mơit prăk djru kơ ƀing ayŏng adơi đaŏ | Ap. t. 11:29 |
+| kokoontua pohtimaan asiaa | pơjơnum glaĭ kiăng kơ kơsem pơmĭn | Ap. t. 15:6 |
+| käykäämme tervehtimässä uskovia veljiä | čuă ngui bĕ ƀing ayŏng adơi | Ap. t. 15:36 |
+| vahvistaa seurakuntia | pơkơjăp gah mơyang kơ ƀing Sang Ơi Adai | Ap. t. 15:41 |
+| Jumala tuntee ihmisen sydämen | Ơi Adai, jing Pô thâo krăn pran jua mơnuih | Ap. t. 15:8 |
+| muistaa auttaa köyhiä | hơdơr djru nanao kơ ƀing ƀun rin | Gal. 2:10 |
+| seurakunnan kaitsijat | ƀing khua wai lăng Sang Ơi Adai | Tit. 1:5 |
+| vieraanvarainen ihminen | pô rơhao rơhmač ju̱m arăng | Tit. 1:8 |
+| jokainen käyttäköön lahjaa, jonka Jumala on hänelle antanut | rĭm čô khŏm yua bĕ tơlơi brơi pơyơr Ơi Adai pha brơi kơ ñu | 1 Piet. 4:10 |
+| olkaa vieraanvaraisia toisillenne | brơi kơ ƀing gih thâo mơak ju̱m kơ tơdruă gih | 1 Piet. 4:9 |
+
+### Usko ja elämä: uskovan elämä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Kristus elää minussa | Krist yơh hơdip amăng kâo | Gal. 2:20 |
+| hän rakasti minua ja antoi itsensä puolestani | Pô khăp kơ kâo hăng pơsăn hĭ Ñu pô yuakơ kâo | Gal. 2:20 |
+| te olette kaikki Jumalan lapsia | abih bang ƀing gih jing ƀing ană bă Ơi Adai | Gal. 3:26 |
+| me olemme Jumalan lapsia | ƀing ta jing ană bă Ơi Adai | 1 Joh. 5:19 |
+| Jumala on antanut meille iankaikkisen elämän | Ơi Adai hơmâo brơi laih kơ ƀing ta tơlơi hơdip hlŏng lar | 1 Joh. 5:11 |
+| jolla on Poika, sillä on elämä | hlơi pô hơmâo Yang Ană, ñu anŭn hơmâo tơlơi hơdip | 1 Joh. 5:12 |
+| hän kuulee meitä | Ñu hơmư̆ ƀing ta | 1 Joh. 5:14 |
+| totella Jumalan käskyjä | ngă tui khul tơlơi Ñu pơđar | 1 Joh. 5:2 |
+| älkää rakastako maailmaa | anăm khăp kơ lŏn tơnah | 1 Joh. 2:15 |
+| pysykää Kristuksessa | dŏ kle̱p bĕ amăng Krist | 1 Joh. 2:27 |
+| en häpeä evankeliumia | kâo ƀu mlâo mlañ ôh kơ Tơlơi Pơthâo Hiam | Room. 1:16 |
+| vanhurskas saa elää uskosta | mơnuih tơpă hơnơ̆ng či hơdip yua mơ̆ng tơlơi đaŏ kơnang | Room. 1:17 |
+| kasvaa hengellisesti | prŏng tui gah bơngăt | Room. 1:13 |
+| muistan teitä usein | kâo juăt hơdơr kơ ƀing gih | Room. 1:9 |
+| älä häpeä | anăm mlâo mlañ ôh | 1 Piet. 4:16 |
+| kestä vaikeuksia meidän kanssamme | gir run bĕ amăng tơlơi gleh tơnap hrŏm hăng ƀing gơmơi | 2 Tim. 2:3 |
+| ole luja ja vahva | dŏ kơjăp kơtang bĕ | 2 Tim. 2:1 |
+| puhdas sydän ja hyvä omatunto | pran jua jơngeh, pran jua tơpă hiam klă | 1 Tim. 1:5 |
+
+### Saarna: uusia lauseita saarnaan (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| muista Jeesus Kristus | hơdơr bĕ kơ Yang Yêsu Krist | 2 Tim. 2:8 |
+| Jumalan sanaa ei voi sitoa | arăng ƀu thâo akă hĭ boh hiăp Ơi Adai ôh | 2 Tim. 2:9 |
+| opettaa oikein totuuden sanaa | pơtô djơ̆ kơ boh hiăp tơlơi sĭt | 2 Tim. 2:15 |
+| Herra tuntee omansa | Khua Yang thâo krăn hlơi pô jing lŏm kơ Ñu | 2 Tim. 2:19 |
+| Kristus Jeesus tuli maailmaan | Krist Yêsu trŭn rai pơ lŏn tơnah anai | 1 Tim. 1:15 |
+| pelastamaan syntiset | kiăng kơ pơklaih hĭ ƀing mơnuih soh | 1 Tim. 1:15 |
+| me saarnaamme ristiinnaulittua Kristusta | ƀing gơmơi pơtô pơblang kơ tơlơi Krist tŭ pŏng ƀơi kơyâo bơrơkal | 1 Kor. 1:23 |
+| Kristus on Jumalan voima ja viisaus | Krist jing tơlơi dưi mơyang Ơi Adai laih anŭn tơlơi rơgơi Ơi Adai | 1 Kor. 1:24 |
+| Jumala valitsi heikot | Ơi Adai ruah mă ƀing mơnuih tơdu | 1 Kor. 1:27 |
+| Jumala on uskollinen | Ơi Adai yơh jing Pô tŏng ten | 1 Kor. 1:9 |
+| yksikään silmä ei ole nähnyt | ƀu hơmâo mơta pă ôh hơmâo ƀuh laih | 1 Kor. 2:9 |
+| yksikään korva ei ole kuullut | ƀu hơmâo tơngia pă ôh hơmâo hơmư̆ laih | 1 Kor. 2:9 |
+| me emme lannistu | ƀing ta ƀu hơtah hơtai ôh | 2 Kor. 4:16 |
+| sisäisesti Jumala uudistaa meidät joka päivä | gah lăm ta Ơi Adai pơphrâo hĭ nanao rĭm hrơi | 2 Kor. 4:16 |
+| aarre saviastioissa | mŭk dram yom anŭn amăng khul čeh lŏn kraĭ | 2 Kor. 4:7 |
+| näkymätön on ikuista | tơlơi mơnơ̆ng ƀing ta ƀu dưi ƀuh yơh jing dŏ hlŏng lar | 2 Kor. 4:18 |
+| pitäkäämme lujasti kiinni toivosta | brơi kơ ta djă̱ kơjăp bĕ tơlơi čang rơmang | Hepr. 10:23 |
+| kerran kaikkien puolesta | sa wơ̆t djŏp kơ abih bang | Hepr. 10:10 |
+| rakkaus peittää paljon syntejä | tơlơi khăp go̱m hĭ lu tơlơi soh sat | 1 Piet. 4:8 |
+| minä seison ovella ja kolkutan | Kâo dŏ ƀơi bah amăng laih anŭn khŏk | Ilm. 3:20 |
+| herätkää! | mơdưh bĕ! | Ilm. 3:2 |
+| ei kuuma eikä kylmä | ƀu pơiă laih anŭn kŏn rơŏt lơi | Ilm. 3:16 |
+
+### Seurakunta: kiitos ja ylistys (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| on hyvä ylistää sinua, Herra | hiam biă mă yơh kiăng kơ ƀing gơmơi bơni hơơč kơ Ih, Ơ Yahweh ăh | Ps. 92:1 |
+| joka ilta, joka yö | amăng rĭm klăm | Ps. 92:2 |
+| tulkaa katsomaan Jumalan tekoja | rai lăng bĕ tơlơi bruă Ơi Adai hơmâo ngă laih | Ps. 66:5 |
+| tulkaa kuulemaan | rai hơmư̆ bĕ | Ps. 66:16 |
+| minä kerron teille, mitä hän on tehnyt minulle | kâo či ră ruai kơ ƀing gih hơget tơlơi Ñu hơmâo ngă brơi laih kơ kâo | Ps. 66:16 |
+| Jumala on kuullut minua | Ơi Adai hơmâo hơmư̆ laih kâo | Ps. 66:19 |
+| Jumalan kansan kokouksessa | amăng tơlơi pơjơnum ƀing ană plei Ñu | Ps. 111:1 |
+| kiittäkää taivaan Jumalaa | hơdơr bơni bĕ kơ Ơi Adai pơ adai rơngit adih | Ps. 136:26 |
+| hänen hyvyytensä kestää ikuisesti | tơlơi khăp hiam klă Ñu dŏ nanao hlŏng lar | Ps. 136:1 |
+| sinä muutit itkuni iloksi | Ih hơmâo pơplih hĭ tơlơi čŏk hia kâo jing hĭ tơlơi suang mơak mơai | Ps. 30:11 |
+| aamulla tulee ilo | tơlơi hơ̆k mơak či truh kơ ƀing ta ƀơi mơguah | Ps. 30:5 |
+| Herra, minun Jumalani | Ơ Yahweh Ơi Adai kâo hơi | Ps. 30:2 |
+| sinun nimellesi me annamme kunnian | kơ anăn Ih yơh ƀing gơmơi năng pơư pơang | Ps. 115:1 |
+| Herra siunaa meitä | Yahweh pơmĭn ƀlơ̆ng kơ ƀing ta laih anŭn či bơni hiam kơ ƀing ta | Ps. 115:12 |
+| Herra siunatkoon teitä (toivotus) | kwưh kiăng kơ ƀing gih tŭ tơlơi bơni hiam mơ̆ng Yahweh | Ps. 115:15 |
+| teitä ja teidän lapsianne | kơ ƀing gih wơ̆t hăng kơ ƀing ană bă gih | Ps. 115:14 |
+| nyt ja aina | čơdơ̆ng mơ̆ng ră anai hlŏng truh pơ hlŏng lar | Ps. 115:18 |
+
+### Rukous: avun pyytäminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra, kuuntele minua ja vastaa | pơđi̱ng tơngia hơmư̆ kâo bĕ, Ơ Yahweh hơi, laĭ glaĭ kơ kâo bĕ | Ps. 86:1 |
+| minä tarvitsen apua | kâo kiăng kơ tơlơi djru | Ps. 86:1 |
+| Herra, armahda minua | Ơ Khua Yang hơi, pap mơñai kơ kâo đa | Ps. 86:3 |
+| minä rukoilen sinua lakkaamatta | kâo iâu laĭ kơ Ih ƀu pơdơi ôh | Ps. 86:3 |
+| sinä olet hyvä ja annat anteeksi | Ih jing Pô hiam klă laih anŭn pap brơi kơ ƀing gơmơi | Ps. 86:5 |
+| hädän aikana minä huudan sinua | kâo iâu kwưh Ih amăng hrơi mông kâo rŭng răng | Ps. 86:7 |
+| opeta minulle tiesi, Herra | Ơ Yahweh hơi, pơtô bĕ kơ kâo jơlan Ih | Ps. 86:11 |
+| anna minulle voimaa | pơkơtang brơi bĕ kâo | Ps. 86:16 |
+| Herra, auta minua | Ơ Yahweh hơi, rơkâo kơ Ih djru kâo bĕ | Ps. 30:10 |
+| sinä paransit minut | Ih pơsuaih hĭ kâo | Ps. 30:2 |
+| me odotamme Herraa | ƀing gơmơi dŏ đaŏ kơčăng kơ Yahweh | Ps. 33:20 |
+| olkoon armosi meidän kanssamme | rơkâo tơlơi khăp hiam klă Ih dŏ hrŏm bĕ hăng ƀing gơmơi nanao | Ps. 33:22 |
+| Herra, minun Jumalani (rukouksessa) | Khua Yang Ơi Adai kâo | Ps. 86:12 |
+
+### Saarna: Jumalan puhe ja toivo (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ennen Jumala puhui esi-isillemme | đưm hlâo adih, Ơi Adai hơmâo pơhiăp laih hăng ƀing ơi adon ta | Hepr. 1:1 |
+| nyt hän on puhunut meille Poikansa kautta | Ñu hơmâo pơhiăp laih hăng ƀing ta mơ̆ng Ană Ñu | Hepr. 1:2 |
+| älkää paaduttako sydäntänne | anăm ƀing gih pơkhăng hĭ pran jua gih ôh | Hepr. 3:8 |
+| rohkaiskaa toisianne joka päivä | pơtrŭt pơđu̱r kơ tơdruă gih rĭm hrơi | Hepr. 3:13 |
+| ajatelkaa Jeesusta | pơmĭn kơjăp bĕ kơ Yang Yêsu | Hepr. 3:1 |
+| mennään eteenpäin, kasvetaan uskossa | nao pơanăp kiăng kơ hrăm tơlơi kơjăp rơjăng tui | Hepr. 6:1 |
+| jos Jumala suo | tơdah Ơi Adai brơi | Hepr. 6:3 |
+| Jumala ei unohda teidän työtänne | Ñu ƀu či wơr bĭt hĭ ôh bruă ƀing gih | Hepr. 6:10 |
+| Jumala ei voi valehdella | Ơi Adai ƀu thâo pơhiăp ƀlŏr ôh | Hepr. 6:18 |
+| toivo on sielun ankkuri | tơlơi čang rơmang anŭn jing kar hăng pơsơi čơneo kơ jua bơngăt ta | Hepr. 6:19 |
+| Jumalan hyvyys johtaa parannukseen | tơlơi hiam klă Ơi Adai dui ba ih nao pơ tơlơi kơhma̱l | Room. 2:4 |
+| missä Herran Henki on, siellä on vapaus | pơpă hơmâo Yang Bơngăt Khua Yang, pơ anŭn yơh hơmâo tơlơi rơngai | 2 Kor. 3:17 |
+| Henki antaa elämän | Yang Bơngăt pha brơi tơlơi hơdip | 2 Kor. 3:6 |
+| tämä on pelastuksen päivä | anai yơh jing hrơi tơlơi pơklaih | 2 Kor. 6:2 |
+| murheelliset mutta aina iloiset | wơ̆t tơdah ƀing gơmơi rơngot hơning, samơ̆ ƀing gơmơi mơak nanao | 2 Kor. 6:10 |
+| Herran sana on tosi | hơdôm boh hiăp Yahweh jing boh hiăp djơ̆ laih anŭn sĭt | Ps. 33:4 |
+
+### Usko ja elämä: uskovan identiteetti ja kutsumus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| me olemme elävän Jumalan temppeli | ƀing ta jing sang yang kơ Ơi Adai hơdip | 2 Kor. 6:16 |
+| teidän ruumiinne on Pyhän Hengen temppeli | drơi jan gih jing sang yang kơ Yang Bơngăt Hiam dŏ | 1 Kor. 6:19 |
+| te ette enää ole omianne | drơi jan gih ƀu lŏm kơ gih pô dơ̆ng tah | 1 Kor. 6:19 |
+| kunnioittakaa Jumalaa ruumiillanne | pơpŭ bĕ kơ Ơi Adai hăng drơi jan gih pô | 1 Kor. 6:20 |
+| Kristuksen palvelijat | ƀing ding kơna Krist | 1 Kor. 4:1 |
+| älkää tuomitko ennen aikaa | anăm phat kơđi kơ hơget gĕt ôh hlâo kơ hrơi mông pơkơčah laih | 1 Kor. 4:5 |
+| minulla on puhdas omatunto | pran jua tơpă kâo jơngeh | 1 Kor. 4:4 |
+| pestyt ja puhdistetut | ƀing gih tŭ rao laih, tŭ pơrơgoh laih | 1 Kor. 6:11 |
+| te olette Kristuksen kirje | gih pô yơh jing sa pŏk hră mơ̆ng Krist | 2 Kor. 3:3 |
+| minä olen oleva teidän Isänne | Kâo či jing Ama kơ ƀing gih | 2 Kor. 6:18 |
+| te tulette olemaan minun poikiani ja tyttäriäni | ƀing gih či jing ană đah rơkơi đah kơmơi Kâo | 2 Kor. 6:18 |
+| me teemme työtä yhdessä Jumalan kanssa | ƀing gơmơi mă bruă hrŏm hăng Ơi Adai | 2 Kor. 6:1 |
+| ehyt, jakamaton sydän | pran jua hlo̱m ƀo̱m | Ps. 86:11 |
+| tehdä hyvää kestävästi | gir run ngă hiam | Room. 2:7 |
+
+### Seurakunta: ylistys ja siunaaminen yhdessä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| korottakaamme Herraa, meidän Jumalaamme | brơi kơ ƀing ta pơdun đĭ bĕ Yahweh Ơi Adai ta | Ps. 99:5 |
+| hän on pyhä | Ñu yơh jing rơgoh hiam | Ps. 99:5 |
+| Herra, meidän Jumalamme, on pyhä | Yahweh Ơi Adai ta jing rơgoh hiam | Ps. 99:9 |
+| Herra vastatkoon sinulle hädän päivänä | rơkâo Yahweh laĭ glaĭ kơ ih tơdang ih dŏ amăng tơlơi tơnap rŭng | Ps. 20:1 |
+| Jaakobin Jumala suojelkoon sinua | rơkâo Ơi Adai Yakôb, jing ơi adon ta, pơgang brơi kơ ih | Ps. 20:1 |
+| hän auttakoon sinua | rơkâo Ñu djru kơ ih | Ps. 20:2 |
+| hän antakoon sinulle, mitä sydämesi toivoo | rơkâo Ñu pha brơi kơ ih abih tơlơi pran jua ih amoaih kiăng | Ps. 20:4 |
+| me luotamme Herran nimeen | ƀing ta đaŏ kơnang amăng anăn dưi mơyang Yahweh Ơi Adai ta | Ps. 20:7 |
+| vastaa meille, kun rukoilemme | laĭ glaĭ bĕ kơ ƀing gơmơi tơdang ƀing gơmơi kwưh rơkâo | Ps. 20:9 |
+| pelastus tulee meidän Jumalaltamme | tơlơi pơklaih lŏm kơ Ơi Adai ta | Ilm. 7:10 |
+| ihmisiä kaikista kansoista ja kielistä | mơ̆ng rĭm lŏn čar, kơnung djuai, ană plei laih anŭn phara tơlơi pơhiăp | Ilm. 7:9 |
+| suuri joukko ihmisiä | sa tơpul mơnuih lu biă mă | Ilm. 7:9 |
+| palvella Jumalaa päivin ja öin | mă bruă kơ Ñu hrơi mlam | Ilm. 7:15 |
+| hänelle kunnia ikuisesti, aamen | kơ Ñu yơh tŭ pơư pơang hlŏng lar! Amen | Room. 11:36 |
+
+### Saarna: Kristuksen työ ja armo (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mitä Raamattu sanoo? | hơget Hră Ơi Adai hơmâo pơhiăp laih lĕ? | Room. 4:3 |
+| Abraham uskoi Jumalaan | Abraham đaŏ kơnang kơ Ơi Adai | Room. 4:3 |
+| Jumala luki hänet vanhurskaaksi | Ơi Adai yap kơnăl kơ ñu jing pô tơpă hơnơ̆ng | Room. 4:3 |
+| hän, joka herätti Jeesuksen kuolleista | Pô pơhơdip glaĭ laih Yang Yêsu Khua Yang ta mơ̆ng mơnuih djai | Room. 4:24 |
+| Abraham uskoi vastoin kaikkea toivoa | pơkơdơ̆ng glaĭ hăng abih bang tơlơi čang rơmang, Abraham đaŏ kơnang | Room. 4:18 |
+| ei tietenkään! ei suinkaan! (voimakas) | sĭt ƀu djơ̆ ôh! | Room. 7:7 |
+| kuka pelastaa minut? | hlơi pô či pơklaih hĭ kâo | Room. 7:24 |
+| kiitos Jumalalle Jeesuksen Kristuksen kautta | bơni hơơč kơ Ơi Adai, jing mơ̆ng Yêsu Krist Khua Yang ta | Room. 7:25 |
+| en tee sitä hyvää, mitä tahdon | kâo ƀu dưi ngă tơlơi hiam anŭn ôh | Room. 7:18 |
+| Kristus on uuden liiton välittäjä | Yang Yêsu Krist jing Pô Krah Rơno̱m kơ tơlơi pơgop phrâo | Hepr. 9:15 |
+| ilman verenvuodatusta ei ole anteeksiantoa | ƀu hơmâo tơlơi tuh drah ôh, sĭt ƀu hơmâo tơlơi pap brơi ôh | Hepr. 9:22 |
+| ihminen kuolee kerran | rĭm čô mơnuih khŏm tŭ pơkă kiăng kơ djai sa wơ̆t | Hepr. 9:27 |
+| Kristus tulee toisen kerran | Ñu či pơƀuh rai tal dua dơ̆ng | Hepr. 9:28 |
+| elävän Jumalan palveleminen | mă bruă kơ Ơi Adai hơdip | Hepr. 9:14 |
+| kuinka syvä on Jumalan viisaus! | dơlăm prŏng pơdrŏng săh biă mă tơlơi rơgơi hăng tơlơi thâo hluh Ơi Adai | Room. 11:33 |
+| Jumala ei ole hylännyt kansaansa | Ơi Adai ƀu hơngah lui hĭ ôh ƀing ană plei Ñu | Room. 11:2 |
+| Jumalan armolahjoja ja kutsua ei peruta | tơlơi brơi pơyơr Ơi Adai hăng tơlơi Ñu iâu mơthưr ƀu thâo pơplih hĭ ôh | Room. 11:29 |
+| Jumala pyyhkii pois kaikki kyyneleet | Ơi Adai či sut hĭ rĭm ia mơta mơ̆ng mơta gơñu | Ilm. 7:17 |
+| heillä ei ole enää nälkä eikä jano | ƀing gơñu ƀu či rơpa mơhao dơ̆ng tah | Ilm. 7:16 |
+
+### Usko ja elämä: uskollisuus Kristukselle (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ole uskollinen kuolemaan asti | dŏ tŏng ten bĕ wơ̆t tơdah truh kơ tơlơi djai | Ilm. 2:10 |
+| elämän seppele, elämän kruunu | đoăn pơtao tơlơi hơdip | Ilm. 2:10 |
+| ensirakkaus | tơlơi khăp blung hlâo | Ilm. 2:4 |
+| minä tunnen teidän tekonne | Kâo thâo laih khul bruă gih | Ilm. 2:2 |
+| pitäkää kiinni siitä, mitä teillä on | djă̱ kơjăp bĕ tơlơi ƀing gih hơmâo laih | Ilm. 2:25 |
+| älä pelkää kärsimystä | anăm huĭ ôh kơ tơlơi gleh tơnap | Ilm. 2:10 |
+| elämän puun hedelmä | boh kơyâo tơlơi hơdip | Ilm. 2:7 |
+| te ette ole kieltäneet uskoanne minuun | ƀing gih ƀu hơngah lui hĭ ôh tơlơi đaŏ kơnang gih amăng Kâo | Ilm. 2:13 |
+| hän vahvistui uskossaan | kơjăp kơtang tui amăng tơlơi ñu đaŏ kơnang | Room. 4:20 |
+| palvella Hengen uudella tavalla | mă bruă amăng hơdră jơlan phrâo Yang Bơngăt Hiam | Room. 7:6 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 13, 1 Moos. 16, 1 Moos. 17, 1 Moos. 18, 1 Moos. 19, 1 Moos. 20, 1 Moos. 21, 1 Moos. 22, 1 Moos. 23, 1 Moos. 24, 1 Moos. 25, 1 Moos. 26, 1 Moos. 27, 1 Moos. 28, 1 Moos. 29, 1 Moos. 30, 1 Moos. 31, 1 Moos. 32, 1 Moos. 33, 1 Moos. 34, 1 Moos. 35, 1 Moos. 37, 1 Moos. 38, 1 Moos. 39, 1 Moos. 40, 1 Moos. 41, 1 Moos. 42, 1 Moos. 43, 1 Moos. 44, 1 Moos. 45, 1 Moos. 46, 1 Moos. 47, 1 Moos. 48, 1 Moos. 50, 2 Moos. 1, 2 Moos. 2, 2 Moos. 3, 2 Moos. 4, 2 Moos. 5, 2 Moos. 10, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 17, 2 Moos. 18, 2 Moos. 20, 2 Moos. 21, 2 Moos. 22, 2 Moos. 23, 2 Moos. 25, 2 Moos. 28, 2 Moos. 35, 3 Moos. 2, 3 Moos. 11, 3 Moos. 13, 3 Moos. 14, 3 Moos. 15, 3 Moos. 19, 4 Moos. 6, 4 Moos. 10, 4 Moos. 11, 4 Moos. 12, 4 Moos. 13, 4 Moos. 20, 4 Moos. 22, 5 Moos. 6, 5 Moos. 8, 5 Moos. 11, 5 Moos. 15, 5 Moos. 20, 5 Moos. 22, 5 Moos. 23, 5 Moos. 24, 5 Moos. 25, 5 Moos. 26, Joos. 1, Joos. 2, Joos. 3, Joos. 6, Joos. 9, Joos. 24, Tuom. 4, Tuom. 7, Tuom. 13, Tuom. 14, Tuom. 18, Tuom. 19, Ruut 1, Ruut 2, Ruut 3, Ruut 4, 1 Sam. 1, 1 Sam. 2, 1 Sam. 3, 1 Sam. 9, 1 Sam. 10, 1 Sam. 16, 1 Sam. 17, 1 Sam. 18, 1 Sam. 19, 1 Sam. 20, 1 Sam. 21, 1 Sam. 24, 1 Sam. 25, 1 Sam. 28, 1 Sam. 30, 2 Sam. 9, 2 Sam. 11, 2 Sam. 12, 2 Sam. 13, 2 Sam. 17, 2 Sam. 18, 2 Sam. 19, 1 Kun. 3, 1 Kun. 5, 1 Kun. 13, 1 Kun. 17, 1 Kun. 18, 1 Kun. 19, 1 Kun. 21, 2 Kun. 2, 2 Kun. 4, 2 Kun. 5, 2 Kun. 6, 2 Kun. 7, 2 Kun. 12, 2 Kun. 20, Neh. 2, Neh. 4, Neh. 5, Neh. 8, Est. 2, Est. 4, Est. 5, Est. 6, Job 1, Job 2, Job 7, Job 24, Job 28, Job 31, Job 37, Job 38, Job 39, Ps. 1, Ps. 4, Ps. 6, Ps. 8, Ps. 13, Ps. 16, Ps. 19, Ps. 23, Ps. 24, Ps. 25, Ps. 27, Ps. 29, Ps. 31, Ps. 32, Ps. 34, Ps. 37, Ps. 38, Ps. 40, Ps. 41, Ps. 42, Ps. 46, Ps. 51, Ps. 55, Ps. 62, Ps. 63, Ps. 65, Ps. 67, Ps. 71, Ps. 73, Ps. 74, Ps. 77, Ps. 84, Ps. 88, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 102, Ps. 103, Ps. 104, Ps. 107, Ps. 112, Ps. 113, Ps. 116, Ps. 118, Ps. 121, Ps. 123, Ps. 124, Ps. 126, Ps. 127, Ps. 128, Ps. 130, Ps. 131, Ps. 133, Ps. 137, Ps. 139, Ps. 141, Ps. 142, Ps. 143, Ps. 144, Ps. 145, Ps. 146, Ps. 147, Ps. 148, Ps. 150, Sananl. 1, Sananl. 2, Sananl. 3, Sananl. 4, Sananl. 5, Sananl. 6, Sananl. 7, Sananl. 8, Sananl. 9, Sananl. 10, Sananl. 11, Sananl. 12, Sananl. 13, Sananl. 14, Sananl. 15, Sananl. 16, Sananl. 17, Sananl. 18, Sananl. 19, Sananl. 20, Sananl. 21, Sananl. 22, Sananl. 23, Sananl. 24, Sananl. 25, Sananl. 26, Sananl. 27, Sananl. 28, Sananl. 29, Sananl. 30, Sananl. 31, Saarn. 1, Saarn. 2, Saarn. 3, Saarn. 4, Saarn. 5, Saarn. 7, Saarn. 9, Saarn. 10, Saarn. 11, Saarn. 12, Laul. l. 2, Laul. l. 5, Jes. 1, Jes. 3, Jes. 5, Jes. 9, Jes. 28, Jes. 38, Jes. 40, Jes. 43, Jes. 44, Jes. 53, Jes. 55, Jes. 58, Jes. 65, Jer. 13, Jer. 18, Jer. 29, Jer. 36, Jer. 38, Valit. 3, Hes. 34, Hes. 47, Dan. 3, Dan. 6, Aam. 8, Joona 1, Joona 2, Joona 3, Joona 4, Hagg. 1, Sak. 8, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 8, Matt. 9, Matt. 11, Matt. 13, Matt. 14, Matt. 18, Matt. 20, Matt. 21, Matt. 22, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 3, Mark. 4, Mark. 5, Mark. 6, Mark. 7, Mark. 8, Mark. 9, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 4, Luuk. 5, Luuk. 6, Luuk. 7, Luuk. 8, Luuk. 9, Luuk. 10, Luuk. 11, Luuk. 12, Luuk. 13, Luuk. 14, Luuk. 15, Luuk. 16, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 22, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 7, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 19, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 4, Ap. t. 5, Ap. t. 6, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 14, Ap. t. 16, Ap. t. 17, Ap. t. 18, Ap. t. 19, Ap. t. 20, Ap. t. 21, Ap. t. 27, Ap. t. 28, Room. 3, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 13, Room. 14, Room. 15, Room. 16, 1 Kor. 3, 1 Kor. 7, 1 Kor. 9, 1 Kor. 10, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 14, 1 Kor. 15, 1 Kor. 16, 2 Kor. 1, 2 Kor. 5, 2 Kor. 7, 2 Kor. 8, 2 Kor. 9, 2 Kor. 11, 2 Kor. 12, Gal. 4, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 1, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, Kol. 4, 1 Tess. 1, 1 Tess. 2, 1 Tess. 3, 1 Tess. 4, 1 Tess. 5, 2 Tess. 3, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 1 Tim. 5, 1 Tim. 6, 2 Tim. 1, 2 Tim. 3, 2 Tim. 4, Tit. 2, Tit. 3, Filem. 1, Hepr. 4, Hepr. 5, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 2, Jaak. 3, Jaak. 4, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 3, 1 Piet. 5, 2 Piet. 1, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 2 Joh. 1, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Est. 9, Jer. 32, Ps. 119.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 13, 1 Moos. 16, 1 Moos. 17, 1 Moos. 18, 1 Moos. 19, 1 Moos. 20, 1 Moos. 21, 1 Moos. 22, 1 Moos. 23, 1 Moos. 24, 1 Moos. 25, 1 Moos. 26, 1 Moos. 27, 1 Moos. 28, 1 Moos. 29, 1 Moos. 30, 1 Moos. 31, 1 Moos. 32, 1 Moos. 33, 1 Moos. 34, 1 Moos. 35, 1 Moos. 37, 1 Moos. 38, 1 Moos. 39, 1 Moos. 40, 1 Moos. 41, 1 Moos. 42, 1 Moos. 43, 1 Moos. 44, 1 Moos. 45, 1 Moos. 46, 1 Moos. 47, 1 Moos. 48, 1 Moos. 50, 2 Moos. 1, 2 Moos. 2, 2 Moos. 3, 2 Moos. 4, 2 Moos. 5, 2 Moos. 10, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 17, 2 Moos. 18, 2 Moos. 20, 2 Moos. 21, 2 Moos. 22, 2 Moos. 23, 2 Moos. 25, 2 Moos. 28, 2 Moos. 35, 3 Moos. 2, 3 Moos. 11, 3 Moos. 13, 3 Moos. 14, 3 Moos. 15, 3 Moos. 19, 4 Moos. 6, 4 Moos. 10, 4 Moos. 11, 4 Moos. 12, 4 Moos. 13, 4 Moos. 20, 4 Moos. 22, 5 Moos. 6, 5 Moos. 8, 5 Moos. 11, 5 Moos. 15, 5 Moos. 20, 5 Moos. 22, 5 Moos. 23, 5 Moos. 24, 5 Moos. 25, 5 Moos. 26, Joos. 1, Joos. 2, Joos. 3, Joos. 6, Joos. 9, Joos. 24, Tuom. 4, Tuom. 7, Tuom. 13, Tuom. 14, Tuom. 18, Tuom. 19, Ruut 1, Ruut 2, Ruut 3, Ruut 4, 1 Sam. 1, 1 Sam. 2, 1 Sam. 3, 1 Sam. 9, 1 Sam. 10, 1 Sam. 16, 1 Sam. 17, 1 Sam. 18, 1 Sam. 19, 1 Sam. 20, 1 Sam. 21, 1 Sam. 24, 1 Sam. 25, 1 Sam. 28, 1 Sam. 30, 2 Sam. 9, 2 Sam. 11, 2 Sam. 12, 2 Sam. 13, 2 Sam. 17, 2 Sam. 18, 2 Sam. 19, 1 Kun. 3, 1 Kun. 5, 1 Kun. 13, 1 Kun. 17, 1 Kun. 18, 1 Kun. 19, 1 Kun. 21, 2 Kun. 2, 2 Kun. 4, 2 Kun. 5, 2 Kun. 6, 2 Kun. 7, 2 Kun. 12, 2 Kun. 20, Neh. 2, Neh. 4, Neh. 5, Neh. 8, Est. 2, Est. 4, Est. 5, Est. 6, Job 1, Job 2, Job 7, Job 24, Job 28, Job 31, Job 37, Job 38, Job 39, Ps. 1, Ps. 4, Ps. 6, Ps. 8, Ps. 13, Ps. 16, Ps. 19, Ps. 20, Ps. 23, Ps. 24, Ps. 25, Ps. 27, Ps. 29, Ps. 30, Ps. 31, Ps. 32, Ps. 33, Ps. 34, Ps. 37, Ps. 38, Ps. 40, Ps. 41, Ps. 42, Ps. 46, Ps. 51, Ps. 55, Ps. 62, Ps. 63, Ps. 65, Ps. 66, Ps. 67, Ps. 71, Ps. 73, Ps. 74, Ps. 77, Ps. 84, Ps. 86, Ps. 88, Ps. 90, Ps. 91, Ps. 92, Ps. 95, Ps. 96, Ps. 98, Ps. 99, Ps. 100, Ps. 102, Ps. 103, Ps. 104, Ps. 107, Ps. 111, Ps. 112, Ps. 113, Ps. 115, Ps. 116, Ps. 118, Ps. 121, Ps. 122, Ps. 123, Ps. 124, Ps. 126, Ps. 127, Ps. 128, Ps. 130, Ps. 131, Ps. 133, Ps. 134, Ps. 136, Ps. 137, Ps. 138, Ps. 139, Ps. 141, Ps. 142, Ps. 143, Ps. 144, Ps. 145, Ps. 146, Ps. 147, Ps. 148, Ps. 149, Ps. 150, Sananl. 1, Sananl. 2, Sananl. 3, Sananl. 4, Sananl. 5, Sananl. 6, Sananl. 7, Sananl. 8, Sananl. 9, Sananl. 10, Sananl. 11, Sananl. 12, Sananl. 13, Sananl. 14, Sananl. 15, Sananl. 16, Sananl. 17, Sananl. 18, Sananl. 19, Sananl. 20, Sananl. 21, Sananl. 22, Sananl. 23, Sananl. 24, Sananl. 25, Sananl. 26, Sananl. 27, Sananl. 28, Sananl. 29, Sananl. 30, Sananl. 31, Saarn. 1, Saarn. 2, Saarn. 3, Saarn. 4, Saarn. 5, Saarn. 7, Saarn. 9, Saarn. 10, Saarn. 11, Saarn. 12, Laul. l. 2, Laul. l. 5, Jes. 1, Jes. 3, Jes. 5, Jes. 9, Jes. 28, Jes. 38, Jes. 40, Jes. 43, Jes. 44, Jes. 53, Jes. 55, Jes. 58, Jes. 65, Jer. 13, Jer. 18, Jer. 29, Jer. 36, Jer. 38, Valit. 3, Hes. 34, Hes. 47, Dan. 3, Dan. 6, Aam. 8, Joona 1, Joona 2, Joona 3, Joona 4, Hagg. 1, Sak. 8, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 8, Matt. 9, Matt. 11, Matt. 13, Matt. 14, Matt. 18, Matt. 20, Matt. 21, Matt. 22, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 3, Mark. 4, Mark. 5, Mark. 6, Mark. 7, Mark. 8, Mark. 9, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 4, Luuk. 5, Luuk. 6, Luuk. 7, Luuk. 8, Luuk. 9, Luuk. 10, Luuk. 11, Luuk. 12, Luuk. 13, Luuk. 14, Luuk. 15, Luuk. 16, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 22, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 7, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 19, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 4, Ap. t. 5, Ap. t. 6, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 11, Ap. t. 12, Ap. t. 14, Ap. t. 15, Ap. t. 16, Ap. t. 17, Ap. t. 18, Ap. t. 19, Ap. t. 20, Ap. t. 21, Ap. t. 27, Ap. t. 28, Room. 1, Room. 2, Room. 3, Room. 4, Room. 5, Room. 6, Room. 7, Room. 8, Room. 10, Room. 11, Room. 12, Room. 13, Room. 14, Room. 15, Room. 16, 1 Kor. 1, 1 Kor. 2, 1 Kor. 3, 1 Kor. 4, 1 Kor. 6, 1 Kor. 7, 1 Kor. 9, 1 Kor. 10, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 14, 1 Kor. 15, 1 Kor. 16, 2 Kor. 1, 2 Kor. 3, 2 Kor. 4, 2 Kor. 5, 2 Kor. 6, 2 Kor. 7, 2 Kor. 8, 2 Kor. 9, 2 Kor. 11, 2 Kor. 12, 2 Kor. 13, Gal. 2, Gal. 3, Gal. 4, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 1, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, Kol. 4, 1 Tess. 1, 1 Tess. 2, 1 Tess. 3, 1 Tess. 4, 1 Tess. 5, 2 Tess. 3, 1 Tim. 1, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 1 Tim. 5, 1 Tim. 6, 2 Tim. 1, 2 Tim. 2, 2 Tim. 3, 2 Tim. 4, Tit. 1, Tit. 2, Tit. 3, Filem. 1, Hepr. 1, Hepr. 3, Hepr. 4, Hepr. 5, Hepr. 6, Hepr. 9, Hepr. 10, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 2, Jaak. 3, Jaak. 4, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 3, 1 Piet. 4, 1 Piet. 5, 2 Piet. 1, 1 Joh. 1, 1 Joh. 2, 1 Joh. 3, 1 Joh. 4, 1 Joh. 5, 2 Joh. 1, 3 Joh. 1, Ilm. 2, Ilm. 3, Ilm. 5, Ilm. 6, Ilm. 7, Ilm. 21, Ilm. 22. Osittain: Est. 9, Jer. 32, Ps. 119.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
