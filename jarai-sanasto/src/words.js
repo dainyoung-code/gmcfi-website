@@ -17,7 +17,7 @@ const TOPICS = [
   [/^(Ihmiset|Arki: (Perhe|Ihmiset))/, "Ihmiset ja perhe"],
   [/^Numerot/, "Numerot"],
   [/^(Arki: Aika|Aika, luonto|Arki: Ilmansuunnat)/, "Aika, luonto ja paikka"],
-  [/^(Tekeminen|Arki: Tavallisia)/, "Verbit"],
+  [/^(Tekeminen|Arki: (Tavallisia|Tekeminen))/, "Verbit"],
   [/^Arki: (Tervehdykset|Lyhyitä)/, "Tervehdykset ja lyhyet lauseet"],
   [/^Arki: (Koti|Ruoka)/, "Koti, ruoka ja vaatteet"],
 ];
