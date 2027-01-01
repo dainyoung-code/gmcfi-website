@@ -374,11 +374,67 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | 100 | sa-rơtuh | Luuk. 15:4 |
 | 1000 | sa-rơbâo | Ps. 91:7 |
 
+### Luominen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| alussa | hlak blung hlâo | 1 Moos. 1:1 |
+| ilta | klăm | 1 Moos. 1:5, 1 Sam. 17:16 |
+| vuosi / vuodenajat | thŭn / khul bơyan | 1 Moos. 1:14 |
+| kuiva maa | lŏn thu | Joona 1:9 |
+| siemen | pơjĕh | 1 Moos. 1:11 |
+| ruoho | rơ̆k | 1 Moos. 1:30 |
+| vihannekset | añăm tăm | 1 Moos. 1:30 |
+| ihminen Jumalan kuvana | mơnuih hrup hăng Ơi Adai | 1 Moos. 1:27 |
+| hyvä, kaunis | hiam | 1 Moos. 1:31 |
+
+### Joulu: lisää (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jeesuksen syntymä | tơlơi tơkeng kơ Yêsu | Luuk. 2 (otsikko) |
+| esikoinen | ană kơčoa | Luuk. 2:7 |
+| seimi | atong | Luuk. 2:12 |
+| kapalo, kangas | khăn | Luuk. 2:12 |
+| majatalo | sang jưh | Luuk. 2:7 |
+| suuri ilosanoma | tơlơi pơthâo phrâo mơak mơai prŏng | Luuk. 2:10 |
+| tänään | hrơi anai | Luuk. 2:11 |
+| lauma lampaita | tơpul triu | Luuk. 2:8 |
+| taivaallinen sotajoukko, enkelit | lu rơbâo rơbăn ƀing ling jang hiam | Luuk. 2:13 |
+
+### Joona ja Daavid (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Joona / Daavid / Goljat | Yônah / Dawid / Gôliat | Joona 1, 1 Sam. 17 |
+| laiva, vene | sŏng | Joona 1:3 |
+| myrsky | angĭn rơbŭ | Joona 1:4 |
+| tuuli | angĭn | Joona 1:4 |
+| suuri kala | akan prŏng | Joona 1:17 |
+| kolme päivää ja kolme yötä | klâo hrơi klâo mlam | Joona 1:17 |
+| totella Jumalaa (ei totellut) | tui gưt (ƀu tui gưt) | Joona 1 (otsikko) |
+| sotilas | ling tơhan | 1 Sam. 17:1 |
+| taistella | pơblah | 1 Sam. 17:1 |
+| nuorin lapsi | ană rơnuč | 1 Sam. 17:14 |
+
+### Toivo ja lohdutus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lohduttaa | pơjuh alum | Joh. 11:19 |
+| itkeä | hia | Joh. 11:35 |
+| haudata | dơ̱r | Joh. 11:17 |
+| Jumalan rakkaus | tơlơi khăp Ơi Adai | Room. 8:39 |
+| mikään ei erota meitä | ƀu či dưi pơčơlah hĭ ôh ƀing ta | Room. 8:39 |
+| Jumala on puolellamme | Ơi Adai dŏ gah ta | Room. 8:31 |
+| Jumalan lapset | ană bă Ơi Adai | Room. 8:16 |
+| ei kadotustuomiota | ƀu hơmâo tơlơi klă̱ kơđi | Room. 8:1 |
+| heikkous | tơlơi tơdu | Room. 8:26 |
+| vanhurskas | tơpă hơnơ̆ng | Ps. 1:6 |
+| jumalaton, paha | sat ƀai | Ps. 1:6 |
+| päivin ja öin | hrơi mlam | Ps. 1:2 |
+
 ### Epävarmat (älä käytä tarkistamatta)
-ilta = klăm · esimerkki = tơlơi hơmutu
+esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Matt. 28, Luuk. 15, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Piet. 5, 1 Joh. 4. Osittain: Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 24, Joh. 3, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 1, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Joona 1, Matt. 28, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Sam. 17, Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 11, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
