@@ -44,7 +44,7 @@ function TField({ lang, value, onChange, label, placeholder, ...rest }) {
   const missing = lang !== "fi" && !raw.trim() && fi;
   return (
     <Field {...rest}
-      label={<>{label} <span style={{ fontSize: 10, background: lang === "fi" ? C.bg : "#e8eef9", color: lang === "fi" ? C.muted : "#2b4c8c", borderRadius: 4, padding: "1px 5px", marginLeft: 4 }}>{lang.toUpperCase()}</span>{missing && <span style={{ color: "#a86a00", fontWeight: 600, marginLeft: 6 }}>· ei käännöstä, näytetään suomeksi</span>}</>}
+      label={<>{label} <span style={{ fontSize: 10, background: lang === "fi" ? C.bg : "#e8eef9", color: lang === "fi" ? C.muted : "#2b4c8c", borderRadius: 4, padding: "1px 5px", marginLeft: 4 }}>{lang.toUpperCase()}</span>{missing && <span style={{ color: "#a86a00", fontWeight: 600, marginLeft: 6 }}>· ei käännöstä, näytetään {lang === "jra" ? "vietnamiksi tai suomeksi" : "suomeksi"}</span>}</>}
       value={raw}
       placeholder={lang !== "fi" && fi ? fi : placeholder}
       onChange={text => onChange(setTr(value, lang, text))} />

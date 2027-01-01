@@ -3,6 +3,7 @@ export const LANGS = [
   { code: "fi", label: "Suomi", short: "FI", locale: "fi-FI" },
   { code: "en", label: "English", short: "EN", locale: "en-GB" },
   { code: "vi", label: "Tiếng Việt", short: "VI", locale: "vi-VN" },
+  { code: "jra", label: "Jrai", short: "JR", locale: "vi-VN" },
 ];
 
 // Oletussisältö. Tekstit ovat muodossa { fi, en, vi }.
@@ -221,6 +222,27 @@ export const UI = {
     weekdays: ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"],
     site: "TRANG", admin: "Quản trị", close: "Đóng", language: "Ngôn ngữ",
   },
+  // Jrai – luonnos, tarkistettava äidinkielisellä puhujalla.
+  jra: {
+    nextService: "Hrơi kơkuh pơpŭ truh", at: "mông",
+    nav: { pray: "Iâu laĭ", serve: "Djru", give: "Brơi", about: "Kơ ƀing gơmơi", believe: "Tơlơi đaŏ", activities: "Bruă", gallery: "Rup", audio: "Tơlơi pơtô", contact: "Pơhiăp hrŏm" },
+    discover: "Thâo krăn Sang Ơi Adai", readMore: "Đŏk dơ̆ng", moreInfo: "Thâo tui",
+    newsLabel: "TƠLƠI PHRAO", newsTitle: "Tơlơi phrao", church: "SANG ƠI ADAI",
+    beliefsLabel: "TƠLƠI ĐAŎ", beliefsTitle: "Tơlơi đaŏ ƀing gơmơi",
+    psg: [
+      { icon: "🙏", title: "Iâu laĭ", text: "Tơlơi iâu laĭ jing pran jua Sang Ơi Adai ƀing gơmơi. Ƀing gơmơi iâu laĭ kơ tơdruă, kơ plei leh anŭn kơ lŏn tơnah.", link: "Mŭt hrŏm ƀing iâu laĭ" },
+      { icon: "🤝", title: "Djru", text: "Ƀing gơmơi djru amăng Sang Ơi Adai leh anŭn amăng plei pla. Hơdôm mơnuih hơmâo anih djru.", link: "Hơduah anih djru" },
+      { icon: "💝", title: "Brơi", text: "Gơnam ih brơi djru bruă Sang Ơi Adai leh anŭn pơhaih Tơlơi Pơthâo Hiam.", link: "Djru bruă" },
+    ],
+    actLabel: "MÔNG BUH HRŎM", actTitle: "Bruă rĭm hrơi kăm", watch: "Lăng video", videoSoon: "Video či truh.",
+    galLabel: "RUP", galTitle: "Rup bruă ƀing gơmơi",
+    audioLabel: "AUDIO", audioTitle: "Tơlơi pơtô", download: "Mă", listen: "Hmư̆",
+    contactLabel: "PƠHIĂP HRŎM", contactTitle: "Pơhiăp hrŏm ƀing gơmơi",
+    address: "ANIH DŎ", email: "EMAIL", phone: "TELEPHONE", service: "KƠKUH PƠPŬ",
+    weekly: (day, time) => `Rĭm ${day} mông ${time}`,
+    weekdays: ["Hrơi Kơnăm", "Hrơi Dua", "Hrơi Klâo", "Hrơi Pă", "Hrơi Rơma", "Hrơi Năm", "Hrơi Tơjuh"],
+    site: "WEB", admin: "Pơkă", close: "Pơđut", language: "Tơlơi pơhiăp",
+  },
 };
 
 function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
@@ -231,7 +253,12 @@ const isI18n = v => v && typeof v === "object" && !Array.isArray(v) && typeof v.
 export function tr(v, lang) {
   if (v == null) return "";
   if (typeof v === "string") return v;
-  if (isI18n(v)) return (v[lang] && v[lang].trim()) ? v[lang] : v.fi;
+  if (isI18n(v)) {
+    if (v[lang] && v[lang].trim()) return v[lang];
+    // Jrai: puuttuva käännös → vietnam → suomi
+    if (lang === "jra" && v.vi && v.vi.trim()) return v.vi;
+    return v.fi;
+  }
   return "";
 }
 

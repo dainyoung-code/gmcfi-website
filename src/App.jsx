@@ -88,7 +88,7 @@ function MediaBox({ image, label, grad, icon, height, caption }) {
 function AudioCard({ item, T, t, locale }) {
   const ref = useRef(null);
   const date = item.date ? new Date(item.date + "T12:00:00") : null;
-  const dateStr = date && !isNaN(date) ? date.toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" }) : "";
+  const dateStr = date && !isNaN(date) ? (locale === "jra" ? `${date.getDate()}.${date.getMonth() + 1}.${date.getFullYear()}` : date.toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" })) : "";
   const meta = [item.speaker, dateStr].filter(Boolean).join(" · ");
   // Vain yksi äänite soi kerrallaan
   const onPlay = () => document.querySelectorAll("audio").forEach(el => { if (el !== ref.current) el.pause(); });
@@ -142,7 +142,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = { fi: "GMCFI – Grace Montagnard Alliance Church Finland", en: "GMCFI – Grace Montagnard Alliance Church Finland", vi: "GMCFI – Hội Thánh Grace Montagnard Alliance Phần Lan" }[lang];
+    document.title = { fi: "GMCFI – Grace Montagnard Alliance Church Finland", en: "GMCFI – Grace Montagnard Alliance Church Finland", vi: "GMCFI – Hội Thánh Grace Montagnard Alliance Phần Lan", jra: "GMCFI – Sang Ơi Adai Grace Montagnard Alliance Finland" }[lang];
   }, [lang]);
 
   useEffect(() => {
@@ -166,13 +166,13 @@ export default function App() {
 
   const weekday = Number(c.service.weekday) || 0;
   const nextSun = getNextService(weekday, c.service.time);
-  const nextStr = nextSun.toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long" });
+  const nextStr = lang === "jra" ? `${t.weekdays[nextSun.getDay()]}, ${nextSun.getDate()}.${nextSun.getMonth() + 1}.` : nextSun.toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long" });
   const nextSunStr = nextStr.charAt(0).toUpperCase() + nextStr.slice(1);
 
   const mainLinks = [[t.nav.pray, "pray"], [t.nav.serve, "activities"], [t.nav.give, "contact"]];
   const audioItems = (c.audio || []).filter(a => a && a.url).map((a, i) => ({ a, i })).sort((x, y) => (y.a.date || "").localeCompare(x.a.date || "") || x.i - y.i).map(x => x.a);
   const subLinks = [[t.nav.about, "about"], [t.nav.believe, "believe"], [t.nav.activities, "activities"], ...(audioItems.length ? [[t.nav.audio, "audio"]] : []), [t.nav.gallery, "gallery"], [t.nav.contact, "contact"]];
-  const bodyFont = lang === "vi" ? "'Be Vietnam Pro', sans-serif" : "'DM Sans', sans-serif";
+  const bodyFont = (lang === "vi" || lang === "jra") ? "'Be Vietnam Pro', sans-serif" : "'DM Sans', sans-serif";
 
   return (
     <div style={{ fontFamily: bodyFont, color: "#222", background: "#fff" }}>
@@ -413,7 +413,7 @@ export default function App() {
             <div style={{ display: "grid", gap: 16 }}>
               {audioItems.map((a, i) => (
                 <Fade key={a.url + i} delay={Math.min(i, 5) * 0.06}>
-                  <AudioCard item={a} T={T} t={t} locale={locale} />
+                  <AudioCard item={a} T={T} t={t} locale={lang === "jra" ? "jra" : locale} />
                 </Fade>
               ))}
             </div>
