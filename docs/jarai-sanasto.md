@@ -1441,7 +1441,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hidas puhumaan | sui pơhiăp | Jaak. 1:19 |
 | tehkää, mitä sana sanoo | ngă tui bĕ boh hiăp | Jaak. 1:22 |
 | älkää olko vain sanan kuulijoita | anăm ƀing gih kơnơ̆ng hơmư̆ boh hiăp đôč ôh | Jaak. 1:22 |
-| peili | mơnĭl | Jaak. 1:23 |
+| peili, lasi | mơnĭl | Jaak. 1:23 |
 | elämän kruunu | guang muk tơlơi hơdip | Jaak. 1:12 |
 | himo, halu | tơlơi amoaih kluh | Jaak. 1:14 |
 | kiusaus | tơlơi plư | Jaak. 1:12 |
@@ -2573,11 +2573,68 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | 153 isoa kalaa | sa-rơtuh rơmapluh-klâo drơi akan prŏng | Joh. 21:11 |
 | kolmannen kerran | tal klâo | Joh. 21:14 |
 
+### Saarna: Saarn. 3, kaikella on aikansa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kaikella on aikansa | hơmâo sa gưl kơ abih bang tơlơi mơnơ̆ng | Saarn. 3:1 |
+| aika syntyä ja aika kuolla | hơmâo gưl kiăng kơ tơkeng rai laih anŭn hơmâo gưl kiăng kơ djai hĭ | Saarn. 3:2 |
+| aika olla vaiti ja aika puhua | hơmâo gưl kiăng kơ dŏ rơiăt laih anŭn hơmâo gưl kiăng kơ pơhiăp | Saarn. 3:7 |
+| aika rakastaa ja aika vihata | hơmâo gưl kiăng kơ khăp laih anŭn hơmâo gưl kiăng kơ pơrơmut | Saarn. 3:8 |
+| aika sodalle ja aika rauhalle | hơmâo gưl kơ tơlơi pơblah laih anŭn hơmâo gưl kơ tơlơi rơnŭk rơno̱m | Saarn. 3:8 |
+| ommella | sĭt | Saarn. 3:7 |
+| repiä | hek | Saarn. 3:7 |
+| purkaa (rakennus) | pơglưh trŭn | Saarn. 3:3 |
+| kaikki, mitä Jumala tekee, kestää ikuisesti | rĭm tơlơi Ơi Adai ngă, či dŏ kơjăp hlŏng lar | Saarn. 3:14 |
+
+### Saarna: Sananl. 3, luota Herraan (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| älä nojaa omaan ymmärrykseesi | anăm kơnang ƀơi tơlơi thâo hluh ih pô ôh | Sananl. 3:5 |
+| hän tekee polkusi suoriksi | Ñu či ngă brơi kơ khul jơlan ih tơpă brăng | Sananl. 3:6 |
+| Herra ojentaa sitä, jota hän rakastaa | Yahweh ƀuăh pơtô hlơi pô Ñu khăp | Sananl. 3:12 |
+| kun käyt nukkumaan, sinä et pelkää | tơdang ih đih, ih ƀu či huĭ ôh | Sananl. 3:24 |
+| unesi on makea | ih či pĭt jơma̱n | Sananl. 3:24 |
+| tule huomenna, niin annan sen sinulle | rai hrơi pơgi hŏ, kâo či pha brơi kơ ih gơnam anŭn | Sananl. 3:28 |
+| helminauha kaulassa | añŭ ƀơi tơkuai | Sananl. 3:3 |
+
+### Rukous: Luuk. 11 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra, opeta meitä rukoilemaan | Ơ Khua ăh, pơtô bĕ kơ ƀing gơmơi iâu laĭ | Luuk. 11:1 |
+| anokaa, niin te saatte | rơkâo nanao bĕ, ƀing gih či hơmâo | Luuk. 11:9 |
+| kolkuttakaa, niin teille avataan | khŏk bah amăng nanao bĕ, Ơi Adai či pŏk brơi kơ ƀing gih | Luuk. 11:9 |
+| Isä antaa Pyhän Hengen niille, jotka pyytävät | Ama gih pơ adai adih či pha brơi Yang Bơngăt Hiam kơ ƀing hlơi pô rơkâo kơ Ñu | Luuk. 11:13 |
+| autuaat, jotka kuulevat Jumalan sanan ja noudattavat sitä | mơyŭn mơak hloh kơ anŭn yơh kơ ƀing hlơi pô hơmư̆ Boh Hiăp Ơi Adai laih anŭn ngă tui | Luuk. 11:28 |
+
+### Arki: Koti: yöllinen vieras (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lainaa minulle kolme leipää | brơi kâo čan klâo klŏ ƀañ tơpŭng ih | Luuk. 11:5 |
+| ystäväni tuli kaukaa luokseni | sa čô gơyut kâo mơ̆ng ataih phrâo truh pơ sang kâo | Luuk. 11:6 |
+| minulla ei ole mitään syötävää | kâo ƀu hơmâo gơnam ƀơ̆ng hơget ôh | Luuk. 11:6 |
+| älä häiritse minua | anăm pơtơpăk kâo ôh | Luuk. 11:7 |
+| ovi on jo kiinni | kâo krư̆ bah amăng sang kâo laih | Luuk. 11:7 |
+| kuppi | kơčŏk | Luuk. 11:39 |
+| pestä kädet ennen ruokaa | rao tơngan hlâo kơ ƀơ̆ng huă | Luuk. 11:38 |
+| kutsua syömään | jak iâu nao ƀơ̆ng huă | Luuk. 11:37 |
+
+### Hautajaiset ja lohdutus: Ilm. 21, uusi taivas (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| uusi Jerusalem | plei Yerusalaim phrâo | Ilm. 21:2 |
+| Jumala asuu heidän kanssaan | Ñu či dŏ hrŏm hăng ƀing gơñu | Ilm. 21:3 |
+| hän pyyhkii kaikki kyyneleet heidän silmistään | Ñu či sut lui hĭ abih ia mơta mơ̆ng mơta gơñu | Ilm. 21:4 |
+| kuolemaa ei enää ole | ƀu či hơmâo dơ̆ng tah tơlơi djai | Ilm. 21:4 |
+| uudeksi minä teen kaiken | Kâo pơjing abih bang tơlơi mơnơ̆ng jing phrâo | Ilm. 21:5 |
+| minä olen alku ja loppu | Kâo jing Pô Blung Hlâo laih anŭn Hơnăl Tuč | Ilm. 21:6 |
+| siellä ei ole yötä | ƀu hơmâo mlam dơ̆ng tah pơ anih anŭn | Ilm. 21:25 |
+| elämän kirja | hră tơlơi hơdip | Ilm. 21:27 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: Ps. 119, Sananl. 3, Saarn. 3, Mal. 3, Luuk. 11, Ap. t. 20, Room. 16, 2 Kor. 12, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119, Mal. 3, Ap. t. 20, Room. 16, 2 Kor. 12.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
