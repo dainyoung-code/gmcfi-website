@@ -2049,11 +2049,70 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | siellä, missä Kristusta ei vielä tunneta | pơ anih arăng aka ƀu hơmư̆ djơ̆ ôh kơ anăn Krist | Room. 15:20 |
 | yksimielisesti | hăng sa pran jua | Room. 15:6 |
 
+### Arki: Koti: vieraan kestitseminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| levätä puun alla | pơdơi gah yŭ kơyâo | 1 Moos. 18:4 |
+| tuon teille vähän ruokaa | brơi kâo ba rai ƀiă gơnam ƀơ̆ng kiăng kơ ƀing ih ƀơ̆ng | 1 Moos. 18:5 |
+| kiirehtiä | ječ ameč | 1 Moos. 18:6 |
+| vasikka | ană rơmô | 1 Moos. 18:7 |
+| ensi vuonna | thŭn anăp anai | 1 Moos. 18:10 |
+| kiitos sinulle (vastaus kutsuun) | bơni kơ ih yơh | 1 Moos. 18:5 |
+
+### Lasten kertomuksia: Abrahamin vieraat (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| missä vaimosi Saara on? | pơpă bơnai ih HʼSarah lĕ? | 1 Moos. 18:9 |
+| nauraa | klao | 1 Moos. 18:12 |
+| Saara saa pojan | HʼSarah či hơmâo sa čô ană đah rơkơi | 1 Moos. 18:14 |
+| onko Herralle mikään mahdotonta? | hơmâo mơ̆ tơlơi tơnap đơi tơl Yahweh ƀu dưi ngă ôh? | 1 Moos. 18:14 |
+| älä ole minulle vihainen | anăm hil kơ kâo ôh | 1 Moos. 18:30 |
+| Sodoma | Sedôm | 1 Moos. 18:16 |
+| Gomorra | Gomôrrah | 1 Moos. 18:20 |
+
+### Lasten kertomuksia: Salomon viisaus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Salomo | Solomôn | 1 Kun. 3:5 |
+| uni, unennäkö | tơlơi rơpơi | 1 Kun. 3:5 |
+| pyydä, mitä haluat minun antavan sinulle | rơkâo bĕ hơget tơlơi ih kiăng kơ Kâo pha brơi kơ ih | 1 Kun. 3:5 |
+| kuuliainen sydän | jua pơmĭn tui gưt | 1 Kun. 3:9 |
+| erottaa oikea väärästä | thâo pơkơnăl tŏng krah tơlơi djơ̆ hăng tơlơi soh | 1 Kun. 3:9 |
+| rikkaus | tơlơi pơdrŏng săh | 1 Kun. 3:13 |
+| pieni vauva | ană nge | 1 Kun. 3:26 |
+| synnyttää | tơkeng | 1 Kun. 3:17 |
+| imettää | pơmĕm | 1 Kun. 3:21 |
+| herätä unesta | ƀlư̆ mơdưh | 1 Kun. 3:15 |
+| keskellä yötä | tơdang krah mlam | 1 Kun. 3:20 |
+| ratkaista riita, tuomita | phat kơđi | 1 Kun. 3:28 |
+
+### Rukous: Ps. 63 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jumala, sinä olet minun Jumalani | Ơ Ơi Adai hơi, Ih yơh jing Ơi Adai kâo | Ps. 63:1 |
+| sieluni janoaa sinua | jua bơngăt kâo mơhao kơ Ih | Ps. 63:1 |
+| ylistän sinua koko elämäni | kâo či bơni hơơč kơ Ih amăng abih tơlơi hơdip kâo | Ps. 63:4 |
+| kohotan käteni | kâo či yơr đĭ tơngan | Ps. 63:4 |
+| yöllä muistan sinua | tơdang kâo đih amăng mlam, kâo hơdơr kơ Ih | Ps. 63:6 |
+| sinä autat minua aina | Ih yơh jing Pô djru kơ kâo nanao | Ps. 63:7 |
+| siipiesi suojassa | gah yŭ tơu čăng Ih | Ps. 63:7 |
+
+### Saarna: Kol. 2 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| luja usko Kristukseen | đaŏ kơnang kơjăp amăng Krist | Kol. 2:5 |
+| Jumala on antanut meille kaikki synnit anteeksi | Ơi Adai pap brơi laih ƀing ta kơ abih bang tơlơi soh ta | Kol. 2:13 |
+| haudattu yhdessä Kristuksen kanssa | tŭ dơ̱r hĭ laih hrŏm hăng Krist | Kol. 2:12 |
+| naulita ristille | pŏng ƀơi kơyâo bơrơkal | Kol. 2:14 |
+| varokaa | răng bĕ | Kol. 2:8 |
+| ihmisten säännöt | tơlơi phiăn mơnuih mơnam | Kol. 2:8 |
+| sapatti | hrơi Saƀat | Kol. 2:16 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 9, 1 Moos. 12, 1 Moos. 22, 1 Moos. 28, 2 Moos. 3, 2 Moos. 12, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 46, Ps. 51, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Joona 1, Matt. 4, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Joh. 1, Joh. 2, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 3, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Ps. 119, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 9, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 2 Moos. 3, 2 Moos. 12, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 46, Ps. 51, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Joona 1, Matt. 4, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Joh. 1, Joh. 2, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 3, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Ps. 119, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -2067,7 +2126,7 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 | nuori mies | tơdăm | Seurakunta, Ap. t. 20:9 |
 
 ## Tarkistamatta (kysy seurakunnalta)
-- kiitos (arkikielessä): bơni kơ ih?
+- kiitos (arkikielessä): bơni kơ ih? (Raamatussa 1 Moos. 18:5 vieraat vastaavat kutsuun: bơni kơ ih yơh. Kysy puhujalta, sanotaanko näin arjessa.)
 - viikonpäivät ma–la sivuston ajoissa: Hrơi Sa, Dua, Klâo, Pă, Rơma, Năm (eivät ole Raamatusta). Älä käytä "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
 - ilmoitukset = Tơlơi pơthâo (jumalanpalveluksen ohjelmassa)
