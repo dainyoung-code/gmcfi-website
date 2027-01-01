@@ -256,11 +256,72 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | villieläimet / kotieläimet | hlô mơnơ̆ng glai / hlô mơnơ̆ng rong | 1 Moos. 2:20 |
 | hedelmä | boh čroh | 1 Moos. 2:16 |
 
+### Seurakunnan tehtävät ja Raamatun opetus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| seurakunnan johtaja, kaitsija | pô khua wai lăng | 1 Tim. 3:6 |
+| seurakuntapalvelija, diakoni | tha sang yang | 1 Tim. 3:8 |
+| vanhimmat | ƀing kŏng tha | 1 Tim. 4:14, Ap. t. 20:17 |
+| Jumalan perhe | sang anŏ Ơi Adai | 1 Tim. 3:15 |
+| koko Pyhä Raamattu | abih bang Hơdrôm Hră Rơgoh Hiam | 2 Tim. 3:16 |
+| oppia | hrăm | 2 Tim. 3:14 |
+| hyödyllinen | tŭ yua | 2 Tim. 3:16 |
+| vertaus | tơlơi pơhơmutu | Luuk. 15:3 |
+| autuas, onnellinen | mơyŭn mơak | Matt. 5:3 |
+
+### Rukous ja kiitos (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| iloitkaa aina | hơ̆k mơak nanao bĕ | Fil. 4:4 |
+| kiittäkää aina Jumalaa | hơdơr bơni nanao bĕ kơ Ơi Adai | Kol. 3:15 |
+| pyytää hartaasti | kwưh rơkâo | Fil. 4:6 |
+| tarve, puute | tơlơi kơƀah kiăng | Fil. 4:6 |
+| apu | tơlơi djru | Ps. 121:2 |
+| varjella | răng wai, răng pơgang | Ps. 121:5, 7 |
+| Luoja | Pô Hrih Pơjing | Ps. 121:2 |
+| tervehdys | tơlơi pơhiăp kơkuh | Fil. 4:21 |
+| aamen | Amen | Fil. 4:20 |
+| ikuisesti | hlŏng lar | Ps. 121:8 |
+| tehdä koko sydämestä | ngă hăng abih pran jua | Kol. 3:23 |
+
+### Musiikki (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ylistäkää Herraa | bơni hơơč bĕ kơ Yahweh | Ps. 150:6 |
+| ylistyslaulu | tơlơi adoh bơni hơơč | Kol. 3:16 |
+| torvi, trumpetti | tơdiăp | Ps. 150:3 |
+| rumpu | hơgơ̆r | Ps. 150:4 |
+| kielisoitin | go̱ng | Ps. 150:4 |
+| huilu | đing klơt | Ps. 150:4 |
+| symbaalit | răng răi | Ps. 150:5 |
+| tanssi | yŭn suang | Ps. 150:4 |
+
+### Lasten kertomuksia: kadonnut lammas ja tuhlaajapoika (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lammas | triu | Luuk. 15:4 |
+| kadonnut lammas | triu rơngiă | Luuk. 15:4 |
+| löytää | hơduah ƀuh | Luuk. 15:5 |
+| kadonnut poika | ană đah rơkơi rơngiă | Luuk. 15 (otsikko) |
+| isoveli / pikkuveli, nuorempi | ayŏng / adơi | Luuk. 15:25, 12 |
+| ystävät | ƀing gơyut gơyâo | Luuk. 15:6 |
+| katua | kơhma̱l | Luuk. 15:7 |
+| tehdä syntiä | ngă soh | Luuk. 15:18 |
+| juhla-ateria | tơlơi ƀơ̆ng huă prŏng | Luuk. 15:23 |
+| sormus | rơbưn | Luuk. 15:22 |
+| raha | prăk | Luuk. 15:8 |
+| koti, talo | sang | Luuk. 15:6 |
+| lamppu | apui kơđen | Matt. 5:15 |
+| suola | hra | Matt. 5:13 |
+| maailman valo | tơlơi bơngač kơ mơnuih mơnam ƀơi lŏn tơnah | Matt. 5:14 |
+| vuori, kukkula | čư̆, bŏl čư̆ | Matt. 5:1, 14 |
+| aurinko / kuu | yang hrơi / yang blan | Ps. 121:6 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 ilta = klăm · esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 2, 2 Moos. 20, Ps. 23, Matt. 28, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, 1 Tess. 4, 1 Tim. 4, 1 Joh. 4. Osittain: Matt. 2, Matt. 6, Mark. 10, Luuk. 24, Ap. t. 20, 2 Kor. 12, Ef. 2, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 2, 2 Moos. 20, Ps. 23, Ps. 121, Ps. 150, Matt. 28, Luuk. 15, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Joh. 4. Osittain: Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 24, Ap. t. 20, 2 Kor. 12, Ef. 2, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
