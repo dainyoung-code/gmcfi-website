@@ -13,7 +13,7 @@ const TOPICS = [
   [/^Häät/, "Häät"],
   [/^(Hautajaiset|Toivo)/, "Hautajaiset ja lohdutus"],
   [/^(Pyhäkoulu|Lasten|Nooan|Joona|Laupias|Hyvä paimen|Luominen)/, "Lapset ja Raamatun kertomukset"],
-  [/^Ihmiset/, "Ihmiset ja perhe"],
+  [/^(Ihmiset|Arki: Perhe)/, "Ihmiset ja perhe"],
   [/^Numerot/, "Numerot"],
   [/^(Arki: Aika|Aika, luonto|Arki: Ilmansuunnat)/, "Aika, luonto ja paikka"],
   [/^(Tekeminen|Arki: Tavallisia)/, "Verbit"],
