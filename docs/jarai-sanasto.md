@@ -430,11 +430,62 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | jumalaton, paha | sat ƀai | Ps. 1:6 |
 | päivin ja öin | hrơi mlam | Ps. 1:2 |
 
+### Rukous sairaan puolesta ja anteeksianto (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rukoilla jonkun puolesta | iâu laĭ brơi kơ | Jaak. 5:14 |
+| rukoilkaa toistenne puolesta | iâu laĭ bĕ kơ tơdruă | Jaak. 5:16 |
+| sairas ihminen | mơnuih ruă duăm | Jaak. 5:15 |
+| parantua | suaih | Jaak. 5:15 |
+| voidella öljyllä | pik ia jâo | Jaak. 5:14 |
+| Herran nimessä | amăng anăn Khua Yang | Jaak. 5:14 |
+| tunnustaa synnit | pơhaih khul tơlơi soh | Jaak. 5:16 |
+| hän kantoi syntimme | Ñu glăm mă hĭ khul tơlơi soh sat ta | Jes. 53:4 |
+
+### Laupias samarialainen ja kylväjä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| laupias samarialainen | pô Samaria hiam klă | Luuk. 10 (otsikko) |
+| sääliä, olla armollinen | pap | Luuk. 10:33 |
+| haavoittunut | pô rơka | Luuk. 10:31 |
+| varas, rosvo | mơnuih klĕ dŏp | Joh. 10:1 |
+| rakasta lähimmäistäsi | khăp bĕ kơ mơnuih re̱ng gah ih | Luuk. 10:27 |
+| kaikesta sydämestäsi | hăng abih pran jua ih | Luuk. 10:27 |
+| sadonkorjuu | yuă hơpuă | Luuk. 10:2 |
+| kylväjä | pô sai pơjĕh | Mark. 4:14 |
+| hyvä maa | lŏn hiam | Mark. 4:8 |
+| kuulla ja ymmärtää | hơmư̆ hăng thâo hluh | Mark. 4:12 |
+
+### Hyvä paimen ja Daniel (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hyvä paimen | pô wai triu hiam klă | Joh. 10:11 |
+| lammastarha | war triu | Joh. 10:1 |
+| ovi, portti | amăng ja̱ng | Joh. 10:7 |
+| kuulla paimenen ääni | hơmư̆ hiăp pô wai | Joh. 10:3 |
+| susi | asâo glai | Joh. 10:12 |
+| leijona | rơmung dŭl | Dan. 6:7 |
+| luola, kuoppa | pa̱r | Dan. 6:7 |
+| polvistua | tŏ tơŭt | Dan. 6:10 |
+| kolme kertaa päivässä | klâo wơ̆t amăng sa hrơi | Dan. 6:10 |
+| elävä Jumala | Ơi Adai hơdip | Dan. 6:20 |
+| luottaa Jumalaan | đaŏ kơnang kơ Ơi Adai | Dan. 6:23 |
+
+### Eri-ikäiset seurakunnassa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| vanhemmat miehet | ƀing đah rơkơi tha | Tit. 2:2 |
+| vanhemmat naiset | ƀing đah kơmơi tha | Tit. 2:3 |
+| nuoret naiset | ƀing đah kơmơi hlak ai | vrt. Tit. 2:4 |
+| nuoret miehet | ƀing hlak ai đah rơkơi | Tit. 2:6 |
+| hyvä esikuva | tơlơi pơhơmutu hiam | Tit. 2:7 |
+| autuas toivo | tơlơi čang rơmang bơni hiam | Tit. 2:13 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 1, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Joona 1, Matt. 28, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Sam. 17, Matt. 2, Matt. 5, Matt. 6, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 11, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ps. 1, Ps. 23, Ps. 91, Ps. 121, Ps. 150, Jes. 53, Joona 1, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Sam. 17, Dan. 6, Matt. 2, Matt. 5, Matt. 6, Mark. 4, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Ap. t. 20, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
