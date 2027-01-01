@@ -1299,7 +1299,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | pesuvati | thao | Joh. 13:5 |
 | pyyhkiä | sut | Joh. 13:5 |
 | kylpeä, peseytyä | mơnơi | Joh. 13:10 |
-| puhdas | agaih | Joh. 13:10 |
+| puhdas | agaih, rơgoh | Joh. 13:10, Hes. 36:25 |
 | uusi käsky | tơlơi juăt phrâo | Joh. 13:34 |
 | pettää, kavaltaa | pơblư̆ hĭ | Joh. 13:21 |
 | ennen kuin kukko laulaa | hlâo kơ mơnŭ tơdjô̆ | Joh. 13:38 |
@@ -6210,6 +6210,129 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kuin lampaat ilman paimenta | kar hăng triu ƀu hơmâo pô wai | 1 Kun. 22:17 |
 | epäjumalat eivät osaa puhua | ƀing gơñu hơmâo amăng bah, samơ̆ ƀu thâo pơhiăp ôh | Ps. 135:16 |
 | tyhmä sanoo: Jumalaa ei ole | pô mlŭk pơhiăp amăng pran jua ñu tui anai, “Ƀu hơmâo Ơi Adai ôh.” | Ps. 53:1 |
+
+### Pikkusanat: lauseen rakentaminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| monta ihmistä (sanan edessä) | ƀing | Ps. 135:2 |
+| monta (esineiden edessä) | khul | Ps. 36:6 |
+| asia (tekee verbistä nimisanan) | tơlơi | Ps. 36:5 |
+| kehotus: tee näin! (lauseen lopussa) | bĕ | Ps. 81:1 |
+| jollekin, -lle | kơ | Ps. 81:1 |
+| kanssa | hăng | 2 Sam. 16:18 |
+| yhdessä jonkun kanssa | hrŏm hăng | Tuom. 11:8 |
+| jo (asia on tapahtunut) | laih | Ps. 21:2 |
+| ja | laih anŭn | Ps. 21:3 |
+| olla (jokin) | jing | Jes. 26:4 |
+| olla (jossakin), asua, jäädä | dŏ | 2 Sam. 16:18 |
+| olla (jollakin), olla olemassa | hơmâo | Ps. 135:16 |
+| tuo, se | anŭn | Ps. 48:4 |
+| tämä | anai | Ps. 132:14 |
+| ei (verbin edessä) | ƀu | Ps. 56:4 |
+| kiellon loppusana | ôh | Ps. 56:4 |
+| älä (verbin edessä) | anăm | Ps. 39:12 |
+| ei enää | ƀu dơ̆ng tah | Hes. 36:14 |
+| teidän | gih | Hes. 36:28 |
+| heidän | gơñu | Ps. 135:18 |
+| meidän (sinunkin) | ta | Ps. 48:14 |
+| meidän (ei sinun) | gơmơi | Jes. 26:12 |
+| hän (sama henkilö) | gơ̆ | 2 Kun. 9:28 |
+| henkilö, se joka | pô | Ps. 135:21 |
+| loppuun asti, pois (verbin jäljessä) | hĭ | Hes. 36:33 |
+| aikoo, tulee tekemään | či | Hes. 36:26 |
+| parhaillaan | hlak | 2 Kun. 9:17 |
+| painotus: juuri niin | yơh | Jes. 26:4 |
+| kysymyksen loppusana (kun on kysymyssana) | lĕ | Ps. 10:1 |
+| jostakin, -sta | mơ̆ng | Jes. 26:21 |
+| jossakin, sisällä, -ssa | amăng | Ps. 39:3 |
+| jonkin päällä, -lla | ƀơi | 1 Moos. 49:17 |
+| jonnekin, luokse | pơ | 2 Sam. 16:16 |
+| jotta | kiăng kơ | Ps. 48:12 |
+| haluta | kiăng | Ps. 81:13 |
+| tehdä | ngă | Ps. 135:6 |
+| rakastaa | khăp kơ | Ps. 45:7 |
+| sanoa | laĭ | Tuom. 11:5 |
+| kutsua, huutaa | iâu | 1 Kun. 22:6 |
+| lähteä, paeta | đuaĭ | Tuom. 11:3 |
+| voida | dưi | 1 Kun. 22:21 |
+| täytyä | khŏm | 2 Kun. 9:7 |
+| pitäisi | năng | 1 Kun. 22:6 |
+| nousta, ylös | đĭ | 1 Kun. 22:29 |
+| laskeutua, alas | trŭn | 2 Kun. 9:16 |
+| lapsi (jonkun oma) | ană | Tuom. 11:34 |
+| kaikki | abih bang | Ps. 135:6 |
+| jokainen | rĭm čô | 1 Kun. 22:17 |
+| paljon, monta | lu | Ps. 45:16 |
+| hyvin, oikein paljon | biă mă | Ps. 45:13 |
+| vain | kơnơ̆ng | 1 Kun. 22:14 |
+| myös | ăt | 2 Kun. 9:16 |
+| myös (lauseen lopussa) | mơ̆n | Ps. 39:12 |
+| vielä, taas | dơ̆ng | 1 Kun. 22:19 |
+| mutta | samơ̆ | Ps. 39:2 |
+| tai | ƀôdah | 1 Kun. 22:15 |
+| jos | tơdah | Tuom. 11:9 |
+| vaikka | wơ̆t tơdah | Jes. 26:10 |
+| kun | tơdang | Ps. 39:1 |
+| siksi, niin | tui anŭn | Ps. 39:3 |
+| sitten | giŏng anŭn | Tuom. 11:11 |
+| ennen kuin | hlâo kơ | Ps. 39:13 |
+| jonkin jälkeen | tơdơi kơ | Tuom. 11:39 |
+| kuin, niin kuin | kar hăng | Ps. 72:6 |
+| samanlainen kuin | hrup hăng | 1 Moos. 49:9 |
+| jonkin mukaan | tui hăng | 2 Kun. 9:26 |
+| lähellä | jĕ | Jer. 17:8 |
+| kaukana | ataih | Ps. 10:1 |
+| ympärillä | jum dar | Ilm. 4:4 |
+| alla | gah yŭ | Ps. 36:7 |
+| alkaen jostakin | čơdơ̆ng mơ̆ng | Ps. 72:8 |
+| johonkin saakka | hlŏng truh pơ | Ps. 72:8 |
+| ihminen (laskettaessa: kaksi ihmistä) | čô | 1 Kun. 22:7 |
+| eläin (laskettaessa) | drơi | Ilm. 4:7 |
+| pitkä esine (laskettaessa) | ƀĕ | Ilm. 1:12 |
+| minulle | kơ kâo | Ps. 39:4 |
+| sinulle | kơ ih | 1 Kun. 22:18 |
+| hänelle | kơ ñu | 2 Kun. 9:1 |
+| meille | kơ ƀing gơmơi | Ps. 85:7 |
+| teille | kơ ƀing gih | Hes. 36:26 |
+| heille | kơ ƀing gơñu | Tuom. 11:7 |
+| minulla on | kâo hơmâo | 2 Kun. 9:5 |
+| puhuttelun loppusana (oi, hei) | hơi | Ps. 10:1 |
+
+### Pikkusanat: tavallisia perussanoja (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| johtaja, herra | khua | 2 Kun. 9:5 |
+| tavara | gơnam | Jer. 17:21 |
+| paikka | anih | Ps. 132:14 |
+| maa | lŏn | Ps. 17:11 |
+| puoli, suunta | gah | Ps. 110:1 |
+| yhdessä | hrŏm | 2 Sam. 16:17 |
+| luottaa | kơnang | Jer. 17:7 |
+| viedä, tuoda | ba | Ps. 45:14 |
+| oikein, osua | djơ̆ | 4 Moos. 27:7 |
+| väärin, syyllinen | soh | Ps. 94:21 |
+| aika, aikakausi | rơnŭk | Jes. 26:1 |
+| katsoa | lăng | 4 Moos. 27:12 |
+| saapua, tapahtua | truh | 2 Kun. 9:2 |
+| ajatella | pơmĭn | Ps. 10:6 |
+| voimakas | kơtang | 1 Moos. 49:14 |
+| nimi | anăn | Ps. 72:17 |
+| ruumis, keho | drơi jan | Job 30:30 |
+| kiittää, siunata, ylistää | bơni | Ps. 75:1 |
+| seurata | đuaĭ tui | Hes. 36:27 |
+| varjella, pitää huolta | răk wai | Ps. 140:4 |
+| Herra (Jumalan nimi) | Yahweh | Ps. 135:3 |
+| Jumala, Herra (nimen edessä) | Yang | Ilm. 1:5 |
+| sekä, ynnä | wơ̆t hăng | Ps. 135:9 |
+| rakastaa (lyhyt muoto) | khăp | Ps. 87:2 |
+| eikä | kŏn | Ps. 94:14 |
+| mennä sisään | mŭt | Ps. 132:3 |
+| mennä ulos, tulla ulos | tơbiă | 2 Kun. 9:15 |
+| takaisin | glaĭ | Hes. 36:24 |
+| istua | dŏ be̱r | Ilm. 4:4 |
+| nälkä, nälänhätä | tơlơi ư̆ rơpa | Hes. 36:29 |
+| kaikki, loppu | abih | Ps. 72:3 |
+| vaate, paita | ao | Tuom. 11:35 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu

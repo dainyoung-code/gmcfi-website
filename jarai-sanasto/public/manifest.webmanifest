@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Jarai–suomi sanasto ja kääntäjä",
+  "short_name": "Jarai–suomi",
+  "description": "Jarai–suomi–jarai sanasto ja kääntäjä: sanoja ja lauseita molempiin suuntiin.",
+  "lang": "fi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1F2940",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
