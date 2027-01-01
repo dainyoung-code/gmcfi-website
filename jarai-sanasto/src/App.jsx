@@ -254,8 +254,6 @@ export default function App() {
               ? <div className="empty"><h2>Ei vielä tallennettuja</h2><p>Paina sanan vieressä olevaa tähteä, niin sana tulee tänne.</p></div>
               : <div className="empty" role="status"><h2>Sanaa ei löytynyt</h2><p>Kokeile lyhyempää sanaa. Erikoismerkkejä ei tarvitse kirjoittaa: hroi tojuh löytää sanan <span lang="jra">Hrơi Tơjuh</span>.</p>{topic && <p style={{ marginTop: 16 }}><button className="btn" onClick={() => go({ tab: "search", topic: "" }, true)}>Hae koko sanastosta</button></p>}</div>}
         </>}
-
-        <p className="about">Sanat on poimittu jarainkielisestä Raamatusta (JBSV14, © 2014 Jơrai Bible Association). Sanaston tarkistus on vielä kesken, joten siinä voi olla virheitä.</p>
       </main>
 
       <nav className="tabs" aria-label="Sovelluksen näkymät">
