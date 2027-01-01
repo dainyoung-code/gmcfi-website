@@ -16,12 +16,12 @@ Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 |---|---|---|
 | Jumala | Ơi Adai | 1 Moos. 1 |
 | Herra | Khua Yang | Luuk. 13:15 |
-| Jeesus Kristus | Yang Yêsu Krist (myös pelkkä Yêsu) | 1 Kor. 1:2 |
+| Jeesus Kristus | Yang Yêsu Krist | 1 Kor. 1:2 |
+| Jeesus | Yêsu | Luuk. 13:10 |
 | Isä / Poika | Yang Ama / Yang Ană | Ef. 4:6 / 1 Joh. 1:3 |
 | Pyhä Henki | Yang Bơngăt Hiam | Ap. t. 1:8 |
-| Pyhä Raamattu | Hơdrôm Hră Rơgoh Hiam | JBSV14:n nimi |
+| Pyhä Raamattu | Hơdrôm Hră Rơgoh Hiam | 2 Tim. 3:16 |
 | Raamattu (lyhyt) | Hră Ơi Adai | Luuk. 4:4 |
-| Jumalan sana | boh hiăp Ơi Adai | vrt. Joh. johdanto (Boh Hiăp) |
 | evankeliumi | Tơlơi Pơthâo Hiam | Matt. 24:14 |
 | seurakunta | Sang Ơi Adai | 1 Kor. 1:2 |
 | Kristuksen ruumis | drơi jan Krist | Ef. 4:12 |
@@ -652,15 +652,25 @@ Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Jo
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
 
 ## Viikonpäivät (VOV:n jarainkieliset uutiset)
-ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm · su Hrơi Tơjuh (seurakunta)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| maanantai | Hrơi Sa | VOV |
+| tiistai | Hrơi Dua | VOV |
+| keskiviikko | Hrơi Klâo | VOV |
+| torstai | Hrơi Pă | VOV |
+| perjantai | Hrơi Rơma | VOV |
+| lauantai | Hrơi Năm | VOV |
+| sunnuntai | Hrơi Tơjuh | Seurakunta |
 
 Älä käytä: "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 
 ## Seurakunnan vahvistamat
-- sunnuntai = Hrơi Tơjuh
-- seuraava jumalanpalvelus = Hrơi kơkuh pơpŭ pơanăp (kirjoitusasu pơanăp: Ef. 2:7)
-- nuoret = Ƀing hlak ai (sivustolla käytössä)
-- nuori mies = tơdăm (myös oikein, Ap. t. 20:9)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| sunnuntai | Hrơi Tơjuh | Seurakunta |
+| seuraava jumalanpalvelus | Hrơi kơkuh pơpŭ pơanăp | Seurakunta, Ef. 2:7 |
+| nuoret | Ƀing hlak ai | Seurakunta, Ap. t. 2:17 |
+| nuori mies | tơdăm | Seurakunta, Ap. t. 20:9 |
 
 ## Tarkistamatta (kysy seurakunnalta)
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)

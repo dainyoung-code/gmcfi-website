@@ -180,7 +180,7 @@ export const UI = {
     address: "OSOITE", email: "SÄHKÖPOSTI", phone: "PUHELIN", service: "JUMALANPALVELUS",
     weekly: (day, time) => `${cap(day)}${day.endsWith("i") ? "sin" : "isin"} klo ${time}`,
     weekdays: ["sunnuntai", "maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai"],
-    site: "SIVUSTO", admin: "Ylläpito", close: "Sulje", language: "Kieli",
+    glossary: "Jarain sanasto", site: "SIVUSTO", admin: "Ylläpito", close: "Sulje", language: "Kieli",
   },
   en: {
     nextService: "Next service", at: "at",
@@ -200,7 +200,7 @@ export const UI = {
     address: "ADDRESS", email: "EMAIL", phone: "PHONE", service: "WORSHIP SERVICE",
     weekly: (day, time) => `${cap(day)}s at ${time}`,
     weekdays: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-    site: "SITE", admin: "Admin", close: "Close", language: "Language",
+    glossary: "Jarai glossary", site: "SITE", admin: "Admin", close: "Close", language: "Language",
   },
   vi: {
     nextService: "Buổi thờ phượng tới", at: "lúc",
@@ -220,7 +220,7 @@ export const UI = {
     address: "ĐỊA CHỈ", email: "EMAIL", phone: "ĐIỆN THOẠI", service: "THỜ PHƯỢNG",
     weekly: (day, time) => `Mỗi ${day} lúc ${time}`,
     weekdays: ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"],
-    site: "TRANG", admin: "Quản trị", close: "Đóng", language: "Ngôn ngữ",
+    glossary: "Từ vựng Gia-rai", site: "TRANG", admin: "Quản trị", close: "Đóng", language: "Ngôn ngữ",
   },
   // Jrai – luonnos, tarkistettava äidinkielisellä puhujalla.
   jra: {
@@ -241,7 +241,7 @@ export const UI = {
     address: "ANIH DŎ", email: "EMAIL", phone: "TELEPHONE", service: "KƠKUH PƠPŬ",
     weekly: (day, time) => `Rĭm ${day} mông ${time}`,
     weekdays: ["Hrơi Tơjuh", "Hrơi Sa", "Hrơi Dua", "Hrơi Klâo", "Hrơi Pă", "Hrơi Rơma", "Hrơi Năm"],
-    site: "WEB", admin: "Pơkă", close: "Pơđut", language: "Tơlơi pơhiăp",
+    glossary: "Boh hiăp Jrai", site: "WEB", admin: "Pơkă", close: "Pơđut", language: "Tơlơi pơhiăp",
   },
 };
 
