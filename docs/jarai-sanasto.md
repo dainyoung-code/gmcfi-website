@@ -1463,11 +1463,108 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Herra on lähellä murtuneita | Yahweh dŏ jĕ hlơi pô hơtah hơtai amăng pran jua | Ps. 34:18 |
 | etsiä rauhaa | hơduah bĕ tơlơi rơnŭk rơno̱m | Ps. 34:14 |
 
+### Rukous: Herran rukous ja pyytäminen (Luuk. 11) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| opeta meitä rukoilemaan | pơtô bĕ kơ ƀing gơmơi iâu laĭ | Luuk. 11:1 |
+| tulkoon sinun valtakuntasi | brơi kơ Dêh Čar Hlŏng Lar Ih rai tañ | Luuk. 11:2 |
+| anna meille päivittäinen ruoka | pha brơi bĕ kơ ƀing gơmơi gơnam ƀơ̆ng huă djŏp kơ rĭm hrơi | Luuk. 11:3 |
+| anna meille syntimme anteeksi | pap brơi kơ tơlơi soh gơmơi đa | Luuk. 11:4 |
+| pyhä nimesi | anăn rơgoh hiam Ih | Luuk. 11:2 |
+| lainata | čan | Luuk. 11:5 |
+| kananmuna | boh mơnŭ | Luuk. 11:12 |
+| skorpioni | aguăt | Luuk. 11:12 |
+| kutsua (syömään) | jak iâu | Luuk. 11:37 |
+| lakaistu ja siivottu | kih rơmet | Luuk. 11:25 |
+| onnellisia ne, jotka kuulevat Jumalan sanan | mơyŭn mơak yơh kơ ƀing hlơi pô hơmư̆ Boh Hiăp Ơi Adai | Luuk. 11:28 |
+
+### Lasten kertomuksia: neljä ystävää ja halvaantunut (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| neljä miestä kantoi | pă̱ čô čơkŭng | Mark. 2:3 |
+| katto | bơbŭng sang | Mark. 2:4 |
+| laskea alas | pơañreng trŭn | Mark. 2:4 |
+| ota mattosi ja mene kotiin | mă kiao ih hăng glaĭ pơ sang bĕ | Mark. 2:11 |
+| Leevi | Lêwi | Mark. 2:14 |
+| sulhanen | met han | Mark. 2:19 |
+| sapatin herra | khua kơ hrơi Saƀat | Mark. 2:28 |
+
+### Lasten kertomuksia: sateenkaari (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| sateenkaari | mrŏt | 1 Moos. 9:13 |
+| liiton merkki | gru kơnăl kơ tơlơi pơgop | 1 Moos. 9:12 |
+| ikuinen liitto | tơlơi pơgop hlŏng lar | 1 Moos. 9:16 |
+| Seem, Haam ja Jaafet | Sem, Ham laih anŭn Yaphet | 1 Moos. 9:18 |
+| viinitarha | đang boh kơƀâo | 1 Moos. 9:20 |
+
+### Lasten kertomuksia: Saulin kääntymys ja Tabita (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Damaskos | plei Damaskus | Ap. t. 9:3 |
+| Ananias | Ananias | Ap. t. 9:10 |
+| Barnabas | Barnabas | Ap. t. 9:27 |
+| Tabita, Dorkas | HʼTabitha, HʼDorkas | Ap. t. 9:36 |
+| kuka sinä olet? | hlơi Ih jing lĕ? | Ap. t. 9:5 |
+| valo taivaasta | tơlơi bơngač mơ̆ng adai | Ap. t. 9:3 |
+| hän näki taas | ñu dưi ƀuh glaĭ | Ap. t. 9:18 |
+| Suora katu | Jơlan Tơpă | Ap. t. 9:11 |
+| kori (jossa Saul laskettiin) | bŭng | Ap. t. 9:25 |
+| yläkerran huone | adŭ gah glông | Ap. t. 9:37 |
+| tehdä hyvää ja auttaa köyhiä | ngă nanao bruă hiam kiăng djru kơ ƀing ƀun rin | Ap. t. 9:36 |
+| veli Saul | Ơ ayŏng Saul | Ap. t. 9:17 |
+
+### Lasten kertomuksia: Jeesuksen kiusaus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Saatana | Satan | Matt. 4:10 |
+| kiusata | plư | Matt. 4:1 |
+| mene pois, Saatana | Ơ Satan, đuaĭ bĕ mơ̆ng Kâo | Matt. 4:10 |
+| ihminen ei elä ainoastaan ruoasta | mơnuih mơnam hơdip ƀu djơ̆ kơnơ̆ng kơnang ƀơi gơnam ƀơ̆ng đôč ôh | Matt. 4:4 |
+| Jeesus paransi kaikki taudit | Ñu pơsuaih djŏp mơta tơlơi dju djuăm duăm ruă | Matt. 4:23 |
+
+### Usko ja elämä: siunaukset Kristuksessa (Ef. 1) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| lunastus | tơlơi song mă | Ef. 1:7 |
+| hänen verensä kautta | yua mơ̆ng drah Ñu | Ef. 1:7 |
+| Jumala on valinnut meidät | Ñu ruah mă laih ƀing ta | Ef. 1:4 |
+| pelastuksen evankeliumi | tơlơi pơthâo hiam tơlơi pơklaih | Ef. 1:13 |
+| Hengen sinetti | gru kơđŏm jing Yang Bơngăt Hiam | Ef. 1:13 |
+| seurakunta on Kristuksen ruumis | Sang Ơi Adai anŭn jing drơi jan Ñu | Ef. 1:23 |
+| kiitän Jumalaa teistä | bơni kơ Ơi Adai yuakơ ƀing gih | Ef. 1:16 |
+| armo ja rauha teille | tơlơi khăp pap laih anŭn tơlơi rơnŭk rơno̱m pha brơi kơ ƀing gih | Ef. 1:2 |
+
+### Saarna: Jumalan sana (Hepr. 4 ja Ps. 119) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jumalan sana on elävä | boh hiăp Ơi Adai jing hơdip | Hepr. 4:12 |
+| terävämpi kuin kaksiteräinen miekka | tơma hloh kơ đao dua bơnăh mơta | Hepr. 4:12 |
+| terävä | tơma | Hepr. 4:12 |
+| tänään, jos kuulette hänen äänensä | hrơi anai, tơdah ƀing gih hơmư̆ hiăp Ñu | Hepr. 4:7 |
+| Jumalan kansan lepo | hrơi pơdơi kơ ƀing ană plei Ơi Adai | Hepr. 4:9 |
+| suuri ylipappi | khua ngă yang prŏng hloh | Hepr. 4:14 |
+| ilman syntiä | ƀu či ngă soh ôh | Hepr. 4:15 |
+| armon valtaistuin | grê pơtao tơlơi khăp pap | Hepr. 4:16 |
+| minä kätken sanasi sydämeeni | Kâo hơmâo răk pioh laih tơlơi pơhiăp Ih amăng pran jua kâo | Ps. 119:11 |
+| avaa minun silmäni | pŏk brơi bĕ mơta kâo | Ps. 119:18 |
+| en unohda sanaasi | kâo ƀu či wơr bĭt hĭ ôh boh hiăp Ih | Ps. 119:16 |
+| anna minulle ymmärrystä | pha brơi kơ kâo bĕ tơlơi thâo hluh | Ps. 119:34 |
+| totuuden tie | jơlan tơlơi sĭt | Ps. 119:30 |
+
+### Rukous: Ps. 8 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra, meidän Jumalamme | Ơ Yahweh Ơi Adai gơmơi hơi | Ps. 8:1 |
+| sinun nimesi on suuri koko maailmassa | tơlơi hing ang anăn Ih jing prŏng prin biă mă yơh amăng djŏp lŏn tơnah anai | Ps. 8:9 |
+| lapset ja vauvat | ƀing čơđai laih anŭn ană nge | Ps. 8:2 |
+| tähdet | khul pơtŭ | Ps. 8:3 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 12, 1 Moos. 22, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, 1 Kun. 17, Est. 4, Ps. 1, Ps. 23, Ps. 27, Ps. 34, Ps. 46, Ps. 51, Ps. 91, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Joona 1, Matt. 7, Matt. 9, Matt. 13, Matt. 18, Matt. 25, Matt. 28, Mark. 1, Mark. 5, Luuk. 8, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 19, Joh. 1, Joh. 4, Joh. 6, Joh. 13, Joh. 14, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 16, Room. 5, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 11, Jaak. 1, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 9, 1 Moos. 12, 1 Moos. 22, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Ruut 1, 1 Sam. 16, 1 Kun. 17, Est. 4, Ps. 1, Ps. 8, Ps. 23, Ps. 27, Ps. 34, Ps. 46, Ps. 51, Ps. 91, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 150, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Joona 1, Matt. 4, Matt. 7, Matt. 9, Matt. 13, Matt. 18, Matt. 25, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 8, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 19, Joh. 1, Joh. 4, Joh. 6, Joh. 13, Joh. 14, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 16, Room. 5, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Jaak. 1, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Ps. 119, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
