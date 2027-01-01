@@ -1586,7 +1586,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | iso katu, tie | jơlan prŏng | Ap. t. 12:10 |
 | mato | hlăt | Ap. t. 12:23 |
 | rinta | tơda | Luuk. 18:13 |
-| kerjätä | rơkâo dan | Luuk. 18:35 |
+| kerjätä | rơkâo da̱n, rơkâo dan | Ap. t. 3:2, Luuk. 18:35 |
 
 ### Lasten kertomuksia: Mooses ja palava pensas (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -2677,11 +2677,62 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | palatkaa minun luokseni | wơ̆t glaĭ pơ Kâo bĕ | Mal. 3:7 |
 | avata taivaan ikkunat | pŏk khul amăng phă̱ pơ adai | Mal. 3:10 |
 
+### Hautajaiset ja lohdutus: Ps. 90 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra, sinä olet meidän kotimme polvesta polveen | Ơ Khua Yang hơi, Ih yơh jing kar hăng sang kơ ƀing gơmơi dŏ amăng abih bang rơnŭk | Ps. 90:1 |
+| sinä olet Jumala iankaikkisesti | Ih yơh jing Ơi Adai hlŏng lar | Ps. 90:2 |
+| tuhat vuotta on sinulle kuin yksi päivä | sa-rơbâo thŭn ƀơi anăp Ih jing kar hăng sa hrơi đôč | Ps. 90:4 |
+| ihminen palaa maan tomuun | wơ̆t glaĭ pơ ƀruih lŏn | Ps. 90:3 |
+| elämämme on lyhyt | tơlơi hơdip gơmơi jing hĭ be̱r | Ps. 90:9 |
+| seitsemänkymmentä vuotta | tơjuhpluh thŭn | Ps. 90:10 |
+| kahdeksankymmentä vuotta | sapănpluh thŭn | Ps. 90:10 |
+| vuodet kuluvat nopeasti | khul thŭn anŭn tañ rơgao hĭ | Ps. 90:10 |
+| opeta meitä ymmärtämään, että elämämme on lyhyt | pơtô bĕ kơ ƀing gơmơi thâo krăn tơlơi hơdip gơmơi kơnơ̆ng jing be̱r đôč | Ps. 90:12 |
+| ravitse meitä joka aamu armollasi | pơhrăp bĕ ƀing gơmơi rĭm mơguah hăng tơlơi khăp hiam klă Ih | Ps. 90:14 |
+| siunaa meidän kättemme työ | pha brơi bĕ kơ ƀing gơmơi dưi jing amăng abih bruă tơngan ƀing gơmơi ngă | Ps. 90:17 |
+
+### Joulu: Jes. 9, lapsi on meille syntynyt (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kansa, joka kulkee pimeydessä, näkee suuren valon | ƀing ană plei anŭn hlak rơbat amăng tơlơi kơnăm mơmŏt, samơ̆ ƀing gơñu hơmâo ƀuh laih tơlơi bơngač prŏng | Jes. 9:2 |
+| lapsi syntyy meille | sa čô ană arăng či tơkeng rai kơ ƀing gơmơi | Jes. 9:6 |
+| poika annetaan meille | sa čô ană đah rơkơi yơh Ih či brơi rai kơ ƀing gơmơi | Jes. 9:6 |
+| Ihmeellinen Neuvonantaja | Pô Djru Pơmĭn Hiam Klă | Jes. 9:6 |
+| Väkevä Jumala | Ơi Adai Dưi Kơtang | Jes. 9:6 |
+| Iankaikkinen Isä | Ama Hlŏng Lar | Jes. 9:6 |
+| Rauhan Ruhtinas | Khua Rơnŭk Rơno̱m | Jes. 9:6 |
+| iloita kuin sadonkorjuun aikana | hơ̆k mơak amăng bơyan hơpuă | Jes. 9:3 |
+
+### Lasten kertomuksia: rampa mies paranee (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kello kolme iltapäivällä | klâo mông klăm | Ap. t. 3:1 |
+| rampa | rơwen | Ap. t. 3:2 |
+| katso meihin | lăng pơ ƀing gơmơi bĕ | Ap. t. 3:4 |
+| hopeaa ja kultaa minulla ei ole | prăk mah kâo ƀu hơmâo ôh | Ap. t. 3:6 |
+| mitä minulla on, sen annan sinulle | hơget gơnam kâo hơmâo, kâo pha brơi kơ ih yơh | Ap. t. 3:6 |
+| hän käveli, hyppi ja ylisti Jumalaa | ñu rơbat jai kơdăt jai, laih anŭn bơni hơơč kơ Ơi Adai | Ap. t. 3:8 |
+| hypätä | kơdăt | Ap. t. 3:8 |
+| nilkka | boh kañ | Ap. t. 3:7 |
+
+### Saarna: Fil. 3 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| iloitkaa, te kuulutte Herralle | hơ̆k mơak bĕ yuakơ ƀing gih lŏm kơ Khua Yang | Fil. 3:1 |
+| tahdon tuntea Kristuksen | kâo kiăng kơ thâo krăn Krist | Fil. 3:10 |
+| en katso taakse vaan eteenpäin | kâo ƀu lăng glaĭ gah rŏng ôh samơ̆ kâo đuaĭ anăp nao gah anăp | Fil. 3:13 |
+| meidän kotimaamme on taivaassa | ƀing ta jing ană plei lŏm kơ Ơi Adai amăng adai adih | Fil. 3:20 |
+| me odotamme Vapahtajaa | ƀing ta dŏ čang tơguan biă mă kơ Pô Pơklaih | Fil. 3:20 |
+| roska | djăh | Fil. 3:8 |
+| seuratkaa minun esimerkkiäni | ƀing gih khŏm pơgop sa hla̱ tui kâo bĕ | Fil. 3:17 |
+| tehkää parannus ja kääntykää Jumalan puoleen | kơhma̱l sĭt bĕ hăng Ơi Adai | Ap. t. 3:19 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 3, Sananl. 6, Sananl. 15, Sananl. 31, Saarn. 3, Jes. 9, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 11, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 11, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Ap. t. 20, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -2696,6 +2747,7 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 
 ## Tarkistamatta (kysy seurakunnalta)
 - kesä, kuiva kausi: Raamatussa kaksi kirjoitustapaa, phang (Sananl. 6:8) ja pha̱ng (1 Moos. 8:22). Kysy puhujalta, kumpi on oikein.
+- kerjätä: Raamatussa kaksi kirjoitustapaa, da̱n (Ap. t. 3:2, Mark. 10:46) ja dan (Luuk. 18:35). Kysy puhujalta, kumpi on oikein.
 - kiitos (arkikielessä): bơni kơ ih? (Raamatussa 1 Moos. 18:5 vieraat vastaavat kutsuun: bơni kơ ih yơh; Joh. 11:41 Jeesus kiittää Isää: Kâo bơni kơ Ih. Kysy puhujalta, sanotaanko näin arjessa.)
 - viikonpäivät ma–la sivuston ajoissa: Hrơi Sa, Dua, Klâo, Pă, Rơma, Năm (eivät ole Raamatusta). Älä käytä "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
