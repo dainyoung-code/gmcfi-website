@@ -481,6 +481,22 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hyvä esikuva | tơlơi pơhơmutu hiam | Tit. 2:7 |
 | autuas toivo | tơlơi čang rơmang bơni hiam | Tit. 2:13 |
 
+### Saarna: aloitus, siirtymät ja kehotus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rakkaat veljet ja sisaret | Ơ ƀing ayŏng amai adơi hơi | Room. 12:1 |
+| kuulkaa | hơmư̆ bĕ | Mark. 4:3 |
+| Raamattuun on kirjoitettu | Hră Ơi Adai hơmâo čih laih tui anai | Room. 12:19 |
+| ensiksi / toiseksi / kolmanneksi | blung hlâo / tal dua / tal klâo | 1 Kor. 12:28 |
+| lopuksi | hơnăl tuč | Fil. 4:8 |
+| koska / mutta / siksi | yuakơ / samơ̆ / hơnŭn yơh | 1 Joh. 4:7, Joh. 11:10, Room. 12:1 |
+| se tarkoittaa | anŭn kiăng laĭ | Ef. 5:2 |
+| muistakaa | hơdơr bĕ | Kol. 3:24 |
+| Kristus antoi itsensä puolestamme | Ñu jao lui hĭ Ñu pô pơala kơ ƀing ta | Ef. 5:2 |
+| anteeksianto | tơlơi pap brơi | Jaak. 5:20 |
+| pysykää lujina uskossa | dŏ kơjăp bĕ amăng tơlơi đaŏ kơnang | 1 Piet. 5:9 |
+| palvelkaa Herraa | mă bruă bĕ kơ Khua Yang | Room. 12:11 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
