@@ -61,7 +61,7 @@ export const DEFAULT_CONTENT = {
     text: {
       fi: "Kokoonnumme joka sunnuntai klo 10:00 yhteiseen jumalanpalvelukseen osoitteessa Kulmakatu 8, Raahe. Saarna, rukous, ylistys ja ehtoollinen. Kaikki ovat tervetulleita!",
       en: "We gather every Sunday at 10:00 for worship at Kulmakatu 8, Raahe. Preaching, prayer, praise and Holy Communion. Everyone is welcome!",
-      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!", jra: "Ƀing gơmơi pơjơnum hrŏm hơbĭt kơkuh pơpŭ rĭm Hrơi Khua Yang mông 10:00 pơ Kulmakatu 8, Raahe. Pơtô boh hiăp Ơi Adai, iâu laĭ, bơni hơơč laih anŭn Tơlơi Ƀơ̆ng Huă Khua Yang. Ƀing gơmơi tŭ ju̱m abih bang mơnuih!",
+      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!", jra: "Ƀing gơmơi pơjơnum hrŏm hơbĭt kơkuh pơpŭ rĭm Hrơi Khua Yang mông 10:00 pơ Kulmakatu 8, Raahe. Pơtô boh hiăp Ơi Adai, iâu laĭ, bơni hơơč laih anŭn Tơlơi Ƀơ̆ng Pơgop Khua Yang. Ƀing gơmơi tŭ ju̱m abih bang mơnuih!",
     },
     image: "",
   },
@@ -81,7 +81,7 @@ export const DEFAULT_CONTENT = {
       text: {
         fi: "Pelastus on Jumalan lahja, joka vastaanotetaan uskon kautta Jeesukseen Kristukseen. Ei kenenkään teoista, ettei kukaan kerskaisi.",
         en: "Salvation is God's gift, received through faith in Jesus Christ. It is not by works, so that no one can boast.",
-        vi: "Sự cứu rỗi là món quà của Đức Chúa Trời, được nhận lãnh bởi đức tin nơi Chúa Giê-xu Christ. Chẳng phải bởi việc làm, hầu cho không ai khoe mình.", jra: "Tơlơi pơklaih jing gơnam Ơi Adai pha brơi, tŭ mă yua mơ̆ng tơlơi đaŏ kơnang kơ Yang Yêsu Krist. Ƀu djơ̆ yua mơ̆ng bruă ngă ôh, kiăng kơ ƀu hơmâo hlơi pô ôh dưi pơang ñu pô.",
+        vi: "Sự cứu rỗi là món quà của Đức Chúa Trời, được nhận lãnh bởi đức tin nơi Chúa Giê-xu Christ. Chẳng phải bởi việc làm, hầu cho không ai khoe mình.", jra: "Tơlơi pơklaih jing gơnam Ơi Adai brơi pơyơr, tŭ mă yua mơ̆ng tơlơi đaŏ kơnang kơ Yang Yêsu Krist. Ƀu djơ̆ yua mơ̆ng khul bruă mă ôh, tui anŭn ƀu hơmâo hlơi pô dưi pơang ôh.",
       },
     },
     {
@@ -234,7 +234,7 @@ export const UI = {
       { icon: "🤝", title: "Djru", text: "Ƀing gơmơi djru amăng Sang Ơi Adai laih anŭn amăng plei pla. Rĭm čô mơnuih hơmâo anih djru.", link: "Hơduah anih djru" },
       { icon: "💝", title: "Brơi", text: "Gơnam ih brơi djru bruă Sang Ơi Adai laih anŭn pơhaih Tơlơi Pơthâo Hiam.", link: "Djru bruă" },
     ],
-    actLabel: "MÔNG PƠJƠNUM", actTitle: "Bruă rĭm rơwang hrơi tơjuh", watch: "Lăng video", videoSoon: "Video či truh.",
+    actLabel: "MÔNG PƠJƠNUM", actTitle: "Bruă rĭm hrơi kŏm", watch: "Lăng video", videoSoon: "Video či truh.",
     galLabel: "RUP", galTitle: "Rup bruă ƀing gơmơi",
     audioLabel: "AUDIO", audioTitle: "Tơlơi pơtô", download: "Mă", listen: "Hơmư̆",
     contactLabel: "PƠHIĂP HRŎM", contactTitle: "Pơhiăp hrŏm ƀing gơmơi",

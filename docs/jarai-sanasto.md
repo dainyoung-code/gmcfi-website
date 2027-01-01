@@ -1,7 +1,9 @@
 # Jarain kielen sanasto (GMCFI)
 
 Kaikki sivuston jarainkieliset tekstit (`jra`) kirjoitetaan tällä sanastolla.
-Pohjana on jarainkielinen Raamattu: JBSV14 (bible.com, versio 894) ja JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
+**Päälähde: JBSV14**, https://www.bible.com/audio-bible-app-versions/894-jbsv14-jorai-bible
+Luvun teksti: `https://www.bible.com/bible/894/<KIRJA>.<LUKU>.JBSV14` (esim. `1CO.11`). `audio-bible`-sivuilla on vain ääni.
+Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 
 ## Säännöt
 1. Käytä ensin tämän taulukon sanoja ja täsmälleen samoja merkkejä (ơ, ư, ƀ, ŏ, ĭ, ơ̆, ju̱m).
@@ -48,16 +50,25 @@ Pohjana on jarainkielinen Raamattu: JBSV14 (bible.com, versio 894) ja JBSV 2016 
 | lahjoittaa | pha brơi | Joh. 3:16 |
 | kasvaa | prŏng tui | Ef. 4:15 |
 | kerskata | pơang | 1 Kor. 1:29 |
+| ehtoollinen | Tơlơi Ƀơ̆ng Pơgop Khua Yang | 1 Kor. 11:20, Ap. t. 20:7 |
+| leipä / malja | ƀañ tơpŭng / kơčŏk | 1 Kor. 11:26 |
+| Jumala on rakkaus | Ơi Adai jing tơlơi khăp | 1 Joh. 4:8, 16 |
+| Jumalan lahja | gơnam Ơi Adai brơi pơyơr | Ef. 2:8 |
+| ei teoista | ƀu djơ̆ yua mơ̆ng khul bruă mă ôh | Ef. 2:9 |
+| viikko | hrơi kŏm | Ap. t. 20:7 |
+| viikon ensimmäinen päivä | hrơi blung hlâo amăng hrơi kŏm | Ap. t. 20:7 |
+| seurakunnan vanhimmat | ƀing kŏng tha Sang Ơi Adai | Ap. t. 20:17 |
+| uskovat | ƀing đaŏ | Ap. t. 20:7 |
+| nuori mies | tơdăm | Ap. t. 20:9 |
 | Herran päivä | Hrơi Khua Yang | Ilm. 1:10 |
 
 ## Viikonpäivät (VOV:n jarainkieliset uutiset)
-ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm · viikko rơwang hrơi tơjuh
+ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm
 
 Älä käytä: "Hrơi Kơnăm" (kơnăm = pimeä, Matt. 24:29).
 
 ## Tarkistamatta (kysy seurakunnalta)
 - sunnuntai = Hrơi Khua Yang (arkikielessä?)
-- ehtoollinen = Tơlơi Ƀơ̆ng Huă Khua Yang
 - pyhäkoulu = Sang hrăm Hrơi Khua Yang
 - nuoret = Ƀing hlak ai
 - "Armo riittää" = Tơlơi khăp pap Ơi Adai djŏp
