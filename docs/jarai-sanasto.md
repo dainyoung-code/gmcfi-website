@@ -1920,11 +1920,82 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | sydämeni iloitsee | pran jua kâo mơak mơai | Ps. 16:9 |
 | sinä näytät minulle elämän tien | Ih či kơčrâo brơi kâo jơlan nao truh pơ tơlơi hơdip | Ps. 16:11 |
 
+### Arki: Tervehdykset ja kutsuminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Herra olkoon teidän kanssanne | Rơkâo kơ Yahweh dŏ hrŏm hăng ƀing gih | Ruut 2:4 |
+| Herra siunatkoon sinua (vastaus) | Rơkâo kơ Yahweh brơi tơlơi mơyŭn hiam kơ ih | Ruut 2:4 |
+| anteeksi, en voi tulla | rơkâo pap mơñai, kâo ƀu dưi nao ôh | Luuk. 14:18 |
+| tulkaa, kaikki on valmista | rai tañ bĕ, yuakơ abih bang gơnam prap pre giŏng laih | Luuk. 14:17 |
+| kuka tuo nainen on? | hlơi pô đah kơmơi dra adih lĕ? | Ruut 2:5 |
+| saanko puhua kanssasi vähän | brơi kâo pơhiăp hăng ih ƀiă hŏ | Ruut 2:8 |
+| minne sinä menit tänään? | hrơi anai pơpă ih nao | Ruut 2:19 |
+| sinä olet hyvin ystävällinen minulle | ih brơi kơ kâo tơlơi hiam biă mă | Ruut 2:13 |
+| päivällinen (illalla), suuri ateria | tơlơi ƀơ̆ng huă prŏng klăm | Luuk. 14:12 |
+
+### Lasten kertomuksia: Ruut ja Boas (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Ruut | HʼRut | Ruut 2:2 |
+| Noomi | HʼNaomi | Ruut 2:1 |
+| Boas | Bôaz | Ruut 2:1 |
+| poimia tähkiä | duñ mă pơdai rŭh | Ruut 2:2 |
+| vilja, riisi (pellolla) | pơdai | Ruut 2:8 |
+| sukulainen | kơnung djuai jĕ | Ruut 2:20 |
+
+### Lasten kertomuksia: Hanna rukoilee lasta (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Hanna | HʼHannah | 1 Sam. 1:2 |
+| Elkana | Elkanah | 1 Sam. 1:1 |
+| hän itki ja rukoili | hia mơai laih anŭn iâu laĭ kơ Yahweh | 1 Sam. 1:10 |
+| älä unohda palvelijaasi | anăm wơr bĭt hĭ ôh ding kơna Ih anai | 1 Sam. 1:11 |
+| rukoilla sydämessään | iâu laĭ amăng pran jua | 1 Sam. 1:13 |
+| Herra antoi minulle, mitä pyysin | Yahweh pha brơi kơ kâo tui hăng tơlơi kâo hơmâo rơkâo | 1 Sam. 1:27 |
+| annan hänet Herralle | kâo jao pơyơr ñu kơ Yahweh | 1 Sam. 1:28 |
+| pojanpoika, lapsenlapsi | tơčô | 1 Sam. 1:1 |
+| joka vuosi | rĭm thŭn | 1 Sam. 1:3 |
+
+### Rukous: Ps. 84 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| minä rakastan sinun huonettasi | kâo khăp biă mă yơh kơ Sang Yang Ih | Ps. 84:1 |
+| elävä Jumala (ikuisesti elävä) | Ơi Adai Pô hơdip hlŏng lar | Ps. 84:2 |
+| minun kuninkaani ja Jumalani | Pơtao kâo laih anŭn Ơi Adai kâo | Ps. 84:3 |
+| kuule rukoukseni, Herra | hơmư̆ hiăp kâo iâu laĭ bĕ, Ơ Yahweh | Ps. 84:8 |
+| päivä sinun huoneessasi on parempi kuin tuhat muualla | sa hrơi dŏ đŏm amăng Sang Yang Ih, jing hiam hloh kơ sa-rơbâo hrơi | Ps. 84:10 |
+| onnellinen se, joka luottaa sinuun | mơyŭn mơak biă mă yơh kơ hlơi pô đaŏ kơnang amăng Ih | Ps. 84:12 |
+| varpunen | čim gač | Ps. 84:3 |
+| pääskynen | čim et | Ps. 84:3 |
+| kilpi | khiơl pơgang | Ps. 84:11 |
+
+### Usko ja elämä: elävä toivo (1 Piet. 1) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| elävä toivo | tơlơi čang rơmang hơdip | 1 Piet. 1:3 |
+| uudestisyntyminen | tơlơi tơkeng kơ phrâo | 1 Piet. 1:3 |
+| te rakastatte häntä, vaikka ette ole nähneet häntä | wơ̆t tơdah ƀing gih aka ƀu ƀuh djơ̆ Ñu ôh, samơ̆ ƀing gih khăp kơ Ñu | 1 Piet. 1:8 |
+| olkaa pyhät, sillä minä olen pyhä | jing bĕ rơgoh hiam, yuakơ Kâo jing rơgoh hiam | 1 Piet. 1:16 |
+| Kristuksen kallis veri | drah yom Krist | 1 Piet. 1:19 |
+| Herran sana pysyy iäti | boh hiăp Khua Yang dŏ hlŏng lar | 1 Piet. 1:25 |
+| sielun pelastus | tơlơi pơklaih kơ bơngăt | 1 Piet. 1:9 |
+
+### Saarna: Jeesuksen seuraaminen (Luuk. 14) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| joka ylentää itsensä, se alennetaan | hlơi pô pơang ñu pô, Ơi Adai či ngă kơ ñu luă gŭ hĭ | Luuk. 14:11 |
+| joka alentaa itsensä, se ylennetään | hlơi pô luă gŭ ñu pô, Ơi Adai či pơang hĭ ñu | Luuk. 14:11 |
+| kantaa ristinsä | glăm kơyâo bơrơkal | Luuk. 14:27 |
+| kutsu köyhiä | jak iâu bĕ ƀing ƀun rin | Luuk. 14:13 |
+| suolainen | mơsĭn | Luuk. 14:34 |
+| suola on hyvä | hra jing gơnam ƀơ̆ng hiam | Luuk. 14:34 |
+| lannoite, hedelmällinen maa | kơmơ̆k | Luuk. 14:35 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 9, 1 Moos. 12, 1 Moos. 22, 1 Moos. 28, 2 Moos. 3, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Tuom. 7, Ruut 1, 1 Sam. 3, 1 Sam. 16, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 34, Ps. 37, Ps. 40, Ps. 46, Ps. 51, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Joona 1, Matt. 4, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Joh. 1, Joh. 2, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 3, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Ps. 119, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 7, 1 Moos. 9, 1 Moos. 12, 1 Moos. 22, 1 Moos. 28, 2 Moos. 3, 2 Moos. 12, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Tuom. 7, Ruut 1, Ruut 2, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 34, Ps. 37, Ps. 40, Ps. 46, Ps. 51, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Joona 1, Matt. 4, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Joh. 1, Joh. 2, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 3, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 5, 1 Joh. 1, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Ps. 119, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 11, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
