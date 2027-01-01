@@ -135,11 +135,68 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kylä, kaupunki | plei | Luuk. 4:16 |
 | kirja | hră | Luuk. 4:17 |
 
+### Jumalanpalvelus ja seurakunta (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Armo riittää | tơlơi khăp pap ... djŏp | 2 Kor. 12:9 |
+| Jumalan sana | Boh Hiăp Ơi Adai | Ef. 6:17, 1 Tim. 4:13 |
+| rukoilla yhdessä | iâu laĭ hrŏm hơbĭt | Ap. t. 2:42 |
+| Isä meidän (me puhumme Jumalalle) | Ơ Ama gơmơi | Matt. 6:9 |
+| paasto | kŏm ƀơ̆ng huă | Matt. 6:16 |
+| kaste: ottaa kaste / kastaa | tŭ baptem / ngă baptem | Ap. t. 2:38 / Matt. 28:19 |
+| opettaa ja julistaa | pơtô pơblang | 1 Tim. 4:13 |
+| opettaa, harjoittaa | pơtô pơhrăm | 1 Tim. 4:11 |
+| palvella Herraa | mă bruă kơ Khua Yang | Room. 12:11 |
+| auttaa toisiaan | djru kơ tơdruă | Gal. 5:13 |
+| johtaa | ba akŏ | Room. 12:8 |
+| rohkaista | pơtrŭt pơđu̱r | Room. 12:8 |
+| lahja | gơnam brơi pơyơr | Room. 12:6 |
+| vieraanvaraisuus | tơlơi ju̱m tuai | Room. 12:13 |
+| ylösnousemus (Jeesus nousi kuolleista) | Yêsu hơdip glaĭ | Matt. 28 |
+| risti | kơyâo bơrơkal | Ap. t. 2:23 |
+| helluntai | hrơi Pentêkostê | Ap. t. 2:1 |
+| lepopäivä, sapatti | hrơi pơdơi / hrơi Saƀat | 2 Moos. 20:10 |
+| kymmenen käskyä | Pluh Mơta Tơlơi Juăt | 2 Moos. 20 |
+
+### Hengen hedelmä ja sydän (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| sydän, mieli | pran jua | Matt. 6:21 |
+| sielu, hengellinen | jua bơngăt, gah bơngăt | Ps. 23:3, Room. 12:1 |
+| usko, toivo, rakkaus | tơlơi đaŏ kơnang, tơlơi čang rơmang, tơlơi khăp | 1 Kor. 13:13 |
+| kärsivällisyys | gir run | Gal. 5:22, 1 Kor. 13:4 |
+| ystävällisyys | klă djrưng | Gal. 5:22, 1 Kor. 13:4 |
+| hyvyys | hiam klă | Gal. 5:22 |
+| uskollisuus | dŏ tŏng ten | Gal. 5:22 |
+| nöyryys, lempeys | tơdu rơun | Gal. 5:23 |
+| vapaus | tơlơi rơngai | Gal. 5:13 |
+| iloita | hơ̆k mơak | Room. 12:12 |
+| kunnioittaa | pơpŭ pơyom | Room. 12:10 |
+| älä pelkää / älkää pelätkö | anăm huĭ ôh | Matt. 28:5, 10 |
+| vahva, luja | kơtang kơjăp | Ef. 6:10 |
+| tärkeä, arvokas | yom pơphan | 1 Tim. 4:8 |
+
+### Ihmiset (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| nuori, nuoret | hlak ai, ƀing hlak ai | 1 Tim. 4:12, Ap. t. 2:17 |
+| lapsi | čơđai | 1 Kor. 13:11 |
+| lapset (oma perhe) | ƀing ană bă | Ef. 6:1 |
+| vanhemmat | amĭ ama | Ef. 6:1 |
+| poika / tytär | ană đah rơkơi / ană đah kơmơi | Ap. t. 2:17 |
+| perhe, talo | sang anŏ | 2 Moos. 20:10 |
+| apostolit | ƀing ding kơna pơjao | Ap. t. 2:42 |
+| kansat, maat | lŏn čar | Matt. 28:19 |
+| kieli | tơlơi pơhiăp | Ap. t. 2:6 |
+| vieras, muukalainen | tuai | Room. 12:13 |
+| joka päivä | rĭm hrơi | Ap. t. 2:47 |
+| ruoka | gơnam ƀơ̆ng huă | Matt. 6:11 |
+
 ### Epävarmat (älä käytä tarkistamatta)
-ilta = klăm · hedelmä = boh čroh · tähdet = khul pơtŭ · vapaus = rơngai · esimerkki = tơlơi hơmutu · muukalaiset = ƀing tuai
+ilta = klăm · hedelmä = boh čroh · tähdet = khul pơtŭ · esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Kor. 11, 1 Joh. 4. Osittain: Ap. t. 20, Ef. 2.
+Kokonaan tekstinä: 2 Moos. 20, Ps. 23, Matt. 28, Ap. t. 2, Room. 12, 1 Kor. 11, 1 Kor. 13, Gal. 5, Ef. 6, 1 Tim. 4, 1 Joh. 4. Osittain: Matt. 6, Ap. t. 20, 2 Kor. 12, Ef. 2.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -157,5 +214,4 @@ ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma 
 
 ## Tarkistamatta (kysy seurakunnalta)
 - pyhäkoulu = Sang hrăm Hrơi Tơjuh
-- "Armo riittää" = Tơlơi khăp pap Ơi Adai djŏp
 - ylläpito = Pơkă, ja muut valikkojen ja painikkeiden sanat
