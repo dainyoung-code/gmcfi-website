@@ -62,6 +62,88 @@ Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 | nuori mies | tơdăm | Ap. t. 20:9 |
 | Herran päivä (ei viikonpäivän nimenä) | Hrơi Khua Yang | Ilm. 1:10 |
 
+## Lisäsanat Raamatusta
+Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on lopussa.
+
+### Ihmiset ja perhe
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ihminen | mơnuih | 1 Moos. 1:27 |
+| mies / nainen | đah rơkơi / đah kơmơi | 1 Kor. 11:3-12 |
+| isä / äiti | ama / amĭ | Luuk. 2 |
+| vauva | ană nge | Luuk. 2:12 |
+| lapset | ƀing čơđai | vrt. čơđai Yêsu, Luuk. 2 |
+| veljet ja sisaret | ayŏng amai adơi | Jaak. 1:2, 1 Kor. 11:33 |
+| rakkaat ystävät | ƀing gơyut khăp | 1 Joh. 4:7 |
+| lähimmäinen, naapuri | mơnuih re̱ng gah | Room. 13:9 |
+| Jumalan lapset | ƀing ană bă Ơi Adai | Joh. 1:12 |
+| köyhät | ƀing ƀun rin | Luuk. 4:18 |
+| sairas | ruă duăm | Luuk. 4:40 |
+| opetuslapsi, palvelija | ding kơna | Joh. 1:35 |
+| paimen | pô wai triu | 1 Piet. 2:25 |
+| enkeli | ling jang hiam | Luuk. 2:9 |
+
+### Usko ja elämä
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Pelastaja | Pô Pơklaih | Luuk. 2:11 |
+| Jumalan valtakunta | Dêh Čar Ơi Adai | Luuk. 4:43 |
+| Puolustaja (Pyhä Henki) | Pô Djru Pơmĭn | Joh. 14:16 |
+| kaste vedellä | ngă baptem hăng ia | Joh. 1:26 |
+| synti | tơlơi soh | Joh. 1:29 |
+| totuus | tơlơi sĭt | Joh. 1:14 |
+| tie | jơlan | Joh. 14:6 |
+| valo / pimeys | tơlơi bơngač / kơnăm mơmŏt | Joh. 1:5 |
+| rauha | tơlơi rơnŭk rơnua, rơnŭk rơno̱m | Joh. 14:27, Ef. 2:14 |
+| ilo | tơlơi hơ̆k mơak | Ps. 100:1 |
+| viisaus | tơlơi rơgơi | Jaak. 1:5 |
+| kestävyys | tơlơi thâo gir run | Jaak. 1:3 |
+| laupeus | tơlơi pap | Ef. 2:4, 1 Piet. 2:10 |
+| kunnia | tơlơi ư ang | Luuk. 2:14 |
+| pyhä | rơgoh hiam | 1 Piet. 2:9 |
+| lupaus | tơlơi ƀuăn | Hepr. 11:9, Ef. 2:12 |
+| käsky | tơlơi pơđar | 1 Joh. 4:21 |
+| laki | tơlơi juăt | Room. 13:8 |
+| pelko | tơlơi huĭ | 1 Joh. 4:18 |
+| kiitos Jumalalle | tơlơi hơdơr bơni | Ps. 100:4 |
+
+### Tekeminen
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| siunata | bơni hiam | 1 Moos. 1:22 |
+| pyytää | rơkâo | Jaak. 1:5 |
+| kuulla, kuunnella | hơmư̆ | Ps. 27:7 |
+| lukea | đŏk | Luuk. 4:16 |
+| parantaa | pơsuaih | Luuk. 4:40 |
+| totella | tui gưt kơ | Hepr. 11:8 |
+| seuraa minua | đuaĭ tui Kâo bĕ | Joh. 1:43 |
+| tule ja katso | rai lăng bĕ | Joh. 1:39 |
+| syntyä | tơkeng rai | Luuk. 2:7 |
+| kuolla / nousta eloon | djai / hơdip glaĭ | 1 Kor. 11:30 / Ap. t. 20:12 |
+| hyvä teko | bruă hiam | Ef. 2:10 |
+
+### Aika, luonto, paikka
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| päivä / yö | hrơi / mlam | 1 Moos. 1:5 |
+| aamu | mơguah | Ap. t. 20:11 |
+| kuukausi | blan | Ap. t. 20:3 |
+| seuraava päivä | hrơi tŏ tui | Ap. t. 20:7 |
+| taivas / maa | adai / lŏn tơnah | 1 Moos. 1:1 |
+| vesi / meri | ia / ia rơsĭ | 1 Moos. 1:10 |
+| puu | kơyâo | 1 Moos. 1:11 |
+| kylä, kaupunki | plei | Luuk. 4:16 |
+| kirja | hră | Luuk. 4:17 |
+
+### Epävarmat (älä käytä tarkistamatta)
+ilta = klăm · hedelmä = boh čroh · tähdet = khul pơtŭ · vapaus = rơngai · esimerkki = tơlơi hơmutu · muukalaiset = ƀing tuai
+
+### Luetut luvut
+Kokonaan tekstinä: 1 Kor. 11, 1 Joh. 4. Osittain: Ap. t. 20, Ef. 2.
+Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
+
+Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
+
 ## Viikonpäivät (VOV:n jarainkieliset uutiset)
 ma Hrơi Sa · ti Hrơi Dua · ke Hrơi Klâo · to Hrơi Pă · pe Hrơi Rơma · la Hrơi Năm · su Hrơi Tơjuh (seurakunta)
 
