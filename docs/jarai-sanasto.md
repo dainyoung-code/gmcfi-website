@@ -3991,11 +3991,199 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | vihreä lehti | hla kơyâo mơtah | Sananl. 11:28 |
 
+### Arki: Koti: ompelu ja kankaat (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kehrätä lankaa | dui mơrai | 2 Moos. 35:25 |
+| ommella, kirjailla | sĭt jă̱ | 2 Moos. 35:35 |
+| kutojat | ƀing mơñam | 2 Moos. 35:35 |
+| tehdä puutöitä | mă bruă kơyâo | 2 Moos. 35:33 |
+| osata kaikenlaista työtä | thâo mă djŏp mơta bruă | 2 Moos. 35:35 |
+| sänky on liian lyhyt | sưng đih be̱r đơi | Jes. 28:20 |
+| peitto on liian pieni | abăn anet đơi | Jes. 28:20 |
+| hääpuku | ao phiăn kơ hrơi pơkol | Matt. 22:11 |
+
+### Arki: Luonto ja eläimet: puutarha ja pelto (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kypsä | tơsă | 4 Moos. 13:20 |
+| rypäleterttu | hmŭl boh kơƀâo | 4 Moos. 13:23 |
+| hedelmällinen maa vai laiha maa? | lŏn kơmơ̆k ƀôdah lŏn tơba? | 4 Moos. 13:20 |
+| onko siellä puita? | hơmâo khul kơyâo mơ̆ pơ anih anŭn? | 4 Moos. 13:20 |
+| viljellä maata | čuăr jêk lŏn hơma | 2 Sam. 9:10 |
+| muokata ja äestää pelto | traih huar đang hơma | Jes. 28:24 |
+| mausteyrtti | añăm ƀâo phu | Jes. 28:25 |
+| vehnä | pơdai kơtor | Jes. 28:25 |
+| ohra | pơdai kơtur | Jes. 28:25 |
+| jauhinkivi | boh pơtâo kuă tơpŭng | 5 Moos. 24:6 |
+
+### Arki: Koti: juhlat (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hääateria | tơlơi ƀơ̆ng huă pơkol | Matt. 22:2 |
+| tulkaa syömään | rai bĕ kiăng kơ ƀơ̆ng huă | Matt. 22:4 |
+| kaikki on valmista | abih bang bruă hơmâo giŏng laih | Matt. 22:4 |
+| he eivät halunneet tulla | ƀing gơñu ƀu kiăng rai ôh | Matt. 22:3 |
+| juhlavieraat | ƀing tuai ƀơ̆ng huă | Matt. 22:11 |
+| syödä pöydän ääressä | ƀơ̆ng huă ƀơi kơƀa̱ng | 2 Sam. 9:10 |
+
+### Arki: Perhe: lasten hoito (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| leikkiä | ngui ngor | Sak. 8:5 |
+| pojat ja tytöt leikkivät iloisesti | ƀing čơđai đah rơkơi đah kơmơi ngui ngor mơak mơai | Sak. 8:5 |
+| juuri vieroitettu pikkulapsi | čơđai anet phrâo lui mĕm | Jes. 28:9 |
+| imeä rintaa | mĕm | Jes. 28:9 |
+| vastanainut mies | đah rơkơi phrâo dŏ bơnai | 5 Moos. 24:5 |
+| avioerokirja | hră pơlui | 5 Moos. 24:1 |
+
+### Arki: Tervehdykset ja lyhyet lauseet: lisää 5 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mitä mieltä sinä olet tästä? | hơget tơlơi ih pơmĭn kơ tơlơi anai lĕ? | Matt. 22:17 |
+| me pystymme siihen! | sĭt yơh ƀing ta dưi ngă tơlơi anai | 4 Moos. 13:30 |
+| tule meidän kanssamme | nao hăng ƀing gơmơi bĕ | Sak. 8:21 |
+| puhukaa totta toisillenne | pơhiăp bĕ tơlơi sĭt hăng tơdruă | Sak. 8:16 |
+| puhukaa ystävällisesti | pơhiăp bĕ hiam klă hăng mơak mơai | Kol. 4:6 |
+| uutiset | tơlơi pơthâo phrâo | Kol. 4:7 |
+| lukekaa tämä kirje | đŏk bĕ hră anai | Kol. 4:16 |
+| vähän täällä, vähän siellä | ƀơƀiă pơ anai, ƀơƀiă pơ adih | Jes. 28:10 |
+
+### Arki: Työ ja raha: lisää 8 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| maksa hänelle palkka joka päivä | kla bĕ nua apăh kơ gơ̆ rĭm hrơi | 5 Moos. 24:15 |
+| ennen auringonlaskua | hlâo kơ yang hrơi lê̆ | 5 Moos. 24:13 |
+| antaa takaisin, palauttaa | brơi glaĭ | 5 Moos. 24:13 |
+| pantti | gơnam djă̱ kơ̆ng | 5 Moos. 24:12 |
+
+### Arki: Matka: lisää 4 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tienristeys | jơlan klah phŭn | Matt. 22:9 |
+| kävellä kepin avulla | yua gai jra kiăng kơ rơbat | Sak. 8:4 |
+| pitkät ja isot ihmiset | ƀing mơnuih prŏng glông | 4 Moos. 13:28 |
+| hän on rampa molemmista jaloista | ñu rơwen hĭ dua gah tơkai | 2 Sam. 9:3 |
+| raekuuro | rơbŭ ple̱r tơlŏ | Jes. 28:2 |
+
+### Arki: Tervehdykset ja lyhyet lauseet: lisää 6 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| miksi te olette tänään surullisen näköisiä? | yua hơget hrơi anai ƀô̆ mơta gih rơngot lĕ? | 1 Moos. 40:7 |
+| muista sinä minua | hơdơr kơ kâo đa | 1 Moos. 40:14 |
+| mitä sinä nyt haluat? | ră anai hơget tơlơi ih kiăng lĕ? | Est. 9:12 |
+| sinä et rakasta minua oikeasti | ih ƀu khăp kơ kâo sĭt ôh | Tuom. 14:16 |
+| teiltä ei puutu mitään | ƀing gih ƀu kơƀah hơget gĕt ôh | 5 Moos. 8:9 |
+| mikään ei ole liian vaikeaa | ƀu hơmâo tơlơi hơget ôh jing tơnap đơi | Jer. 32:27 |
+| arvoitus | tơlơi pơđao | Tuom. 14:12 |
+| mikä on makeampaa kuin hunaja? | hơget jing mơmĭh hloh kơ ia hơni lĕ? | Tuom. 14:18 |
+| älä puhu kovasti vanhalle ihmiselle | anăm pơhiăp ƀuăh kơtang kơ sa čô pô tha ôh | 1 Tim. 5:1 |
+| hän unohti hänet | ñu wơr bĭt hĭ gơ̆ laih | 1 Moos. 40:23 |
+
+### Arki: Työ ja raha: sopimukset ja kirjeet (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| osta minun peltoni | blơi bĕ đang hơma kâo | Jer. 32:7 |
+| kauppakirja | hră blơi | Jer. 32:11 |
+| allekirjoittaa | kač | Jer. 32:10 |
+| todistaja | mơnuih gơ̆ng jơlan | Jer. 32:10 |
+| puuseppä, puunveistäjät | ƀing thâo treh kơyâo | Jer. 29:2 |
+| leipuri | pô ŏm ƀañ tơpŭng | 1 Moos. 40:1 |
+| työntekijä on palkkansa arvoinen | pô mă bruă lăp tŭ mă prăk apăh ñu | 1 Tim. 5:18 |
+
+### Arki: Koti: juhlat 2 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| viettää juhlapäivää | djă̱ hơdơr hrơi phet | Est. 9:19 |
+| antaa ruokalahjoja toisillensa | pha brơi khul gơnam ƀơ̆ng kơ tơdruă | Est. 9:22 |
+| antaa lahjoja köyhille | pha brơi gơnam brơi pơyơr kơ ƀing ƀun rin | Est. 9:22 |
+| juhlavaatteet | ao kơ tơlơi phet | Tuom. 14:12 |
+| kaikenlaista ruokaa | djŏp mơta gơnam ƀơ̆ng | Ps. 144:13 |
+| kolme koria leipää | klâo bai ƀañ tơpŭng | 1 Moos. 40:16 |
+| puristaa mehu hedelmästä | djet | 1 Moos. 40:11 |
+
+### Arki: Perhe: lisää 4 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| käydä kylässä monessa talossa | čuă ngui lu sang phara phara | 1 Tim. 5:13 |
+| kunnioittaa kaikkia samalla tavalla | pơpŭ pơyom pơdơ̆ pơđơ̱r bĕ kơ abih bang mơnuih | 1 Tim. 5:21 |
+| ihastua tyttöön | amoaih sa čô dra | Tuom. 14:1 |
+| toivo ja rauhallinen elämä edessä | tơlơi čang rơmang hăng tơlơi hơdip rơnŭk rơno̱m pơanăp | Jer. 29:11 |
+
+### Arki: Sairaus ja paraneminen: lisää 8 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| vatsakipu | tơlơi ruă hlŭng | 1 Tim. 5:23 |
+
+### Arki: Luonto ja eläimet: lisää 5 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mehiläisparvi | ƀŭl hơni | Tuom. 14:8 |
+| mätä, pilaantunut | brŭ | Jer. 29:17 |
+| kuiva paikka ilman juomavettä | anih thu krô ƀu hơmâo ia mơñum | 5 Moos. 8:15 |
+| istuttakaa kasveja peltoon | pla bĕ gơnam tăm amăng đang hơma | Jer. 29:28 |
+| päivä päivältä | ƀrư̆ hrơi ƀrư̆ | Est. 9:4 |
+
+### Arki: Perhe: lisää 5 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| isäsi on vakavasti sairas | ama ih ruă kơtang | 1 Moos. 48:1 |
+| lapsi lepää rauhassa äitinsä sylissä | čơđai đih rơiăt kre̱p ƀơi tơda amĭ ñu | Ps. 131:2 |
+| on hyvä, kun sisarukset elävät sovussa | hiam klă mơak mơai biă mă yơh, tơdang ƀing ayŏng adơi ta dŏ hơdip pơgop sa hrŏm tơdruă | Ps. 133:1 |
+| äitisi ja veljesi ovat ulkona ja etsivät sinua | amĭ Ih hăng ƀing adơi Ih dŏ pơ rơngiao hlak hơduah sem Ih | Mark. 3:32 |
+| keitä nämä ovat? | ƀing hlơi anai lĕ? | 1 Moos. 48:8 |
+| tuo heidät minun luokseni | ba rai ƀing gơñu kơ kâo | 1 Moos. 48:9 |
+| ei niin, isä! | ƀu djơ̆ ôh ama ăh | 1 Moos. 48:18 |
+| minä tiedän, lapseni | ơ ană hơi, kâo thâo | 1 Moos. 48:19 |
+
+### Arki: Keho: lisää 8 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ei näe enää hyvin | ƀu ƀuh rơđah dơ̆ng tah | 1 Moos. 48:10 |
+| nälkäinen ja janoinen | rơpa laih anŭn mơhao | Ps. 107:5 |
+| he eivät ehtineet syödä | ƀu dưi ƀơ̆ng huă ôh | Mark. 3:20 |
+| hullu | hưt | Mark. 3:21 |
+
+### Arki: Koti: juhlat 3 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tanssia | suang | Matt. 11:17 |
+| hienot vaatteet | sum ao hiam | Matt. 11:8 |
+| kengännauha | hrĕ tơkhŏ sanđal | Jes. 5:27 |
+| roskat | djăh djơ̱m | Jes. 5:25 |
+
+### Arki: Aika: lisää 8 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| viime vuonna | thŭn hlâo | 2 Kor. 8:10 |
+| nousta aikaisin | tơgŭ ưm | Jes. 5:11 |
+| hyvin nopeasti | tañ hăng hơmăr biă mă | Jes. 5:26 |
+
+### Arki: Matka: lisää 5 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| harhailla, olla eksyksissä | čơlah hyu | Ps. 107:4 |
+| tien reunassa | ƀơi akeng jơlan | 1 Moos. 48:7 |
+| merimiehet | ƀing pơgăt sŏng | Ps. 107:26 |
+| aallot tyyntyivät | jơlah ia anŭn dŏ hĭ lơlĕh | Ps. 107:29 |
+| pieni vene | sŏng anet | Mark. 3:9 |
+| kevyt | djhôl | Matt. 11:30 |
+
+### Arki: Työ ja raha: lisää 9 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tee se työ loppuun | pơgiŏng hĭ bĕ bruă anŭn | 2 Kor. 8:11 |
+
+### Arki: Luonto ja eläimet: lisää 6 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rikkaruohot ja piikkipensaat | phŭn hrĕ drơi hăng rơ̆k drơi | Jes. 5:6 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 21, 1 Moos. 22, 1 Moos. 23, 1 Moos. 24, 1 Moos. 25, 1 Moos. 26, 1 Moos. 27, 1 Moos. 28, 1 Moos. 29, 1 Moos. 32, 1 Moos. 33, 1 Moos. 37, 1 Moos. 41, 1 Moos. 42, 1 Moos. 43, 1 Moos. 44, 1 Moos. 45, 1 Moos. 47, 1 Moos. 50, 2 Moos. 1, 2 Moos. 2, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 18, 2 Moos. 20, 2 Moos. 25, 3 Moos. 11, 3 Moos. 13, 3 Moos. 19, 4 Moos. 6, 4 Moos. 11, 5 Moos. 6, Joos. 1, Joos. 6, Joos. 9, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 3, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 9, 1 Sam. 16, 1 Sam. 17, 1 Sam. 18, 1 Sam. 20, 1 Sam. 25, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 1 Kun. 19, 2 Kun. 4, 2 Kun. 5, 2 Kun. 6, 2 Kun. 7, 2 Kun. 20, Neh. 4, Neh. 8, Est. 4, Job 1, Job 37, Job 39, Ps. 1, Ps. 8, Ps. 16, Ps. 19, Ps. 23, Ps. 24, Ps. 25, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 65, Ps. 67, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 118, Ps. 121, Ps. 127, Ps. 128, Ps. 130, Ps. 139, Ps. 145, Ps. 147, Ps. 150, Sananl. 3, Sananl. 4, Sananl. 6, Sananl. 10, Sananl. 11, Sananl. 12, Sananl. 13, Sananl. 14, Sananl. 15, Sananl. 16, Sananl. 17, Sananl. 18, Sananl. 19, Sananl. 20, Sananl. 21, Sananl. 22, Sananl. 23, Sananl. 24, Sananl. 25, Sananl. 27, Sananl. 31, Saarn. 3, Saarn. 5, Saarn. 11, Saarn. 12, Laul. l. 5, Jes. 3, Jes. 9, Jes. 40, Jes. 43, Jes. 53, Jes. 55, Jes. 58, Dan. 3, Dan. 6, Joona 1, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 8, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 20, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 4, Mark. 5, Mark. 6, Mark. 7, Mark. 8, Mark. 9, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 4, Luuk. 5, Luuk. 6, Luuk. 7, Luuk. 8, Luuk. 9, Luuk. 10, Luuk. 11, Luuk. 12, Luuk. 13, Luuk. 14, Luuk. 15, Luuk. 16, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 22, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 7, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 19, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 4, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 18, Ap. t. 20, Ap. t. 21, Ap. t. 27, Ap. t. 28, Room. 3, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 13, Room. 14, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 1, 1 Tess. 2, 1 Tess. 4, 1 Tess. 5, 2 Tess. 3, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 1, 2 Tim. 3, 2 Tim. 4, Tit. 2, Filem. 1, Hepr. 4, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Ps. 119.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 4, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 21, 1 Moos. 22, 1 Moos. 23, 1 Moos. 24, 1 Moos. 25, 1 Moos. 26, 1 Moos. 27, 1 Moos. 28, 1 Moos. 29, 1 Moos. 32, 1 Moos. 33, 1 Moos. 37, 1 Moos. 40, 1 Moos. 41, 1 Moos. 42, 1 Moos. 43, 1 Moos. 44, 1 Moos. 45, 1 Moos. 47, 1 Moos. 48, 1 Moos. 50, 2 Moos. 1, 2 Moos. 2, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 18, 2 Moos. 20, 2 Moos. 25, 2 Moos. 35, 3 Moos. 11, 3 Moos. 13, 3 Moos. 19, 4 Moos. 6, 4 Moos. 11, 4 Moos. 13, 5 Moos. 6, 5 Moos. 8, 5 Moos. 24, Joos. 1, Joos. 6, Joos. 9, Joos. 24, Tuom. 7, Tuom. 14, Ruut 1, Ruut 2, Ruut 3, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 9, 1 Sam. 16, 1 Sam. 17, 1 Sam. 18, 1 Sam. 20, 1 Sam. 25, 2 Sam. 9, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 1 Kun. 19, 2 Kun. 4, 2 Kun. 5, 2 Kun. 6, 2 Kun. 7, 2 Kun. 20, Neh. 4, Neh. 8, Est. 4, Job 1, Job 37, Job 39, Ps. 1, Ps. 8, Ps. 16, Ps. 19, Ps. 23, Ps. 24, Ps. 25, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 65, Ps. 67, Ps. 84, Ps. 90, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 107, Ps. 118, Ps. 121, Ps. 127, Ps. 128, Ps. 130, Ps. 131, Ps. 133, Ps. 139, Ps. 144, Ps. 145, Ps. 147, Ps. 150, Sananl. 3, Sananl. 4, Sananl. 6, Sananl. 10, Sananl. 11, Sananl. 12, Sananl. 13, Sananl. 14, Sananl. 15, Sananl. 16, Sananl. 17, Sananl. 18, Sananl. 19, Sananl. 20, Sananl. 21, Sananl. 22, Sananl. 23, Sananl. 24, Sananl. 25, Sananl. 27, Sananl. 31, Saarn. 3, Saarn. 5, Saarn. 11, Saarn. 12, Laul. l. 5, Jes. 3, Jes. 5, Jes. 9, Jes. 28, Jes. 40, Jes. 43, Jes. 53, Jes. 55, Jes. 58, Jer. 29, Dan. 3, Dan. 6, Joona 1, Sak. 8, Mal. 3, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 8, Matt. 9, Matt. 11, Matt. 13, Matt. 14, Matt. 18, Matt. 20, Matt. 21, Matt. 22, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 3, Mark. 4, Mark. 5, Mark. 6, Mark. 7, Mark. 8, Mark. 9, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 4, Luuk. 5, Luuk. 6, Luuk. 7, Luuk. 8, Luuk. 9, Luuk. 10, Luuk. 11, Luuk. 12, Luuk. 13, Luuk. 14, Luuk. 15, Luuk. 16, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 22, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 7, Joh. 8, Joh. 9, Joh. 10, Joh. 11, Joh. 12, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 18, Joh. 19, Joh. 20, Joh. 21, Ap. t. 1, Ap. t. 2, Ap. t. 3, Ap. t. 4, Ap. t. 8, Ap. t. 9, Ap. t. 10, Ap. t. 12, Ap. t. 16, Ap. t. 18, Ap. t. 20, Ap. t. 21, Ap. t. 27, Ap. t. 28, Room. 3, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 13, Room. 14, Room. 15, Room. 16, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 8, 2 Kor. 9, 2 Kor. 12, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 3, Fil. 4, Kol. 1, Kol. 2, Kol. 3, Kol. 4, 1 Tess. 1, 1 Tess. 2, 1 Tess. 4, 1 Tess. 5, 2 Tess. 3, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 1 Tim. 5, 2 Tim. 1, 2 Tim. 3, 2 Tim. 4, Tit. 2, Filem. 1, Hepr. 4, Hepr. 11, Hepr. 12, Hepr. 13, Jaak. 1, Jaak. 3, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 21, Ilm. 22. Osittain: Est. 9, Jer. 32, Ps. 119.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
