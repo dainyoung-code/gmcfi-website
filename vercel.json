@@ -1,6 +1,8 @@
 {
+  "redirects": [
+    { "source": "/sanasto", "destination": "https://jarai-sanasto.vercel.app/", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/admin", "destination": "/index.html" },
-    { "source": "/sanasto", "destination": "/sanasto.html" }
+    { "source": "/admin", "destination": "/index.html" }
   ]
 }

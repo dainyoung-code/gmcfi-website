@@ -235,7 +235,6 @@ export default function App() {
                 borderBottom: "1px solid #f5f5f5", fontFamily: "inherit"
               }}>{l}</button>
             ))}
-            <a href="/sanasto" style={{ display: "block", fontSize: 15, fontWeight: 600, color: "#6B2737", padding: "13px 0", textDecoration: "none" }}>{t.glossary}</a>
           </div>
         )}
       </nav>
@@ -537,7 +536,6 @@ export default function App() {
                   <button onClick={() => scrollTo(id)} style={{ background: "none", border: "none", cursor: "pointer", padding: 0, fontSize: 13, color: "rgba(255,255,255,0.35)", fontFamily: "inherit" }}>{l}</button>
                 </div>
               ))}
-              <a href="/sanasto" style={{ fontSize: 13, color: "rgba(255,255,255,0.35)", textDecoration: "none" }}>{t.glossary}</a>
             </div>
             <div>
               <h4 style={{ fontSize: 11, fontWeight: 700, letterSpacing: 2, color: "rgba(255,255,255,0.4)", marginBottom: 16 }}>{t.contactLabel}</h4>
