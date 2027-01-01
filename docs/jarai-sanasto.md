@@ -2192,7 +2192,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kylvöaika | bơyan jŭ pla | 1 Moos. 8:22 |
 | kuuma päivä | hrơi hlơr | 1 Moos. 8:22 |
 | kylmä päivä | hrơi rơŏt | 1 Moos. 8:22 |
-| talvi (kylmä kausi) | bơyan puih | 1 Moos. 8:22 |
+| talvi (kylmä kausi) | bơyan puih | 1 Moos. 8:22, Joh. 10:22 |
 | ensimmäisen kuun ensimmäinen päivä | hrơi tal sa amăng blan tal sa | 1 Moos. 8:13 |
 
 ### Saarna: Joos. 24 (luettu suoraan JBSV14:stä)
@@ -2462,11 +2462,63 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Isä rakastaa Poikaa | Yang Ama khăp kơ Yang Ană | Joh. 3:35 |
 | hänen tulee kasvaa, minun vähetä | Yêsu khŏm jing yom prŏng tui; kâo khŏm jing ƀu yom tui | Joh. 3:30 |
 
+### Joulu: Luuk. 1, enkeli ja Maria (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Gabriel | Gabriel | Luuk. 1:19 |
+| Sakarias | Zakharias | Luuk. 1:5 |
+| Elisabet | HʼElisabet | Luuk. 1:5 |
+| terve sinulle, Herra on sinun kanssasi | kơkuh kơ ih … Khua Yang dŏ hrŏm hăng ih | Luuk. 1:28 |
+| älä pelkää, Maria | Ơ HʼMari, anăm ih huĭ ôh | Luuk. 1:30 |
+| Jumala on kuullut rukouksesi | Ơi Adai hơmâo hơmư̆ laih tơlơi ih iâu laĭ | Luuk. 1:13 |
+| sinun tulee antaa hänelle nimi Jeesus | ih khŏm pơanăn Ñu Yêsu | Luuk. 1:31 |
+| hänen valtakunnallaan ei ole loppua | dêh čar Ñu ƀu thâo đŭt hĭ ôh | Luuk. 1:33 |
+| minun sieluni ylistää Herraa | pran jua kâo bơni hơơč kơ Khua Yang | Luuk. 1:46 |
+| hänen nimensä on Johannes | anăn ñu jing Yôhan | Luuk. 1:63 |
+| hänen nimensä on pyhä | anăn Ñu jing rơgoh hiam | Luuk. 1:49 |
+| ylistetty olkoon Herra | bơni hơơč bĕ kơ Khua Yang | Luuk. 1:68 |
+| rauhan tiellä | amăng jơlan rơnŭk rơnua | Luuk. 1:79 |
+| kihlattu nuorelle miehelle | djă̱ kong laih hăng sa čô tơdăm | Luuk. 1:27 |
+| kuusi kuukautta | năm blan | Luuk. 1:26 |
+
+### Pääsiäinen: Matt. 27, Jeesuksen kuolema (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Barabbas | Barabbas | Matt. 27:16 |
+| oletko sinä juutalaisten kuningas? | djơ̆ mơ̆, Ih jing Pơtao ană plei ƀing Yehudah? | Matt. 27:11 |
+| ristiinnaulitse hänet | pŏng hĭ bĕ Ñu pơ kơyâo bơrơkal | Matt. 27:22 |
+| pilkata | djik djak | Matt. 27:29 |
+| Golgata, Pääkallonpaikka | Golgotha, Anih Klang Akŏ | Matt. 27:33 |
+| Jumalani, miksi hylkäsit minut? | Ơ Ơi Adai Kâo ăh, yua hơget Ih đuaĭ lui hĭ laih Kâo lĕ? | Matt. 27:46 |
+| temppelin esirippu | khăn păng kơpa̱l amăng Sang Yang | Matt. 27:51 |
+| maa järisi | lŏn pơpư̆ pơgơi | Matt. 27:51 |
+| vierittää kivi | tơglŭng boh pơtâo | Matt. 27:60 |
+
+### Saarna: Joh. 10, hyvä paimen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| paimen antaa henkensä lampaiden puolesta | pô wai triu hiam klă pơsăn tơlơi hơdip ñu kơ tơpul triu ñu | Joh. 10:11 |
+| lampaat kuulevat hänen äänensä | tơpul triu hơmư̆ hiăp pô wai anŭn | Joh. 10:3 |
+| minä olen ovi | Kâo jing kar hăng amăng ja̱ng | Joh. 10:9 |
+| elämä yltäkylläisenä | hơdip rơbeh rơbai | Joh. 10:10 |
+| minä tunnen omani | Kâo thâo krăn ƀing ană plei Kâo | Joh. 10:14 |
+| yksi lauma ja yksi paimen | sa tơpul triu hăng sa pô wai | Joh. 10:16 |
+| minä ja Isä olemme yhtä | Kâo hăng Ama Kâo jing sa | Joh. 10:30 |
+
+### Saarna: Joh. 15, viinipuu (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| pysykää minussa | dŏ kle̱p pơgop sa bĕ hăng Kâo | Joh. 15:4 |
+| ette voi ilman minua tehdä mitään | rơngiao kơ tơlơi dŏ kle̱p pơgop sa hăng Kâo, ƀing gih ƀu dưi ngă mơta tơlơi hơget ôh | Joh. 15:5 |
+| niin kuin Isä on rakastanut minua, minä olen rakastanut teitä | kar hăng Yang Ama hơmâo khăp kơ Kâo laih, Kâo ăt khăp kơ ƀing gih | Joh. 15:9 |
+| te olette minun ystäviäni | ƀing gih jing gơyut gơyâo Kâo | Joh. 15:14 |
+| minä valitsin teidät | Kâo yơh ruah laih ƀing gih | Joh. 15:16 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 13, Joh. 14, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: Ps. 119, Sananl. 3, Saarn. 3, Mal. 3, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 11, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 3, 1 Moos. 6, 1 Moos. 7, 1 Moos. 8, 1 Moos. 9, 1 Moos. 11, 1 Moos. 12, 1 Moos. 18, 1 Moos. 22, 1 Moos. 28, 1 Moos. 37, 1 Moos. 45, 2 Moos. 3, 2 Moos. 4, 2 Moos. 12, 2 Moos. 14, 2 Moos. 16, 2 Moos. 20, 2 Moos. 25, 3 Moos. 13, 4 Moos. 6, Joos. 1, Joos. 6, Joos. 24, Tuom. 7, Ruut 1, Ruut 2, Ruut 4, 1 Sam. 1, 1 Sam. 3, 1 Sam. 16, 1 Sam. 17, 1 Kun. 3, 1 Kun. 17, 1 Kun. 18, 2 Kun. 5, Neh. 8, Est. 4, Ps. 1, Ps. 8, Ps. 16, Ps. 23, Ps. 27, Ps. 32, Ps. 34, Ps. 37, Ps. 40, Ps. 42, Ps. 46, Ps. 51, Ps. 62, Ps. 63, Ps. 84, Ps. 91, Ps. 95, Ps. 100, Ps. 103, Ps. 104, Ps. 121, Ps. 127, Ps. 130, Ps. 139, Ps. 145, Ps. 150, Sananl. 6, Sananl. 15, Sananl. 31, Jes. 40, Jes. 53, Dan. 3, Dan. 6, Joona 1, Matt. 2, Matt. 4, Matt. 5, Matt. 6, Matt. 7, Matt. 9, Matt. 13, Matt. 14, Matt. 18, Matt. 21, Matt. 25, Matt. 26, Matt. 27, Matt. 28, Mark. 1, Mark. 2, Mark. 5, Luuk. 1, Luuk. 2, Luuk. 5, Luuk. 7, Luuk. 8, Luuk. 10, Luuk. 14, Luuk. 15, Luuk. 17, Luuk. 18, Luuk. 19, Luuk. 24, Joh. 1, Joh. 2, Joh. 3, Joh. 4, Joh. 5, Joh. 6, Joh. 9, Joh. 10, Joh. 13, Joh. 14, Joh. 15, Joh. 16, Joh. 17, Joh. 20, Ap. t. 1, Ap. t. 2, Ap. t. 8, Ap. t. 9, Ap. t. 12, Ap. t. 16, Room. 5, Room. 6, Room. 8, Room. 10, Room. 12, Room. 15, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 1 Kor. 15, 2 Kor. 5, 2 Kor. 9, Gal. 5, Gal. 6, Ef. 1, Ef. 2, Ef. 3, Ef. 4, Ef. 5, Ef. 6, Fil. 2, Fil. 4, Kol. 1, Kol. 2, Kol. 3, 1 Tess. 4, 1 Tess. 5, 1 Tim. 2, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Hepr. 4, Hepr. 11, Hepr. 12, Jaak. 1, Jaak. 5, 1 Piet. 1, 1 Piet. 2, 1 Piet. 5, 1 Joh. 1, 1 Joh. 3, 1 Joh. 4, 3 Joh. 1, Ilm. 6, Ilm. 22. Osittain: Ps. 119, Sananl. 3, Saarn. 3, Mal. 3, Mark. 4, Mark. 10, Luuk. 11, Joh. 11, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
