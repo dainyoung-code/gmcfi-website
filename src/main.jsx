@@ -1,13 +1,9 @@
-import React, { lazy, Suspense } from 'react';
+import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 import Admin from './Admin';
 
-const Glossary = lazy(() => import('./Glossary'));
+// Sanasto-sovellus (/sanasto) on oma sivunsa: sanasto.html ja src/sanasto.jsx.
 const path = window.location.pathname.replace(/\/+$/, '');
 
-const page = path === '/admin' ? <Admin />
-  : path === '/sanasto' ? <Suspense fallback={null}><Glossary /></Suspense>
-  : <App />;
-
-ReactDOM.createRoot(document.getElementById('root')).render(page);
+ReactDOM.createRoot(document.getElementById('root')).render(path === '/admin' ? <Admin /> : <App />);
