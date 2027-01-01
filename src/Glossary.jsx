@@ -91,7 +91,7 @@ export default function Glossary() {
           </section>
         ))}
         <p style={{ marginTop: 40, fontSize: 14, lineHeight: 1.7, color: "#555" }}>
-          Sanat on poimittu jarainkielisestä Raamatusta (JBSV14, © 2014 Jơrai Bible Association). Sanaston tarkistus on vielä kesken, joten siinä voi olla virheitä.
+          Useimmat sanat on poimittu jarainkielisestä Raamatusta (JBSV14, © 2014 Jơrai Bible Association). Nykyajan sanoja on VOV:n jarainkielisistä uutisista ja Glosbe-sanakirjasta. Sanaston tarkistus on vielä kesken, joten siinä voi olla virheitä.
         </p>
       </main>
     </div>

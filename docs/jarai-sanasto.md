@@ -708,11 +708,82 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | 60 | nămpluh | Mark. 4:8 |
 | 70 | tơjuhpluh | Luuk. 10:1 |
 
+### Pääsiäinen: Jeesuksen kuolema (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| pääsiäisjuhla (juutalaisten) | hrơi phet Tơlơi Găn | Matt. 27:15 |
+| Pilatus | khua Pilat | Matt. 27:17 |
+| Juudas | Yudas | Matt. 27:3 |
+| orjantappurakruunu | đoăn pơtao hăng hrĕ rơ̆k drơi | Matt. 27:29 |
+| juutalaisten kuningas | Pơtao kơ ƀing Yehudah | Matt. 27:29 |
+| Golgata | Golgotha | Matt. 27:33 |
+| hän kuoli | tơĭ pran | Matt. 27:50 |
+| Todella tämä oli Jumalan Poika | Sĭt Pô anai yơh jing Ană Ơi Adai | Matt. 27:54 |
+
+### Joulu: enkeli ja Maria (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| enkeli Gabriel | ling jang hiam Gabriel | Luuk. 1:26 |
+| neitsyt | dra hơči̱h | Luuk. 1:27 |
+| kihlattu | djă̱ kong laih | Luuk. 1:27 |
+| raskaana | pi kian | Luuk. 1:31 |
+| Herra on sinun kanssasi | Khua Yang dŏ hrŏm hăng ih | Luuk. 1:28 |
+| Jumalalle ei mikään ole mahdotonta | ƀu hơmâo tơlơi hơget ôh Ơi Adai ƀu dưi ngă | Luuk. 1:37 |
+| minä olen Herran palvelija | kâo jing ding kơna Khua Yang | Luuk. 1:38 |
+
+### Rukous: synnintunnustus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Jumala, armahda minua | Pap khăp kơ kâo đa, Ơ Ơi Adai ăh | Ps. 51:1 |
+| minä olen tehnyt syntiä | kâo hơmâo ngă soh laih | Ps. 51:4 |
+| pese minut | rao hĭ bĕ kâo | Ps. 51:7 |
+| puhdas sydän | jua pơmĭn jơngeh rơgoh | Ps. 51:10 |
+
+### Seurakunta: kaste (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| uskon, että Jeesus Kristus on Jumalan Poika | kâo đaŏ kơnang yơh kơ tơlơi Yang Yêsu Krist jing Ană Ơi Adai | Ap. t. 8:37 |
+| kastan sinut | kâo či ngă baptem kơ ih | Ap. t. 8:37 |
+| laskea kädet päälle | ăh tơngan | Ap. t. 8:17 |
+| ottaa vastaan Pyhä Henki | tŭ mă Yang Bơngăt Hiam | Ap. t. 8:15 |
+
+### Värit (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| punainen | mriah | Matt. 27:28 |
+| valkoinen | kô̱̆ | Ps. 51:7 |
+| vihreä, tuore | mơtah | 1 Moos. 1:30 |
+
+### Arki: Tervehdykset ja lyhyet lauseet (VOV:n uutiset ja Glosbe, kirjoitusasu voi vaihdella)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hei, tervehdys sinulle | Kơkuh kơ ih | Luuk. 1:28, Glosbe |
+| hei, opettaja | Kơkuh kơ nai pơtô | Glosbe |
+| anteeksi | pap mơñai | Glosbe |
+| ole hyvä, pyydän | rơkâo | Glosbe |
+| kiittää jotakuta | bơni kơ | Room. 16:4 |
+
+### Nykyajan sanat (VOV:n uutiset ja Glosbe, kirjoitusasu voi vaihdella)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| koulu | sang hră | VOV |
+| oppilas | čơđai sang hră | VOV |
+| opiskella | hrăm hră | VOV |
+| sairaala, terveysasema | sang ia jrao | VOV |
+| lääkäri (mies) | ơi ia jrao | VOV |
+| lääkäri | nai ia jrao | Glosbe |
+| terveys | tơlơi suaih pral | VOV |
+| puhelin | telephôn | VOV |
+| älypuhelin | telephôn rơgơi | VOV |
+| sähkö | apui lơtrik | VOV |
+| internet | plang internet | VOV |
+| auto, ajoneuvo | rơdêh | VOV |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
 ### Luetut luvut
-Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ruut 1, Ps. 1, Ps. 23, Ps. 91, Ps. 104, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 25, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Mark. 4, Mark. 10, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
+Kokonaan tekstinä: 1 Moos. 1, 1 Moos. 2, 1 Moos. 7, 2 Moos. 20, Ruut 1, Ps. 1, Ps. 23, Ps. 51, Ps. 91, Ps. 104, Ps. 121, Ps. 150, Sananl. 31, Jes. 53, Joona 1, Matt. 25, Matt. 28, Luuk. 10, Luuk. 15, Ap. t. 2, Ap. t. 8, Room. 8, Room. 12, 1 Kor. 11, 1 Kor. 12, 1 Kor. 13, 2 Kor. 9, Gal. 5, Ef. 5, Ef. 6, Fil. 4, Kol. 3, 1 Tess. 4, 1 Tim. 3, 1 Tim. 4, 2 Tim. 3, Tit. 2, Jaak. 5, 1 Piet. 5, 1 Joh. 4. Osittain: 1 Moos. 37, 2 Moos. 14, 1 Sam. 17, Sananl. 3, Saarn. 3, Dan. 6, Mal. 3, Matt. 2, Matt. 5, Matt. 6, Matt. 27, Mark. 4, Mark. 10, Luuk. 1, Luuk. 2, Luuk. 24, Joh. 3, Joh. 10, Joh. 11, Joh. 15, Joh. 21, Ap. t. 20, Room. 16, 2 Kor. 12, Ef. 2, Ef. 4, Ilm. 21.
 Sanahakuina: 1 Moos. 1, Ps. 27, Ps. 100, Matt. 1, Matt. 24, Luuk. 2, Luuk. 4, Joh. 1, Joh. 14, Ap. t. 1, Room. 13, 1 Kor. 1, Ef. 4, Hepr. 11, Jaak. 1, 1 Piet. 2, 1 Joh. 1, Ilm. 1.
 
 Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projektiin, vain yksittäisiä sanoja ja jakeiden numerot.
@@ -739,6 +810,9 @@ Raamatun tekstiä (© 2014 Jơrai Bible Association) ei kopioida tähän projekt
 | nuori mies | tơdăm | Seurakunta, Ap. t. 20:9 |
 
 ## Tarkistamatta (kysy seurakunnalta)
+- kiitos (arkikielessä): bơni kơ ih?
+- näkemiin
+- musta, sininen, keltainen
 - alkurukous = Tơlơi iâu laĭ čơdơ̆ng (jumalanpalveluksen ohjelmassa)
 - ilmoitukset = Tơlơi pơthâo (jumalanpalveluksen ohjelmassa)
 - saarnaaja = Pô pơtô (Raamatussa: opettaja)
