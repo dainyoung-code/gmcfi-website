@@ -6,7 +6,7 @@ export const LANGS = [
   { code: "jra", label: "Jrai", short: "JR", locale: "vi-VN" },
 ];
 
-// Oletussisältö. Tekstit ovat muodossa { fi, en, vi }.
+// Oletussisältö. Tekstit ovat muodossa { fi, en, vi, jra } (jra = jarai, luonnos).
 // Ylläpitosivulla (/admin) tehdyt muutokset tallentuvat Vercel Blobiin ja korvaavat nämä.
 export const DEFAULT_CONTENT = {
   service: {
@@ -18,131 +18,131 @@ export const DEFAULT_CONTENT = {
     title: {
       fi: "Koko Jeesus\nkoko maailmalle",
       en: "All of Jesus\nfor all the world",
-      vi: "Trọn vẹn Chúa Giê-xu\ncho cả thế giới",
+      vi: "Trọn vẹn Chúa Giê-xu\ncho cả thế giới", jra: "Abih bang Yang Yêsu\nkơ abih bang lŏn tơnah",
     },
     text: {
       fi: "Grace Montagnard Alliance Church Finland yhdistää ihmisiä uskossa, toivossa ja rakkaudessa Raahessa. Tervetuloa kotiseurakuntaamme.",
       en: "Grace Montagnard Alliance Church Finland brings people together in faith, hope and love in Raahe. Welcome to our church family.",
-      vi: "Hội Thánh Grace Montagnard Alliance Phần Lan kết nối mọi người trong đức tin, hy vọng và tình yêu thương tại Raahe. Chào mừng bạn đến với đại gia đình Hội Thánh chúng tôi.",
+      vi: "Hội Thánh Grace Montagnard Alliance Phần Lan kết nối mọi người trong đức tin, hy vọng và tình yêu thương tại Raahe. Chào mừng bạn đến với đại gia đình Hội Thánh chúng tôi.", jra: "Sang Ơi Adai Grace Montagnard Alliance Finland pơtuh pơƀut mơnuih amăng tơlơi đaŏ, tơlơi čang rơmang laih anŭn tơlơi khăp pơ plei Raahe. Ƀing gơmơi tŭ ju̱m ih rai hrŏm hăng sang anŏ Sang Ơi Adai ƀing gơmơi.",
     },
   },
   about: [
     {
-      label: { fi: "KEITÄ OLEMME", en: "WHO WE ARE", vi: "CHÚNG TÔI LÀ AI" },
-      title: { fi: "Tietoa meistä", en: "About us", vi: "Về chúng tôi" },
+      label: { fi: "KEITÄ OLEMME", en: "WHO WE ARE", vi: "CHÚNG TÔI LÀ AI", jra: "HLƠI ƀING GƠMƠI" },
+      title: { fi: "Tietoa meistä", en: "About us", vi: "Về chúng tôi", jra: "Kơ ƀing gơmơi" },
       text: {
         fi: "Olemme monikulttuurinen kristillinen seurakunta Raahessa. Yhdistämme eri taustoista tulevat ihmiset yhteiseen uskoon ja yhteyteen.",
         en: "We are a multicultural Christian church in Raahe. We bring people from different backgrounds together in shared faith and fellowship.",
-        vi: "Chúng tôi là một Hội Thánh Cơ Đốc đa văn hóa tại Raahe, kết nối những người đến từ nhiều nền tảng khác nhau trong cùng một đức tin và sự thông công.",
+        vi: "Chúng tôi là một Hội Thánh Cơ Đốc đa văn hóa tại Raahe, kết nối những người đến từ nhiều nền tảng khác nhau trong cùng một đức tin và sự thông công.", jra: "Ƀing gơmơi jing sa boh Sang Ơi Adai Yang Yêsu Krist hơmâo lu djuai mơnuih pơ plei Raahe. Ƀing gơmơi pơtuh pơƀut mơnuih mơ̆ng lu anih amăng sa tơlơi đaŏ laih anŭn tơlơi pơgop hrŏm.",
       },
     },
     {
-      label: { fi: "MIHIN USKOMME", en: "WHAT WE BELIEVE", vi: "NIỀM TIN CỦA CHÚNG TÔI" },
-      title: { fi: "Uskomme perusteet", en: "Our beliefs", vi: "Nền tảng đức tin" },
+      label: { fi: "MIHIN USKOMME", en: "WHAT WE BELIEVE", vi: "NIỀM TIN CỦA CHÚNG TÔI", jra: "TƠLƠI ƀING GƠMƠI ĐAŎ" },
+      title: { fi: "Uskomme perusteet", en: "Our beliefs", vi: "Nền tảng đức tin", jra: "Tơlơi đaŏ ƀing gơmơi" },
       text: {
         fi: "Uskomme Raamattuun Jumalan sanana, Jeesuksen Kristuksen pelastavaan armoon ja Pyhän Hengen voimaan jokapäiväisessä elämässä.",
         en: "We believe in the Bible as God's Word, in the saving grace of Jesus Christ and in the power of the Holy Spirit in everyday life.",
-        vi: "Chúng tôi tin Kinh Thánh là Lời Đức Chúa Trời, tin vào ân điển cứu rỗi của Chúa Giê-xu Christ và quyền năng của Đức Thánh Linh trong đời sống hằng ngày.",
+        vi: "Chúng tôi tin Kinh Thánh là Lời Đức Chúa Trời, tin vào ân điển cứu rỗi của Chúa Giê-xu Christ và quyền năng của Đức Thánh Linh trong đời sống hằng ngày.", jra: "Ƀing gơmơi đaŏ Hră Ơi Adai jing Tơlơi Ơi Adai, đaŏ kơ tơlơi pap Yang Yêsu Krist pơklaih, laih anŭn kơ tơlơi dưi mơyang Yang Bơngăt Hiam amăng tơlơi hơdip rĭm hrơi.",
       },
     },
     {
-      label: { fi: "MITÄ TEEMME", en: "WHAT WE DO", vi: "CHÚNG TÔI LÀM GÌ" },
-      title: { fi: "Toimintamme", en: "Our ministries", vi: "Các hoạt động" },
+      label: { fi: "MITÄ TEEMME", en: "WHAT WE DO", vi: "CHÚNG TÔI LÀM GÌ", jra: "BRUĂ ƀING GƠMƠI" },
+      title: { fi: "Toimintamme", en: "Our ministries", vi: "Các hoạt động", jra: "Bruă ƀing gơmơi" },
       text: {
         fi: "Järjestämme jumalanpalveluksia, raamattupiirejä, nuorteniltoja ja yhteisötapahtumia. Palvelemme lähimmäisiämme rakkaudella.",
         en: "We hold worship services, Bible studies, youth evenings and community events. We serve our neighbours with love.",
-        vi: "Chúng tôi tổ chức các buổi thờ phượng, học Kinh Thánh, sinh hoạt thanh niên và các sự kiện cộng đồng. Chúng tôi phục vụ người lân cận bằng tình yêu thương.",
+        vi: "Chúng tôi tổ chức các buổi thờ phượng, học Kinh Thánh, sinh hoạt thanh niên và các sự kiện cộng đồng. Chúng tôi phục vụ người lân cận bằng tình yêu thương.", jra: "Ƀing gơmơi ngă tơlơi kơkuh pơpŭ, tơlơi hrăm Hră Ơi Adai, tơlơi buh hrŏm ƀing hlak ai laih anŭn bruă plei pla. Ƀing gơmơi djru ƀing re̱ng gah hăng tơlơi khăp.",
       },
     },
   ],
   news: {
-    label: { fi: "JUMALANPALVELUS", en: "WORSHIP SERVICE", vi: "THỜ PHƯỢNG" },
-    title: { fi: "Sunnuntain jumalanpalvelus", en: "Sunday worship service", vi: "Buổi thờ phượng Chủ nhật" },
+    label: { fi: "JUMALANPALVELUS", en: "WORSHIP SERVICE", vi: "THỜ PHƯỢNG", jra: "KƠKUH PƠPŬ" },
+    title: { fi: "Sunnuntain jumalanpalvelus", en: "Sunday worship service", vi: "Buổi thờ phượng Chủ nhật", jra: "Kơkuh pơpŭ Hrơi Kơnăm" },
     text: {
       fi: "Kokoonnumme joka sunnuntai klo 10:00 yhteiseen jumalanpalvelukseen osoitteessa Kulmakatu 8, Raahe. Saarna, rukous, ylistys ja ehtoollinen. Kaikki ovat tervetulleita!",
       en: "We gather every Sunday at 10:00 for worship at Kulmakatu 8, Raahe. Preaching, prayer, praise and Holy Communion. Everyone is welcome!",
-      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!",
+      vi: "Chúng tôi nhóm lại thờ phượng mỗi Chủ nhật lúc 10:00 tại Kulmakatu 8, Raahe. Giảng Lời Chúa, cầu nguyện, ngợi khen và Tiệc Thánh. Mọi người đều được chào đón!", jra: "Ƀing gơmơi buh hrŏm kơkuh pơpŭ rĭm Hrơi Kơnăm mông 10:00 pơ Kulmakatu 8, Raahe. Pơtô Tơlơi Ơi Adai, iâu laĭ, bơni laih anŭn Tơlơi Ƀơ̆ng Huă Khua Yang. Ƀing gơmơi tŭ ju̱m abih bang mơnuih!",
     },
     image: "",
   },
   beliefs: [
     {
-      cat: { fi: "OPETUS", en: "TEACHING", vi: "GIÁO LÝ" },
-      title: { fi: "Jumala on rakkaus", en: "God is love", vi: "Đức Chúa Trời là tình yêu thương" },
+      cat: { fi: "OPETUS", en: "TEACHING", vi: "GIÁO LÝ", jra: "TƠLƠI PƠTÔ" },
+      title: { fi: "Jumala on rakkaus", en: "God is love", vi: "Đức Chúa Trời là tình yêu thương", jra: "Ơi Adai jing tơlơi khăp" },
       text: {
         fi: "Uskomme yhteen Jumalaan — Isä, Poika ja Pyhä Henki. Hän on rakastanut meitä jo ennen maailman luomista.",
         en: "We believe in one God — Father, Son and Holy Spirit. He loved us even before the creation of the world.",
-        vi: "Chúng tôi tin một Đức Chúa Trời — Đức Chúa Cha, Đức Chúa Con và Đức Thánh Linh. Ngài đã yêu thương chúng ta từ trước khi sáng thế.",
+        vi: "Chúng tôi tin một Đức Chúa Trời — Đức Chúa Cha, Đức Chúa Con và Đức Thánh Linh. Ngài đã yêu thương chúng ta từ trước khi sáng thế.", jra: "Ƀing gơmơi đaŏ kơ sa čô Ơi Adai — Ơi Ama, Ană laih anŭn Yang Bơngăt Hiam. Ñu khăp kơ ƀing ta mơ̆ng hlâo kơ Ñu pơjing lŏn tơnah.",
       },
     },
     {
-      cat: { fi: "PELASTUS", en: "SALVATION", vi: "SỰ CỨU RỖI" },
-      title: { fi: "Armo riittää", en: "Grace is enough", vi: "Ân điển là đủ" },
+      cat: { fi: "PELASTUS", en: "SALVATION", vi: "SỰ CỨU RỖI", jra: "TƠLƠI PƠKLAIH" },
+      title: { fi: "Armo riittää", en: "Grace is enough", vi: "Ân điển là đủ", jra: "Tơlơi pap Ơi Adai djŏp" },
       text: {
         fi: "Pelastus on Jumalan lahja, joka vastaanotetaan uskon kautta Jeesukseen Kristukseen. Ei kenenkään teoista, ettei kukaan kerskaisi.",
         en: "Salvation is God's gift, received through faith in Jesus Christ. It is not by works, so that no one can boast.",
-        vi: "Sự cứu rỗi là món quà của Đức Chúa Trời, được nhận lãnh bởi đức tin nơi Chúa Giê-xu Christ. Chẳng phải bởi việc làm, hầu cho không ai khoe mình.",
+        vi: "Sự cứu rỗi là món quà của Đức Chúa Trời, được nhận lãnh bởi đức tin nơi Chúa Giê-xu Christ. Chẳng phải bởi việc làm, hầu cho không ai khoe mình.", jra: "Tơlơi pơklaih jing gơnam Ơi Adai brơi, tŭ mă hăng tơlơi đaŏ kơ Yang Yêsu Krist. Ƀu djơ̆ yua mơ̆ng bruă ngă ôh, tơl ƀu hlơi pô dưi pơang pô ôh.",
       },
     },
     {
-      cat: { fi: "SEURAKUNTA", en: "CHURCH", vi: "HỘI THÁNH" },
-      title: { fi: "Yhdessä vahvempia", en: "Stronger together", vi: "Cùng nhau vững mạnh" },
+      cat: { fi: "SEURAKUNTA", en: "CHURCH", vi: "HỘI THÁNH", jra: "SANG ƠI ADAI" },
+      title: { fi: "Yhdessä vahvempia", en: "Stronger together", vi: "Cùng nhau vững mạnh", jra: "Hrŏm hơbit kơtang hloh" },
       text: {
         fi: "Seurakunta on Kristuksen ruumis maan päällä. Yhdessä kasvamme uskossa, palvelemme toisiamme ja viemme evankeliumia eteenpäin.",
         en: "The church is the body of Christ on earth. Together we grow in faith, serve one another and carry the gospel forward.",
-        vi: "Hội Thánh là thân thể của Đấng Christ trên đất. Cùng nhau chúng ta tăng trưởng trong đức tin, phục vụ lẫn nhau và rao truyền Phúc Âm.",
+        vi: "Hội Thánh là thân thể của Đấng Christ trên đất. Cùng nhau chúng ta tăng trưởng trong đức tin, phục vụ lẫn nhau và rao truyền Phúc Âm.", jra: "Sang Ơi Adai jing drơi jan Krist pơ lŏn tơnah. Hrŏm hơbit ƀing ta đĭ prŏng amăng tơlơi đaŏ, djru tơdruă laih anŭn pơhaih Tơlơi Pơthâo Hiam.",
       },
     },
   ],
   activities: [
     {
-      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật" }, time: "10:00–12:00",
-      title: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng" },
+      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Kơnăm" }, time: "10:00–12:00",
+      title: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng", jra: "Kơkuh pơpŭ" },
       desc: {
         fi: "Yhteinen jumalanpalvelus saarnalla, rukouksella ja ylistyksellä.",
         en: "Worship together with preaching, prayer and praise.",
-        vi: "Cùng nhau thờ phượng với giảng Lời Chúa, cầu nguyện và ngợi khen.",
+        vi: "Cùng nhau thờ phượng với giảng Lời Chúa, cầu nguyện và ngợi khen.", jra: "Kơkuh pơpŭ hrŏm hăng tơlơi pơtô, tơlơi iâu laĭ laih anŭn tơlơi bơni.",
       },
       image: "", video: "",
     },
     {
-      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật" }, time: "10:00–10:45",
-      title: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật" },
+      day: { fi: "Sunnuntai", en: "Sunday", vi: "Chủ nhật", jra: "Hrơi Kơnăm" }, time: "10:00–10:45",
+      title: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Kơnăm" },
       desc: {
         fi: "Lasten pyhäkoulu raamatunkertomuksin ja askarteluin.",
         en: "Sunday school for children with Bible stories and crafts.",
-        vi: "Lớp học cho thiếu nhi với các câu chuyện Kinh Thánh và thủ công.",
+        vi: "Lớp học cho thiếu nhi với các câu chuyện Kinh Thánh và thủ công.", jra: "Sang hrăm kơ ƀing čơđai hăng tơlơi pơhiăp mơ̆ng Hră Ơi Adai laih anŭn bruă ngă hăng tơngan.",
       },
       image: "", video: "",
     },
     {
-      day: { fi: "Keskiviikko", en: "Wednesday", vi: "Thứ Tư" }, time: "18:00–19:30",
-      title: { fi: "Raamattupiiri", en: "Bible study", vi: "Học Kinh Thánh" },
+      day: { fi: "Keskiviikko", en: "Wednesday", vi: "Thứ Tư", jra: "Hrơi Pă" }, time: "18:00–19:30",
+      title: { fi: "Raamattupiiri", en: "Bible study", vi: "Học Kinh Thánh", jra: "Hrăm Hră Ơi Adai" },
       desc: {
         fi: "Raamatun opiskelua ja rukousta pienryhmässä.",
         en: "Studying the Bible and praying together in a small group.",
-        vi: "Học Kinh Thánh và cầu nguyện trong nhóm nhỏ.",
+        vi: "Học Kinh Thánh và cầu nguyện trong nhóm nhỏ.", jra: "Hrăm Hră Ơi Adai laih anŭn iâu laĭ hrŏm amăng grup điet.",
       },
       image: "", video: "",
     },
     {
-      day: { fi: "Perjantai", en: "Friday", vi: "Thứ Sáu" }, time: "18:00–20:00",
-      title: { fi: "Nuortenilta", en: "Youth evening", vi: "Sinh hoạt thanh niên" },
+      day: { fi: "Perjantai", en: "Friday", vi: "Thứ Sáu", jra: "Hrơi Năm" }, time: "18:00–20:00",
+      title: { fi: "Nuortenilta", en: "Youth evening", vi: "Sinh hoạt thanh niên", jra: "Ƀing hlak ai buh hrŏm" },
       desc: {
         fi: "Musiikkia, pelejä, keskustelua ja hengellistä opetusta.",
         en: "Music, games, conversation and spiritual teaching.",
-        vi: "Âm nhạc, trò chơi, chia sẻ và học hỏi Lời Chúa.",
+        vi: "Âm nhạc, trò chơi, chia sẻ và học hỏi Lời Chúa.", jra: "Tơlơi adoh, ngui, pơhiăp hrŏm laih anŭn tơlơi pơtô Tơlơi Ơi Adai.",
       },
       image: "", video: "",
     },
   ],
   gallery: [
-    { caption: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng" }, image: "" },
-    { caption: { fi: "Ylistys", en: "Praise", vi: "Ngợi khen" }, image: "" },
-    { caption: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật" }, image: "" },
-    { caption: { fi: "Raamattupiiri", en: "Bible study", vi: "Học Kinh Thánh" }, image: "" },
-    { caption: { fi: "Nuoret", en: "Youth", vi: "Thanh niên" }, image: "" },
-    { caption: { fi: "Yhteinen ateria", en: "Shared meal", vi: "Bữa ăn thông công" }, image: "" },
+    { caption: { fi: "Jumalanpalvelus", en: "Worship service", vi: "Thờ phượng", jra: "Kơkuh pơpŭ" }, image: "" },
+    { caption: { fi: "Ylistys", en: "Praise", vi: "Ngợi khen", jra: "Bơni" }, image: "" },
+    { caption: { fi: "Pyhäkoulu", en: "Sunday school", vi: "Trường Chúa nhật", jra: "Sang hrăm Hrơi Kơnăm" }, image: "" },
+    { caption: { fi: "Raamattupiiri", en: "Bible study", vi: "Học Kinh Thánh", jra: "Hrăm Hră Ơi Adai" }, image: "" },
+    { caption: { fi: "Nuoret", en: "Youth", vi: "Thanh niên", jra: "Ƀing hlak ai" }, image: "" },
+    { caption: { fi: "Yhteinen ateria", en: "Shared meal", vi: "Bữa ăn thông công", jra: "Ƀơ̆ng huă hrŏm" }, image: "" },
   ],
   // Saarnat ja äänitteet: { title, speaker, date, desc, url }
   audio: [],
@@ -150,9 +150,9 @@ export const DEFAULT_CONTENT = {
     text: {
       fi: "Sillä niin on Jumala maailmaa rakastanut, että hän antoi ainokaisen Poikansa, ettei yksikään, joka häneen uskoo, hukkuisi, vaan hänellä olisi iankaikkinen elämä.",
       en: "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
-      vi: "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
+      vi: "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.", jra: "Kơ dư̱ Ơi Adai khăp kơ mơnuih mơnam amăng lŏn tơnah biă mă, tơl Ñu brơi Ană Tơkông Ñu, kiăng kơ hlơi pô đaŏ kơ Ñu ƀu rơngiă hĭ ôh, samơ̆ hơmâo tơlơi hơdip hlŏng lar.",
     },
-    ref: { fi: "Johannes 3:16", en: "John 3:16", vi: "Giăng 3:16" },
+    ref: { fi: "Johannes 3:16", en: "John 3:16", vi: "Giăng 3:16", jra: "Yôhan 3:16" },
   },
   contact: {
     email: "gmcfi.raahe@gmail.com",
@@ -230,9 +230,9 @@ export const UI = {
     newsLabel: "TƠLƠI PHRAO", newsTitle: "Tơlơi phrao", church: "SANG ƠI ADAI",
     beliefsLabel: "TƠLƠI ĐAŎ", beliefsTitle: "Tơlơi đaŏ ƀing gơmơi",
     psg: [
-      { icon: "🙏", title: "Iâu laĭ", text: "Tơlơi iâu laĭ jing pran jua Sang Ơi Adai ƀing gơmơi. Ƀing gơmơi iâu laĭ kơ tơdruă, kơ plei leh anŭn kơ lŏn tơnah.", link: "Mŭt hrŏm ƀing iâu laĭ" },
-      { icon: "🤝", title: "Djru", text: "Ƀing gơmơi djru amăng Sang Ơi Adai leh anŭn amăng plei pla. Hơdôm mơnuih hơmâo anih djru.", link: "Hơduah anih djru" },
-      { icon: "💝", title: "Brơi", text: "Gơnam ih brơi djru bruă Sang Ơi Adai leh anŭn pơhaih Tơlơi Pơthâo Hiam.", link: "Djru bruă" },
+      { icon: "🙏", title: "Iâu laĭ", text: "Tơlơi iâu laĭ jing pran jua Sang Ơi Adai ƀing gơmơi. Ƀing gơmơi iâu laĭ kơ tơdruă, kơ plei laih anŭn kơ lŏn tơnah.", link: "Mŭt hrŏm ƀing iâu laĭ" },
+      { icon: "🤝", title: "Djru", text: "Ƀing gơmơi djru amăng Sang Ơi Adai laih anŭn amăng plei pla. Hơdôm mơnuih hơmâo anih djru.", link: "Hơduah anih djru" },
+      { icon: "💝", title: "Brơi", text: "Gơnam ih brơi djru bruă Sang Ơi Adai laih anŭn pơhaih Tơlơi Pơthâo Hiam.", link: "Djru bruă" },
     ],
     actLabel: "MÔNG BUH HRŎM", actTitle: "Bruă rĭm hrơi kăm", watch: "Lăng video", videoSoon: "Video či truh.",
     galLabel: "RUP", galTitle: "Rup bruă ƀing gơmơi",
@@ -273,7 +273,12 @@ function upgrade(saved, def) {
   if (saved === undefined || saved === null) return def;
   if (isI18n(def)) {
     if (typeof saved === "string") return saved === def.fi ? def : { fi: saved };
-    if (isI18n(saved)) return saved;
+    if (isI18n(saved)) {
+      if (saved.fi !== def.fi) return saved;
+      const out = { ...def };
+      for (const [k, val] of Object.entries(saved)) if (typeof val === "string" && val.trim()) out[k] = val;
+      return out;
+    }
     return def;
   }
   if (Array.isArray(def)) {
