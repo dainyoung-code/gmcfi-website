@@ -3336,7 +3336,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | nälkäiselle kaikki maistuu hyvältä | bơ kơ mơnuih ư̆ rơpa, wơ̆t tơdah hơget tơlơi jing phĭ̱, ăt jing gơnam ƀơ̆ng jơma̱n mơ̆n | Sananl. 27:7 |
 | kylläinen | trơi | Sananl. 27:7 |
 | karvas, kitkerä | phĭ̱ | Sananl. 27:7 |
-| syödä ja juoda | ƀơ̆ng mơñum | Luuk. 12:19 |
+| syödä ja juoda | ƀơ̆ng mơñum, ƀơ̆ng laih anŭn mơñum | Luuk. 12:19, 1 Moos. 43:34 |
 
 ### Arki: Luonto ja eläimet: lisää 3 (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -7683,6 +7683,84 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | olla huolissaan jostakusta | pơmĭn ƀlơ̆ng kơ | 1 Sam. 10:2 |
 | kotimaahan, maahan (johonkin) | pơ lŏn čar | Matt. 2:13 |
 | heikot ihmiset | ƀing tơdu | Ap. t. 20:35 |
+
+### Arki: Lyhyitä lauseita: lisää Raamatun lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| liian vaikea | tơnap đơi | Jer. 32:27 |
+| taakka, vaikea asia | tơlơi tơnap rŭng | Gal. 6:2 |
+| paha asia, pahuus | tơlơi sat | 1 Sam. 13:11 |
+| kokous | tơlơi pơjơnum | Ps. 111:1 |
+| taistelu, sodankäynti | tơlơi pơblah | Ps. 46:9 |
+| puute (jostakin) | tơlơi kơƀah | Fil. 4:6 |
+| tulla jostakin, syntyä jostakin | tơbiă rai mơ̆ng | Room. 10:17 |
+| astua alas, mennä alas | trŭn nao | Ap. t. 8:38 |
+| aamuun asti | truh kơ mơguah | Jes. 38:13 |
+| osata puhua | thâo pơhiăp | Hepr. 6:18 |
+| ensimmäinen (kuukausi, päivä) | tal sa | 2 Moos. 12:18 |
+| kerran, yhden kerran | sa wơ̆t | Tuom. 16:18 |
+| yksi osa, murto-osa | sa črăn | 1 Moos. 47:24 |
+| hiljaa ja rauhassa | rơiăt kre̱p | 1 Moos. 25:27 |
+| tule syömään | rai ƀơ̆ng | Joh. 21:12 |
+| tulla katsomaan | rai lăng | Joh. 1:39 |
+| tulla jonkun kanssa | rai hrŏm hăng | Laul. l. 4:8 |
+| tuoda ruokaa | ba rai gơnam ƀơ̆ng | 1 Moos. 43:31 |
+| kuulla ja kuunnella | pơđi̱ng hơmư̆ | Sananl. 18:13 |
+| riidellä jonkun kanssa | pơrơjăh hăng | Sananl. 17:19 |
+| antaa voimaa | pơkơtang brơi | Ps. 86:16 |
+| kuuma (tuuli, päivä) | pơiă hlơr | Joona 4:8 |
+| rikas ja varakas | pơdrŏng săh | 1 Kun. 3:13 |
+| naapuri | pô re̱ng gah | Sananl. 25:17 |
+| kuusi päivää | năm hrơi | 3 Moos. 23:3 |
+| tehdä tämä | ngă tơlơi anai | 2 Sam. 14:21 |
+| tehdä niin | ngă tui anŭn | 2 Sam. 16:10 |
+| käydä jonkun luona | nao čuă | 1 Moos. 34:1 |
+| kuolleista | mơ̆ng mơnuih djai | 1 Kor. 15:12 |
+| taivaasta | mơ̆ng adai | Ap. t. 9:3 |
+| kotoa, talosta | mơ̆ng sang | 3 Moos. 14:36 |
+| syntinen ihminen | mơnuih soh sat | Luuk. 5:8 |
+| työntekijä (yksi) | mơnuih mă bruă | 3 Moos. 25:50 |
+| mennä sisälle | mŭt nao | 1 Moos. 19:2 |
+| monta ihmistä | lu mơnuih | Neh. 5:2 |
+| ilmoittaa, kertoa jollekulle | laĭ pơthâo | 1 Moos. 31:27 |
+| tutkia tarkasti | kơsem lăng | Ap. t. 24:11 |
+| vain vähän | kơnơ̆ng ƀiă | Saarn. 5:2 |
+| nojata johonkin | kơnang ƀơi | Tuom. 16:26 |
+| terve ja vahva | kơjăp rơjăng | Hes. 16:7 |
+| haluta puhua | kiăng pơhiăp | Ap. t. 23:18 |
+| rohkea ja vahva | khĭn kơtang | Joos. 1:9 |
+| olla palvelija | jing ding kơna | Luuk. 1:38 |
+| antaa työ, antaa tehtävä | jao bruă | 2 Moos. 5:6 |
+| omistaa koti | hơmâo sang | Jes. 58:7 |
+| on aika (jollekin) | hơmâo gưl kiăng kơ | Saarn. 3:8 |
+| kuinka kauan, milloin viimein | hơbĭn sui | Job 7:4 |
+| sisäpuolella | gah lăm | 2 Kun. 9:2 |
+| tällä puolella | gah anai | 1 Sam. 23:26 |
+| ehtiä syödä, saada syödä | dưi ƀơ̆ng | Mark. 3:20 |
+| saada nähdä | dưi ƀuh | Ap. t. 9:18 |
+| olla lapsi | dŏ čơđai | Hes. 16:22 |
+| olla jonkun puolella | dŏ gah | Room. 8:31 |
+| kaksi vuotta | dua thŭn | Ap. t. 24:27 |
+| oikeaan aikaan | ƀơi mông djơ̆ găl | Sananl. 25:11 |
+| ottaa mukaan | djă̱ ba | Mark. 8:14 |
+| täynnä vettä | bă hăng ia | Saarn. 11:3 |
+| syntyä (jossakin) | arăng tơkeng | Ap. t. 22:3 |
+| tässä paikassa | anih anai | Est. 5:8 |
+| puutarhassa | amăng đang | Laul. l. 4:15 |
+| pimeässä | amăng tơlơi kơnăm | Joh. 1:5 |
+| joka tilanteessa, kaikessa | amăng abih bang | 1 Tess. 5:18 |
+| isämme (me kaikki) | ama ta | 1 Moos. 45:3 |
+| syödä paljon | ƀơ̆ng lu | Sananl. 25:16 |
+| korvaan, korvassa | ƀơi tơngia | Luuk. 12:3 |
+| jalassa, jalkaan | ƀơi tơkai | Hes. 16:10 |
+| sängyssä | ƀơi sưng | Ap. t. 28:8 |
+| ovella | ƀơi bah amăng | Ilm. 3:20 |
+| ei pelkää | ƀu huĭ | Ps. 118:6 |
+| ei häpeä | ƀu mlâo | Room. 1:16 |
+| ei saa unta | ƀu thâo pĭt | Est. 6:1 |
+| ei ymmärrä | ƀu thâo hluh | Mark. 8:21 |
+| ei muutu | ƀu pơplih | Mal. 3:6 |
+| ei hylkää | ƀu hơngah lui | Room. 11:2 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
