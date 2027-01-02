@@ -440,7 +440,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | parantua | suaih, hla̱o hĭ | Jaak. 5:15, 2 Kun. 20:7 |
 | voidella öljyllä | pik ia jâo | Jaak. 5:14 |
 | Herran nimessä | amăng anăn Khua Yang | Jaak. 5:14 |
-| tunnustaa synnit | pơhaih khul tơlơi soh | Jaak. 5:16 |
+| tunnustaa synnit | pơhaih khul tơlơi soh, pơhaih tơlơi soh | Jaak. 5:16, Ap. t. 19:18 |
 | hän kantoi syntimme | Ñu glăm mă hĭ khul tơlơi soh sat ta | Jes. 53:4 |
 
 ### Laupias samarialainen ja kylväjä (luettu suoraan JBSV14:stä)
@@ -448,7 +448,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | laupias samarialainen | pô Samaria hiam klă | Luuk. 10 (otsikko) |
 | sääliä, olla armollinen | pap | Luuk. 10:33 |
-| haavoittunut | pô rơka | Luuk. 10:31 |
+| haavoittunut | pô rơka, rơka ruă | Luuk. 10:31, Ap. t. 19:16 |
 | varas, rosvo | mơnuih klĕ dŏp | Joh. 10:1 |
 | rakasta lähimmäistäsi | khăp bĕ kơ mơnuih re̱ng gah ih | Luuk. 10:27 |
 | kaikesta sydämestäsi | hăng abih pran jua ih | Luuk. 10:27 |
@@ -831,7 +831,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | sadonkorjuun aika | bơyan pĕ hơpuă | Matt. 9:38 |
 | työntekijät | ƀing mă bruă | Matt. 9:37 |
 | palvelija | ding kơna | Luuk. 17:10 |
-| synagoga | sang pơjơnum | Matt. 9:35 |
+| synagoga | sang pơjơnum, sang jơnum | Matt. 9:35, Ap. t. 19:8 |
 | tehdä työtä yhdessä | mă bruă hrŏm hơbĭt, pơgop mă bruă hrŏm hơbĭt | 3 Joh. 1:8, Esra 3:8 |
 | vieraat | ƀing tuai | 3 Joh. 1:5 |
 
@@ -3272,7 +3272,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | minä en huijaa teitä | kâo ƀu pleč ƀlŏr kơ ƀing gih ôh | Matt. 20:13 |
 | työskennellä vain yhden tunnin | kơnơ̆ng mă bruă sa mông đôč | Matt. 20:12 |
 | työskennellä koko sydämestään | mă bruă hăng abih pran jua | Neh. 4:6 |
-| saada työ valmiiksi | pơgiŏng hĭ bruă | Neh. 4:2 |
+| saada työ valmiiksi | pơgiŏng hĭ bruă, pơgiŏng hĭ bĕ bruă | Neh. 4:2, Ap. t. 19:39 |
 | työ on suuri | bruă mă anai prŏng | Neh. 4:19 |
 | kylvä siemenesi aamulla | răh bĕ pơjĕh ih amăng hrơi mơguah | Saarn. 11:6 |
 | pieni kolikko | prăk anet | Luuk. 12:6 |
@@ -5076,7 +5076,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | paperi ja muste | hră mơar hăng ia hră | 2 Joh. 1:12 |
 | minulla on sinulle paljon kirjoitettavaa | kâo hơmâo lu tơlơi kiăng čih kơ ih | 2 Joh. 1:12 |
 | puhua kasvotusten sinun kanssasi | pơhiăp hăng ih ƀơi anăp mơta | 2 Joh. 1:12 |
-| luokkahuone, koulusali | sang hră | Ap. t. 19:9 |
+| koulu, luokkahuone | sang hră | Ap. t. 19:9 |
 | talosta taloon | mơ̆ng sang anai truh pơ sang pơkŏn | Ap. t. 5:42 |
 
 ### Arki: Tervehdykset ja lyhyet lauseet: lisää 16 (luettu suoraan JBSV14:stä)
@@ -5936,7 +5936,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | palauttaa tavarat omistajalle | brơi glaĭ kơ ƀing gơ̆ khul gơnam | Esra 1:7 |
 | laskea kaikki tavarat | yap abih bang khul gơnam | Esra 1:8 |
-| laskea yhteen | yap pơtŭm glaĭ | Esra 1:11 |
+| laskea yhteen | yap pơtŭm glaĭ, yap pơƀut | Esra 1:11, Ap. t. 19:19 |
 | he halusivat vain rahaa | ƀing gơñu kơnơ̆ng kiăng kơ hơmâo prăk | 1 Sam. 8:3 |
 | yksi kymmenesosa | sa črăn amăng pluh | 1 Sam. 8:15 |
 
@@ -7634,7 +7634,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Tuomarien kirja | Khua Phat Kơđi | Jorai Bible -sovellus |
 | Ruutin kirja | HʼRut | Jorai Bible -sovellus |
 | elokuva | phim | Jorai Bible -sovellus |
-
+| Apostolien teot | Bruă Mơnuă | Ap. t. 19:1 |
 ### Arki: Lyhyitä lauseita: poimittu Raamatun lauseista (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
@@ -8207,6 +8207,59 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Isäni kirkkaudessa | amăng tơlơi ang yang Ama Kâo | Matt. 16:27 |
 | enkelit | ƀing ling jang hiam | Matt. 16:27 |
 | jokaiselle hänen tekojensa mukaan | kơ rĭm čô mơnuih tui hăng bruă | Matt. 16:27 |
+
+### Arki: Ap. t. 19, koulu, kaupunki ja työ (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| koulussa | amăng sang hră | Ap. t. 19:9 |
+| teatteri, laulutalo | sang adoh | Ap. t. 19:29 |
+| tuomari, tuomarit | khua phat kơđi | Ap. t. 19:38 |
+| mennä teatteriin | nao pơ sang adoh | Ap. t. 19:29 |
+| kaupungin kirjuri, kaupunginsihteeri | khua čih hră plei | Ap. t. 19:35 |
+| Aasian maakunta | kwar Asia | Ap. t. 19:10 |
+| kreikkalaiset | ƀing Grek | Ap. t. 19:10 |
+| kaksi tuntia | dua rơwang mông | Ap. t. 19:34 |
+| noin kaksitoista | kơplăh wăh pluh-dua | Ap. t. 19:7 |
+| rohkeasti | hăng tơlơi khĭn | Ap. t. 19:8 |
+| ei vielä! (vastaus) | Aka ôh | Ap. t. 19:2 |
+| itsepäinen ihminen | mơnuih khăng akŏ | Ap. t. 19:9 |
+| puhua pahaa jostakin | pơhiăp tă tăn | Ap. t. 19:9 |
+| ajaa pois (paha henki) | puh pơđuaĭ hĭ | Ap. t. 19:13 |
+| minä käsken sinua lähtemään | kâo pơđar kơ ih tơbiă đuaĭ bĕ | Ap. t. 19:13 |
+| minä tunnen Jeesuksen | Kâo thâo Yêsu | Ap. t. 19:15 |
+| hyökätä jonkun kimppuun | kơsung nao ƀơi | Ap. t. 19:16 |
+| paeta alastomana | đuaĭ tơbiă dŏ mơhlŭn | Ap. t. 19:16 |
+| pelästyä hyvin paljon | huĭ bra̱l biă mă | Ap. t. 19:17 |
+| noita, taikuri | mơnuih ngă pơjâo | Ap. t. 19:19 |
+| polttaa (tulessa) | čuh hĭ | Ap. t. 19:19 |
+| hinta yhteensä | nua abih bang | Ap. t. 19:19 |
+| viisikymmentätuhatta | rơmapluh-rơbâo | Ap. t. 19:19 |
+| päättää lähteä | khưp kiăng nao | Ap. t. 19:21 |
+| käydä katsomassa, vierailla | nao čuă ngui | Ap. t. 19:21 |
+| Rooma | plei Rôm | Ap. t. 19:21 |
+| Efesos | plei Ephesos | Ap. t. 19:17 |
+| Korintti | plei Korinthos | Ap. t. 19:1 |
+| Makedonia | kwar Makedonia | Ap. t. 19:21 |
+| suuri levottomuus, mellakka | tơlơi rŭng răng prŏng | Ap. t. 19:23 |
+| saada hyvä toimeentulo työstä | hơmâo tơlơi đĭ kơyar mơ̆ng bruă anai | Ap. t. 19:25 |
+| menettää hyvä nimi | rơngiă hĭ anăn hiam | Ap. t. 19:27 |
+| kapinoida, nousta vastaan | tơgŭ pơkơdơ̆ng | Ap. t. 19:28 |
+| kiireesti vetää mukaan | ječ ameč dui ba | Ap. t. 19:29 |
+| älä mene sisään | anăm mŭt nao | Ap. t. 19:31 |
+| antaa merkki kädellä | yơr tơngan ngă gru | Ap. t. 19:33 |
+| ei ole mitään syytä | ƀu hơmâo tơhơnal tơlơi ôh | Ap. t. 19:40 |
+
+### Saarna: Ap. t. 19 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| Pyhä Henki laskeutui heidän päälleen | Yang Bơngăt Hiam trŭn ƀơi ƀing gơñu | Ap. t. 19:6 |
+| ottaa kaste | tŭ baptem | Ap. t. 19:5 |
+| puhua kielillä | pơhiăp tơlơi tuai | Ap. t. 19:6 |
+| Herran tie, pelastuksen tie | hơdră jơlan Khua Yang pơklaih mơnuih | Ap. t. 19:9 |
+| Herran sana vaikutti ihmisiin | boh hiăp anŭn dưi mơyang pơplih hĭ ƀing gơñu | Ap. t. 19:20 |
+| Jeesuksen nimessä | Amăng anăn Yêsu | Ap. t. 19:13 |
+| epäjumalan temppeli | sang yang rơba̱ng | Ap. t. 19:24 |
+| ihmisten tekemät jumalat | ƀing yang mơnuih mơnam pơkra | Ap. t. 19:26 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
