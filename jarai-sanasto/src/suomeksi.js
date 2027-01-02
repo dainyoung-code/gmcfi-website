@@ -80,7 +80,7 @@ export function partitive(w) {
 const OWN = [, "ni", "si", "nsa", "mme", "nne", "nsa"];
 // minun talo → taloni, talossa → talossani
 const owned = (form, base, p) => (form === base ? (nounStem(base) || base) : form.replace(/n$/, "")) + har(base, OWN[p]);
-const PARTV = new Set("syödä juoda rakastaa auttaa odottaa etsiä kuunnella pelätä katsoa laulaa antaa palvella kiittää ylistää haluta pyytää opettaa hoitaa tarvita puhua rukoilla siunata vihata seurata kysyä koskea totella keittää odotella lohduttaa".split(" "));
+const PARTV = new Set("noudattaa leipoa syödä juoda rakastaa auttaa odottaa etsiä kuunnella pelätä katsoa laulaa antaa palvella kiittää ylistää haluta pyytää opettaa hoitaa tarvita puhua rukoilla siunata vihata seurata kysyä koskea totella keittää odotella lohduttaa".split(" "));
 const ACC = { 1: "minut", 2: "sinut", 3: "hänet", 4: "meidät", 5: "teidät", 6: "heidät" };
 
 const P = { "kâo": [1, "minä", "minun", "minua"], "ih": [2, "sinä", "sinun", "sinua"], "ñu": [3, "hän", "hänen", "häntä"], "gơ̆": [3, "hän", "hänen", "häntä"],
@@ -136,6 +136,11 @@ export function finnish(parts, short, question) {
   // Mukana olevat ilmaukset, joiden merkitys tulee säännöstä
   for (const x of it) { if (x.j === "dŏ") { x.t = "olla"; x.kind = "v"; } if (x.j === "huĭ") { x.t = "pelätä"; x.kind = "v"; } if (x.j === "hră") { x.t = "kirja"; x.kind = "n"; } if (x.j === "jing") { x.t = "olla"; x.kind = "v"; } if (x.j === "hơmâo") { x.t = "olla"; x.kind = "have"; } if (x.j === "nao pơ") { x.t = "mennä"; x.kind = "v"; } if (x.j === "glaĭ pơ") { x.t = "palata"; x.kind = "v"; } }
   // dua čô ană → kaksi lasta (čô, drơi, boh … ovat laskusanoja)
+  // Omistaja on jaraissa sanan jälkeen: hiăp Ơi Adai → Jumalan sana, ană pơtao → kuninkaan lapsi
+  for (let i = it.length - 2; i >= 0; i--) {
+    const own = /^(hiăp|ană|anăn|tơngan|pran jua|bruă|ding kơna)$/.test(it[i].j) && /^(ơi adai|yahweh|khua yang|ama|amĭ|pơtao|krist)$/.test(it[i + 1].j) && decl(it[i + 1].t, "n");
+    if (own) it.splice(i, 2, { j: "", t: own, kind: "x" }, { ...it[i], kind: "n" });
+  }
   for (let i = it.length - 2; i > 0; i--) if ((it[i - 1].kind === "num" || it[i - 1].j === "hơdôm") && /^(čô|drơi|boh|ƀĕ|blah|pŏk|ară|ƀe̱|klŏ|hnơč)$/.test(it[i].j) && it[i + 1].kind === "n") it.splice(i, 1);
   // prŏng biă mă → hyvin iso, yom đơi → liian kallis
   for (let i = 1; i < it.length; i++) if (/^(biă mă|đơi|hloh)$/.test(it[i].j) && it[i - 1].kind === "a") { it[i - 1] = { ...it[i - 1], adv: { "biă mă": "hyvin", "đơi": "liian", "hloh": "enemmän" }[it[i].j] }; it.splice(i, 1); i--; }

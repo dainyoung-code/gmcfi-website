@@ -1,6 +1,7 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "suunnitella": "suunnittelen suunnittelet suunnittelee suunnittelemme suunnittelevat suunnittele suunnitteli suunnittelin suunnittelivat", "hyväksyä": "hyväksyn hyväksyt hyväksyy hyväksymme hyväksyvät hyväksy hyväksyi hyväksyin hyväksyivät hyväksynyt", "noudattaa": "noudatan noudatat noudattaa noudatamme noudattavat noudata noudattakaa noudatti noudatin noudattivat noudattanut",
   "minä": "minua minut minun minussa minusta minuun minulla minulta minulle minäkin mä mun mulla mulle mua", "sinä": "sinua sinut sinun sinussa sinusta sinuun sinulla sinulta sinulle sinäkin sä sun sulla sulle sua",
   "hän": "häntä hänet hänen hänessä hänestä häneen hänellä häneltä hänelle", "me": "meitä meidät meidän meissä meistä meihin meillä meiltä meille",
   "te": "teitä teidät teidän teissä teistä teihin teillä teiltä teille", "he": "heitä heidät heidän heissä heistä heihin heillä heiltä heille ne niitä niiden niille",

@@ -7442,7 +7442,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | mennä johonkin | nao pơ | Ap. t. 27:43 |
 | yhdessä samassa paikassa | hrŏm hơbĭt | Ap. t. 1:6 |
 | keitä | ƀing hlơi | 1 Moos. 48:8 |
-| tehdä jonkun mukaan, noudattaa | ngă tui | Jaak. 1:22 |
+| noudattaa, tehdä mukaan | ngă tui | Jaak. 1:22 |
 | aivan kuin, olla kuin | jing kar hăng | 1 Kor. 14:20 |
 | se asia | tơlơi anŭn | Tuom. 6:29 |
 | tämä asia | tơlơi anai | 4 Moos. 13:30 |
@@ -7997,6 +7997,37 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | väitellä | pơrơsua | 1 Moos. 13:8 |
 | väsyä | gleh rơmơ̆n | Joh. 4:6 |
 | yhdistää, liittyä | pơgop | 1 Joh. 1:3 |
+| totella, alistua | gưt | Mark. 4:41 |
+| hymyillä | klao pơrơklă | Job 29:24 |
+| hyväksyä | tŭ ju̱m | Room. 15:7 |
+| jäätyä | jing hĭ khăng | Job 37:10 |
+| karkottaa | pơpuh | 2 Moos. 11:1 |
+| kellua | pơđu̱ng | Ilm. 12:15 |
+| keskeyttää | plăh hiăp | 2 Aik. 25:16 |
+| kiertää (jonkin ympäri) | rơbat jum dar | 2 Sam. 11:2 |
+| kihlautua | djă̱ kong | Luuk. 1:27 |
+| kuljettaa | dui ba | 1 Sam. 30:15 |
+| kypsyä | tơsă | 4 Moos. 13:20 |
+| leipoa | ŏm ƀañ tơpŭng | 1 Sam. 8:13 |
+| lunastaa | song mă | Jes. 43:1 |
+| marssia | kơsung nao | Joos. 6:3 |
+| moittia | ƀuăh | Matt. 18:15 |
+| odotella | dŏ tơguan | Ps. 37:7 |
+| ohjata | pơtă pơtăn | 3 Moos. 26:15 |
+| olla velassa | đo̱m hơnưh | Matt. 18:28 |
+| omistaa | hơmâo | Jes. 58:7 |
+| pimetä | kơnăm mơmŏt | Luuk. 9:12 |
+| pudottaa | pơlê̆ | Ps. 119:85 |
+| rikastua | jing hĭ pơdrŏng | 1 Moos. 26:13 |
+| salamoida | kơmlă ƀlĭp ƀlăp | Ilm. 8:5 |
+| salata | pơdŏp tơlơi | Jer. 38:14 |
+| suostua | tŭ ư | 1 Moos. 30:34 |
+| suunnitella | kơčĕ | 2 Moos. 38:23 |
+| tarttua (kädestä) | mă ƀơi tơngan | Mark. 8:23 |
+| vaeltaa | rơbat hyu | Ap. t. 17:23 |
+| vaivata (taikinaa) | ñăč tơpŭng | 2 Sam. 13:8 |
+| valittaa (kivusta) | pơkrao | 2 Moos. 2:24 |
+| voidella (öljyllä) | trôč ia jâo | 1 Sam. 16:3 |
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
