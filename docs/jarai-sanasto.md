@@ -5246,7 +5246,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hädän aikana minä huudan sinua | kâo iâu kwưh Ih amăng hrơi mông kâo rŭng răng | Ps. 86:7 |
 | opeta minulle tiesi, Herra | Ơ Yahweh hơi, pơtô bĕ kơ kâo jơlan Ih | Ps. 86:11 |
 | anna minulle voimaa | pơkơtang brơi bĕ kâo | Ps. 86:16 |
-| Herra, auta minua | Ơ Yahweh hơi, rơkâo kơ Ih djru kâo bĕ | Ps. 30:10 |
+| Herra, auta minua | Ơ Yahweh hơi, rơkâo kơ Ih djru kâo bĕ, Ơ Khua ăh, djru brơi kơ kâo đa | Ps. 30:10, Matt. 15:25 |
 | sinä paransit minut | Ih pơsuaih hĭ kâo | Ps. 30:2 |
 | me odotamme Herraa | ƀing gơmơi dŏ đaŏ kơčăng kơ Yahweh | Ps. 33:20 |
 | olkoon armosi meidän kanssamme | rơkâo tơlơi khăp hiam klă Ih dŏ hrŏm bĕ hăng ƀing gơmơi nanao | Ps. 33:22 |
@@ -8006,7 +8006,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | keskeyttää | plăh hiăp | 2 Aik. 25:16 |
 | kiertää (jonkin ympäri) | rơbat jum dar | 2 Sam. 11:2 |
 | kihlautua | djă̱ kong | Luuk. 1:27 |
-| kuljettaa | dui ba | 1 Sam. 30:15 |
+| kuljettaa, taluttaa | dui ba | 1 Sam. 30:15 |
 | kypsyä | tơsă | 4 Moos. 13:20 |
 | leipoa | ŏm ƀañ tơpŭng | 1 Sam. 8:13 |
 | lunastaa | song mă | Jes. 43:1 |
@@ -8091,6 +8091,57 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hylätä kokonaan | lui raih | Joos. 1:5 |
 | kertoa kaikille, levittää (uutinen) | pơhing hyu | Ps. 68:11 |
 | kovettunut (sydän) | khăng tiu | Ps. 119:70 |
+
+### Saarna: Matteus 15 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| fariseukset | ƀing Pharisai | Matt. 15:1 |
+| lainopettaja | nai pơtô Tơlơi Juăt | Matt. 15:1 |
+| Jumalan käsky | tơlơi Ơi Adai pơđar | Matt. 15:3 |
+| hylätä (Jumalan käsky) | hơngah lui hĭ | Matt. 15:6 |
+| tekopyhät! | Ơ ƀing pơƀlŏr ăh | Matt. 15:7 |
+| profeetta Jesaja | Pô pơala Yesayah | Matt. 15:7 |
+| ennustaa, sanoa etukäteen | laĭ lui hlâo | Matt. 15:7 |
+| suulla ja kielellä | hăng bah jơlah | Matt. 15:8 |
+| olla hyvin kaukana jostakin | dŏ ataih biă mă mơ̆ng | Matt. 15:8 |
+| tehdä epäpuhtaaksi | pơgrĭ hĭ | Matt. 15:11 |
+| mikä tulee ulos suusta | tơbiă mơ̆ng amăng bah | Matt. 15:11 |
+| repiä juurineen irti | buč hĭ | Matt. 15:13 |
+| sokea ihminen | mơnuih bum mơta | Matt. 15:14 |
+| taluttaa sokeaa | dui ba mơnuih bum mơta | Matt. 15:14 |
+| pudota kuoppaan | lê̆ hĭ pơ amăng luh | Matt. 15:14 |
+| selitä meille | pŏk pơblang brơi bĕ kơ ƀing gơmơi | Matt. 15:15 |
+| vatsa (sisällä) | hlŭng | Matt. 15:17 |
+| ettekö te vielä ymmärrä? | Ƀing gih pô ăt aka ƀu thâo hluh mơ̆n hă? | Matt. 15:16 |
+| pahat ajatukset | tơlơi pơmĭn sat ƀai | Matt. 15:19 |
+| murhata | pơdjai mơnuih | Matt. 15:19 |
+| varastaa salaa | klĕ dŏp | Matt. 15:19 |
+| todistaa väärin, antaa väärä todistus | ngă gơ̆ng jơlan ƀlŏr | Matt. 15:19 |
+| kanaanilainen nainen | đah kơmơi Kanaan | Matt. 15:22 |
+| Daavidin poika | Ană Tơčô pơtao Dawid | Matt. 15:22 |
+| tyttäreni on hyvin sairas | Ană dra kâo ruă nuă biă mă | Matt. 15:22 |
+| lähettää pois | pơkiaŏ đuaĭ hĭ | Matt. 15:23 |
+| polvistua jonkun eteen | tŏ tơŭt ƀơi anăp | Matt. 15:25 |
+| heittää koirille | glŏm brơi kơ asâo | Matt. 15:26 |
+| leivänmurut | djăh ƀañ tơpŭng | Matt. 15:27 |
+| pudota pöydältä | lê̆ trŭn mơ̆ng kơƀa̱ng | Matt. 15:27 |
+| heti, samalla hetkellä | mông anŭn mơtam | Matt. 15:28 |
+| hänen tyttärensä parani | ană dra ñu suaih hĭ | Matt. 15:28 |
+| Galileanjärvi | Dơnao Galilê | Matt. 15:29 |
+| järven ranta | ha̱ng ia Dơnao | Matt. 15:29 |
+| ihmetellä kovasti | kơtuă hli̱ng hla̱ng | Matt. 15:31 |
+| rammat kävelevät | ƀing rơwen dưi rơbat | Matt. 15:31 |
+| sokeat näkevät | ƀing bum mơta dưi ƀuh | Matt. 15:31 |
+| mykät puhuvat | ƀing kơmlô dưi pơhiăp | Matt. 15:31 |
+| sääliä kovasti | glưh pran jua pap | Matt. 15:32 |
+| jo kolme päivää | klâo hrơi laih | Matt. 15:32 |
+| antaa ruokaa monelle | čem ƀing mơnuih lu | Matt. 15:33 |
+| seitsemän leipää | tơjuh klŏ ƀañ tơpŭng | Matt. 15:34 |
+| muutama pieni kala | ƀiă akan anet | Matt. 15:34 |
+| seitsemän koria | tơjuh bai | Matt. 15:37 |
+| yli jäänyt ruoka, tähteet | gơnam ƀơ̆ng rơbeh | Matt. 15:37 |
+| neljätuhatta miestä | pă̱-rơbâo čô đah rơkơi | Matt. 15:38 |
+| neljätuhatta | pă̱-rơbâo | Matt. 15:38 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
