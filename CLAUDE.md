@@ -9,6 +9,7 @@ Jarai–suomi–jarai sanasto ja kääntäjä: https://jarai-sanasto.vercel.app.
 Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-sanasto` (Root Directory `jarai-sanasto`). Jokainen push julkaisee molemmat projektit.
 - `src/App.jsx` näkymät, `src/words.js` haku, `src/translate.js` kääntäjä (sanasta sanaan, pisin osuma ensin), `src/sw.js` toiminta ilman nettiä.
 - Sanat tulevat suoraan tiedostosta `docs/jarai-sanasto.md`, joten uusi sana näkyy julkaisun jälkeen. Lukua ja jaetta ei näytetä (käyttäjän toive).
+- Suomen taivutusmuodot ja synonyymit ovat tiedostossa `src/suomi.js` (FORMS), ja väärät arvaukset estetään listalla NO_GUESS.
 - Kääntäjä tarvitsee pikkusanat: pidä osio "Pikkusanat" ajan tasalla.
 - Fontti `src/fonts/` on Noto Sansista leikattu: jos sanastoon tulee uusi kirjain, tarkista että se on fontissa.
 - `tools/lisaa-sanat.py tiedosto.txt` lisää sanat sanastoon (`# Otsikko`, `suomi | jarai | Kohta`).

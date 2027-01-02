@@ -1,6 +1,7 @@
 // Kääntäjä: etsii tekstistä sanaston sanat ja lauseet (pisin osuma ensin).
 // Se ei tunne kielioppia, joten tulos on sanasta sanaan, ei valmis käännös.
 import { WORDS, fold, search } from "./words.js";
+import { FORMS, NO_GUESS } from "./suomi.js";
 
 const clean = s => fold(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const nfc = s => s.toLowerCase().normalize("NFC");
@@ -28,37 +29,30 @@ for (const w of WORDS) {
 }
 for (const k of ["j", "f"]) for (const list of INDEX[k].values()) list.sort((a, b) => a.rank - b.rank);
 
-// Suomen tavallisimmat taivutetut muodot → sanaston perusmuoto.
-const FI = Object.fromEntries(Object.entries({
-  "minä": "minua minut minun minussa minusta minuun minulla minulta", "sinä": "sinua sinut sinun sinussa sinusta sinuun sinulla sinulta",
-  "hän": "häntä hänet hänen hänessä hänestä häneen hänellä häneltä", "me": "meitä meidät meidän meissä meistä meihin meillä meiltä",
-  "te": "teitä teidät teidän teissä teistä teihin teillä teiltä", "he": "heitä heidät heidän heissä heistä heihin heillä heiltä ne",
-  "olla": "olen olet on olemme olette ovat ole oli olin olit olivat olkaa olkoon ollut oleva", "ei": "en et emme ette eivät eikä",
-  "älä": "älkää älköön", "tämä": "tätä tämän nämä näitä näiden", "tuo": "se sitä sen tuota tuon nuo", "joka": "jotka jota jonka joita joiden",
-  "mikä": "mitä minkä mitkä", "kuka": "ketä kenen keitä ketkä", "kaikki": "kaikkea kaiken kaikkia kaikkien", "mennä": "menen menet menee menemme menette menevät mene menkää meni meni mennyt",
-  "tulla": "tulen tulet tulee tulemme tulette tulevat tule tulkaa tuli tullut", "tehdä": "teen teet tekee teemme teette tekevät tee tehkää teki tehnyt",
-  "nähdä": "näen näet näkee näemme näette näkevät näe näki nähnyt", "antaa": "annan annat annamme annatte antavat anna antakaa antoi antanut",
-  "haluta": "haluan haluat haluaa haluamme haluatte haluavat", "voida": "voin voit voi voimme voitte voivat", "syödä": "syön syöt syö syömme syötte syövät syökää söi syönyt",
-  "juoda": "juon juot juo juomme juotte juovat juokaa joi juonut", "vesi": "vettä veden vedessä vedellä", "päivä": "päivää päivän päivänä", "yö": "yötä yön yöllä",
-  "äiti": "äidin äidille", "isä": "isää isän isälle", "lapsi": "lasta lapsen lapset lapsia lasten lapselle", "sanoa": "sanon sanot sanoo sanoi sanovat", "tietää": "tiedän tiedät tietävät tiedä",
-  "ystävä": "ystävää ystävän ystäväni ystävät", "käsi": "kättä käden kädet", "elämä": "elämää elämän", "työ": "työtä työn", "ruoka": "ruokaa ruoan ruoasta ruokaan", "nälkä": "nälkää nälissä", "kiittää": "kiitos kiitä kiitän kiitämme kiittäkää",
-}).flatMap(([base, forms]) => forms.split(" ").map(f => [fold(f), fold(base)])));
+// Suomen taivutetut muodot ja synonyymit → sanaston sana (lista: suomi.js).
+const FI = {};
+for (const [base, forms] of Object.entries(FORMS)) {
+  const key = clean(base);
+  if (INDEX.f.has(key)) for (const f of forms.split(" ")) FI[fold(f)] ??= key;
+}
 
-const WORD_LIST = { f: [...INDEX.f.keys()].filter(k => !k.includes(" ") && k.length > 3) };
+const WORD_LIST = [...INDEX.f.keys()].filter(k => !k.includes(" ") && k.length > 3);
+// Ä ja ö erottavat sanoja (väärä ei ole vaara), joten arvattu alku tarkistetaan myös niiden kanssa.
+const sameLetters = (key, raw, n) => !/[äö]/.test(raw) || INDEX.f.get(key).some(x => nfc(x.w.fi).split(/[^\p{L}]+/u).some(t => t.slice(0, n) === raw.slice(0, n)));
 
 // Arvaus taivutetusta suomen sanasta: "taloon" → "talo". Mieluummin ei mitään kuin väärä sana.
-function guess(word) {
+function guess(word, raw) {
   const plain = word.replace(/ko$/, ""); // oletko → olet
-  for (const w of [word, plain]) { if (FI[w] && INDEX.f.has(FI[w])) return FI[w]; if (w !== word && INDEX.f.has(w)) return w; }
-  if (word.length < 5) return null;
+  for (const w of [word, plain]) { if (FI[w]) return FI[w]; if (w !== word && INDEX.f.has(w)) return w; }
+  if (word.length < 5 || NO_GUESS.test(word)) return null;
   let best = null, top = 0;
-  for (const k of WORD_LIST.f) {
+  for (const k of WORD_LIST) {
     let n = 0;
     while (n < k.length && n < word.length && k[n] === word[n]) n++;
     const cut = k.length - n, tail = word.length - n;
     if (n < 4 || cut > 2 || tail > 5 || (cut && n < 6)) continue;
     const score = n * 2 - cut * 2 - tail;
-    if (score > top) { top = score; best = k; }
+    if (score > top && sameLetters(k, nfc(raw), n)) { top = score; best = k; }
   }
   return best;
 }
@@ -70,7 +64,8 @@ function rows(k, key, original) {
   const list = (INDEX[k].get(key) || []).map(x => x.w);
   // Jos erikoismerkit on kirjoitettu, täsmälleen sama sana voittaa (đaŏ ei ole đao).
   const same = list.filter(w => spelled(w, k, original));
-  return (same.length ? same : list).slice(0, 3);
+  const seen = new Set(), target = w => nfc(k === "j" ? w.fi : w.jra);
+  return (same.length ? same : list).filter(w => !seen.has(target(w)) && seen.add(target(w))).slice(0, 3);
 }
 
 export function translate(text, from) {
@@ -89,7 +84,7 @@ export function translate(text, from) {
       const exact = !marked || INDEX[from].get(key).some(x => spelled(x.w, from, raw.slice(i, i + n).join(" ")));
       if (exact || n === 1) options.push({ n, key, cost: exact ? 1 : 5 });
     }
-    if (from === "f" && !INDEX.f.has(words[i])) { const g = guess(words[i]); if (g) options.push({ n: 1, key: g, cost: 3, guessed: true }); }
+    if (from === "f" && !INDEX.f.has(words[i])) { const g = guess(words[i], raw[i]); if (g) options.push({ n: 1, key: g, cost: 3, guessed: true }); }
     options.push({ n: 1, key: null, cost: 10 });
     best[i] = options.map(o => ({ ...o, cost: o.cost + best[i + o.n].cost })).reduce((a, b) => (b.cost < a.cost ? b : a));
   }
