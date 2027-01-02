@@ -110,7 +110,7 @@ export function finnish(parts, short, question) {
     else if (j === "kiăng kơ" && i && (P[nfc(parts[i - 1].src)] || /(^| )ƀu$/.test(nfc(parts[i - 1].src)))) open.push({ src: "kiăng", words: [{ fi: "haluta", jra: "kiăng" }] });
     else if (parts.length > 1 && j === "ƀu hơmâo") open.push({ src: "ƀu", words: p.words }, { src: "hơmâo", words: p.words });
     else if (parts.length > 1 && m && p.words[0] && headVerb(short(p.words[0]))) open.push({ src: "hơmâo", words: p.words }, { src: m[1], words: p.words });
-    else if (j === "brơi kơ" && next && !parts.slice(0, i).some(x => x.words[0] && headVerb(short(x.words[0])))) open.push({ src: "brơi", words: [{ fi: "antaa", jra: "brơi" }] }, { src: "kơ", words: p.words });
+    else if (j === "brơi kơ" && next && !parts.slice(0, i).some(x => x.words[0] && headVerb(short(x.words[0])))) open.push({ src: "brơi", words: [{ fi: "antaa", jra: "brơi" }] }, { src: "kơ", words: [{ fi: "jollekin", jra: "kơ" }] });
     else open.push(p);
   });
   const it = open.map(p => {
