@@ -41,7 +41,7 @@ Apulähde: JBSV 2016 (kinhthanh.httlvn.org, `?v=JBSV`).
 | opettaa / opetus | pơtô / tơlơi pơtô | Ap. t. 1:1 / Ef. 4:14 |
 | julistaa | pơhaih | 1 Joh. 1:5 |
 | luoda | hrih pơjing | 1 Moos. 1:1 |
-| koko maailma | djŏp djang lŏn tơnah | Matt. 24:14 |
+| koko maailma | djŏp djang lŏn tơnah, abih bang lŏn tơnah | Matt. 24:14, Matt. 16:26 |
 | kokoontua yhteen | pơjơnum hrŏm hơbĭt | Ap. t. 1:6 |
 | koota yhteen | pơƀut hrŏm hơbĭt | 1 Moos. 1:10 |
 | yhteys | tơlơi pơgop pơlir | 1 Joh. 1:3, 7 |
@@ -941,7 +941,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Lasten kertomuksia: viisi leipää ja kaksi kalaa (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| viisi leipää | rơma tơlŏ ƀañ tơpŭng | Joh. 6:9 |
+| viisi leipää | rơma tơlŏ ƀañ tơpŭng, rơma klŏ ƀañ tơpŭng | Joh. 6:9, Matt. 16:9 |
 | kaksi pientä kalaa | dua drơi akan anet | Joh. 6:9 |
 | viisituhatta | rơma-rơbâo | Joh. 6:10 |
 | kaksitoista koria | pluh-dua boh bai | Joh. 6:13 |
@@ -2441,7 +2441,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hän ei ole täällä, hän on noussut kuolleista | ñu ƀu dŏ pơ anai dơ̆ng tah! Ñu hơmâo hơdip glaĭ laih | Luuk. 24:6 |
 | miksi etsitte elävää kuolleiden joukosta? | yua hơget ƀing gih hơduah sem mơnuih hơdip amăng anih mơnuih djai lĕ? | Luuk. 24:5 |
 | jää meidän luoksemme | rơkâo kơ ih dŏ glaĭ hăng ƀing gơmơi bĕ | Luuk. 24:29 |
-| ilta tulee | klăm mơmŏt laih | Luuk. 24:29 |
+| ilta tulee | klăm mơmŏt laih, hrơi kơnăm mơmŏt jĕ či truh | Luuk. 24:29, Matt. 16:2 |
 | hän mursi leivän | wŏk ƀañ tơpŭng | Luuk. 24:30 |
 | Herra on todella noussut | sĭt Khua ta hơmâo hơdip glaĭ laih | Luuk. 24:34 |
 | rauha olkoon teidän kanssanne | rơkâo tơlơi rơnŭk rơno̱m dŏ hăng ƀing gih | Luuk. 24:36 |
@@ -8112,7 +8112,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | pudota kuoppaan | lê̆ hĭ pơ amăng luh | Matt. 15:14 |
 | selitä meille | pŏk pơblang brơi bĕ kơ ƀing gơmơi | Matt. 15:15 |
 | vatsa (sisällä) | hlŭng | Matt. 15:17 |
-| ettekö te vielä ymmärrä? | Ƀing gih pô ăt aka ƀu thâo hluh mơ̆n hă? | Matt. 15:16 |
+| ettekö te vielä ymmärrä? | Ƀing gih pô ăt aka ƀu thâo hluh mơ̆n hă?, Ƀing gih aka ƀu thâo hluh ôh hă? | Matt. 15:16, Matt. 16:9 |
 | pahat ajatukset | tơlơi pơmĭn sat ƀai | Matt. 15:19 |
 | murhata | pơdjai mơnuih | Matt. 15:19 |
 | varastaa salaa | klĕ dŏp | Matt. 15:19 |
@@ -8148,6 +8148,65 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | tytär | ană dra | Matt. 15:28 |
 | sairaat | ƀing ruă | Matt. 15:30 |
+
+### Arki: Matteus 16, sää, leipä ja tavarat (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| avain, avaimet | jĕh khuă | Matt. 16:19 |
+| tulee kaunis ilma (pouta) | hrơi či kho̱ng | Matt. 16:2 |
+| taivas on punainen | adai adih mriah | Matt. 16:2 |
+| aikaisin aamulla (aamun aikaan) | ƀơi ưm mơguah | Matt. 16:3 |
+| punainen ja pimeä | mriah hăng kơnăm | Matt. 16:3 |
+| osata selittää, osata tulkita | thâo pơblang | Matt. 16:3 |
+| mennä toiseen paikkaan | nao pơ anih pơkŏn | Matt. 16:4 |
+| järven toisella puolella | ha̱ng ia dơnao gah adih | Matt. 16:5 |
+| olkaa varovaisia, varokaa | Răng pơñen bĕ gih pô | Matt. 16:6 |
+| keskustella keskenään | pơrơklah tơdruă gơñu | Matt. 16:7 |
+| montako koria? | hơdôm bai | Matt. 16:9 |
+| kerätä talteen, kerätä takaisin | duñ glaĭ | Matt. 16:9 |
+| kutsua sivuun, viedä sivuun | iâu ba | Matt. 16:22 |
+| kääntyä ja puhua jollekin | wir glaĭ pơhiăp | Matt. 16:23 |
+| mitä hyötyä? | Hơget kơmlai | Matt. 16:26 |
+| palkka tai rangaistus | gơnam bơni ƀôdah tơlơi pơkơhma̱l | Matt. 16:27 |
+| mitä ihminen on tehnyt | bruă mơnuă ñu hơmâo ngă | Matt. 16:27 |
+
+### Saarna: Matteus 16 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| saddukeukset | ƀing Saddukai | Matt. 16:1 |
+| tehdä ihme | ngă sa tơlơi mơsêh mơyang | Matt. 16:1 |
+| mitä Jumala tekee nyt | tơlơi Ơi Adai hlak ngă amăng rơnŭk anai | Matt. 16:3 |
+| tämän ajan ihmiset | Ƀing mơnuih rơnŭk anai | Matt. 16:4 |
+| profeetta Joona | pô pơala Yônah | Matt. 16:4 |
+| fariseusten hapatus | tơpơi ƀing Pharisai | Matt. 16:6 |
+| teillä on vähän uskoa, te vähäuskoiset | Ƀing gih hơmâo tơlơi đaŏ anet biă mă | Matt. 16:8 |
+| kuka minä teidän mielestänne olen? | ƀing gih laĭ Kâo jing hlơi lĕ? | Matt. 16:15 |
+| Simon Pietari | Simôn Pêtrôs | Matt. 16:16 |
+| profeetta Elia | pô pơala Êliyah | Matt. 16:14 |
+| profeetta Jeremia | pô pơala Yirmeyah | Matt. 16:14 |
+| Filippoksen Kesarea | Kaisarea Philip | Matt. 16:13 |
+| elävä Jumala (elää ikuisesti) | Pô hơdip hlŏng lar | Matt. 16:16 |
+| olet onnellinen, olet autuas | Mơyŭn hiam yơh kơ ih | Matt. 16:17 |
+| kallioperustus | atur boh pơtâo | Matt. 16:18 |
+| minä rakennan seurakuntani | Kâo či pơdơ̆ng đĭ tơpul ƀing djru đaŏ | Matt. 16:18 |
+| seurakunta (uskovien joukko) | tơpul ƀing djru | Matt. 16:18 |
+| kuoleman valta | tơlơi dưi mơyang tơlơi djai | Matt. 16:18 |
+| taivasten valtakunnan avaimet | jĕh khuă Dêh Čar Ơi Adai | Matt. 16:19 |
+| sitoa, kieltää | ƀuăh khă | Matt. 16:19 |
+| päästää, sallia | pŏk brơi | Matt. 16:19 |
+| kärsiä paljon | tŭ tơlơi tơnap tap lu | Matt. 16:21 |
+| herättää kuolleista, tehdä eläväksi | pơhơdip glaĭ | Matt. 16:21 |
+| mene pois minun luotani | Đuaĭ hĭ bĕ mơ̆ng Kâo | Matt. 16:23 |
+| ihmisestä, ei Jumalasta | kơnơ̆ng mơ̆ng mơnuih đôč | Matt. 16:23 |
+| seurata minua | đuaĭ tui Kâo | Matt. 16:24 |
+| luopua omasta tahdostaan, kieltää itsensä | hơngah hĭ bĕ tơlơi ñu pô kiăng | Matt. 16:24 |
+| ottaa ristinsä | glăm mă bĕ kơyâo bơrơkal ñu pô | Matt. 16:24 |
+| pelastaa oma elämänsä | pơklaih hĭ tơlơi hơdip ñu pô | Matt. 16:25 |
+| kadottaa oma elämänsä | rơngiă hĭ tơlơi hơdip ñu pô | Matt. 16:25 |
+| oikea elämä, todellinen elämä | tơlơi hơdip sĭt | Matt. 16:25 |
+| Isäni kirkkaudessa | amăng tơlơi ang yang Ama Kâo | Matt. 16:27 |
+| enkelit | ƀing ling jang hiam | Matt. 16:27 |
+| jokaiselle hänen tekojensa mukaan | kơ rĭm čô mơnuih tui hăng bruă | Matt. 16:27 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
