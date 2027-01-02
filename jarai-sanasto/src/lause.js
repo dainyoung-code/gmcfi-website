@@ -18,11 +18,11 @@ const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi mi
 const BREAK = set("ja mutta koska että jos kun sillä vai tai");
 const THIS = Object.fromEntries([..."tämä tämän tätä tässä tällä tähän".split(" ").map(f => [fold(f), "anai"]), ..."tuo tuon tuota tuossa tuolla se sen siinä siihen".split(" ").map(f => [fold(f), "anŭn"])]);
 const ADJ = set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas sokea kuuro kallis helppo vaikea väsynyt nälkäinen janoinen rohkea kypsä kipeä laiska ahkera viisas tyhmä leveä kapea matala syvä sileä liukas vihreä sininen tuore lihava laiha vapaa nopea hidas");
-export const VERBS = set("lopettaa leikata istuttaa munia säilyttää laittaa lainata palauttaa pelata siivota hakata vuokrata palkata parantua nukahtaa suuttua suudella tunnustaa julistaa kumartua erota pysähtyä särkyä syntyä kadota pudota kaatua herättää pukea riisua kaivaa peittää täyttää tavata piilottaa kysellä luvata kokea kärsiä sammuttaa lakaista täytyä kuulua loistaa puhaltaa jäädä kutoa puuttua mennä tulla tehdä nähdä antaa haluta voida syödä juoda saada sanoa tietää puhua kertoa kysyä vastata kuulla kuunnella lähteä kävellä istua seisoa nukkua herätä odottaa etsiä löytää ottaa tuoda viedä avata sulkea jättää hylätä unohtaa muistaa oppia opettaa lukea kirjoittaa rakastaa luottaa uskoa rukoilla siunata auttaa kiittää ylistää iloita itkeä nauraa laulaa maksaa ostaa myydä jakaa heittää lyödä sitoa kuolla elää palata kääntyä seurata asua pyytää tuntea kantaa armahtaa pelastaa katsoa kutsua pestä ymmärtää parantaa kastaa leikkiä tanssia keittää paistaa rakentaa korjata lähettää näyttää hoitaa levätä juosta pelätä palvella vihata voittaa tarvita totella kokoontua kalastaa metsästää kylvää kasvaa käydä työskennellä matkustaa opiskella");
+export const VERBS = set("kaivata lopettaa leikata istuttaa munia säilyttää laittaa lainata palauttaa pelata siivota hakata vuokrata palkata parantua nukahtaa suuttua suudella tunnustaa julistaa kumartua erota pysähtyä särkyä syntyä kadota pudota kaatua herättää pukea riisua kaivaa peittää täyttää tavata piilottaa kysellä luvata kokea kärsiä sammuttaa lakaista täytyä kuulua loistaa puhaltaa jäädä kutoa puuttua mennä tulla tehdä nähdä antaa haluta voida syödä juoda saada sanoa tietää puhua kertoa kysyä vastata kuulla kuunnella lähteä kävellä istua seisoa nukkua herätä odottaa etsiä löytää ottaa tuoda viedä avata sulkea jättää hylätä unohtaa muistaa oppia opettaa lukea kirjoittaa rakastaa luottaa uskoa rukoilla siunata auttaa kiittää ylistää iloita itkeä nauraa laulaa maksaa ostaa myydä jakaa heittää lyödä sitoa kuolla elää palata kääntyä seurata asua pyytää tuntea kantaa armahtaa pelastaa katsoa kutsua pestä ymmärtää parantaa kastaa leikkiä tanssia keittää paistaa rakentaa korjata lähettää näyttää hoitaa levätä juosta pelätä palvella vihata voittaa tarvita totella kokoontua kalastaa metsästää kylvää kasvaa käydä työskennellä matkustaa opiskella");
 const LOCAL = /(ssa|ssä|sta|stä|lla|llä|lta|ltä|lle|ona|önä|ksi|[aeiouyäö]h[aeiouyäö]n|aan|ään|een|iin|oon|öön|uun|yyn|seen)((ni|si|nsa|nsä|mme|nne)?)$/;
 
 // Sijapääte → jarain etusana (amăng sang = talossa, mơ̆ng plei = kylästä, pơ sang = kotiin). "-lla" vain paikoille ja ajoille.
-const PLACE = set("pelto puutarha"), ON = set("joki ranta tie vuori pöytä järvi meri katto sänky"), TIME = set("yö päivä aamu ilta talvi kesä viikko");
+const PLACE = set("pelto puutarha piha"), ON = set("joki ranta tie vuori pöytä järvi meri katto sänky"), TIME = set("yö päivä aamu ilta talvi kesä viikko");
 const bases = it => fold(it.p.words[0].fi.replace(/\([^)]*\)/g, "")).split(/[,/;]/).map(x => x.trim());
 // "maan" ja "puun" ovat genetiivejä, "minulle" ei ole paikka
 const local = it => LOCAL.test(low(it.raw)) && !(it.p?.words.length && bases(it).some(b => fold(it.raw) === b + "n")) && !/^(minu|sinu|häne|mei|tei|hei|kaik)/.test(low(it.raw));
@@ -100,6 +100,8 @@ export function inOrder(parts, short, question) {
     if (n && has(it, "nousta ylos") && n.f === "kuolleista") go("hơdip glaĭ mơ̆ng mơnuih djai");
     if (n && it.k === "v" && has(it, "menna") && n.f === "naimisiin") go("pơdŏ rơkơi bơnai");
     if (n && has(it, "aurinko") && n.f === "paistaa") { n.t = "pơčrang"; n.k = "v"; }
+    // ovi on auki → bah amăng pŏk hĭ, ovi on kiinni → krư̆ hĭ
+    if (/^(auki|lukossa|kiinni)$/.test(it.f) && /^(on|oli|ovat)$/.test(items[i - 1]?.f)) { items[i - 1].t = it.f === "auki" ? "pŏk hĭ" : it.f === "lukossa" ? "krư̆ kăl hĭ" : "krư̆ hĭ"; items[i - 1].k = "x"; items.splice(i, 1); i--; continue; }
     if (it.f === "ennen" && n && ["n", "a"].includes(n.k)) it.t = "hlâo kơ";
     if (it.k === "v" && has(it, "saada") && n?.k === "v" && /[aä]$/.test(low(n.raw))) it.t = "dưi";
     // vanha ihminen = tha, vanha tavara = hơđăp
@@ -186,7 +188,7 @@ function oneClause(c, question) {
       if (/^(olen|olet|on|olemme|olette|ovat|oli|olin|ole|olenko|oletko|onko)$/.test(it.f) && (c.slice(0, i).some(x => x.f === "missa") || (next && ((next.k !== "a" && local(next)) || /^(täällä|siellä|tässä|missä)/.test(low(next.raw)))))) { res.push({ ...it, t: "dŏ" }); continue; }
     }
     // kiitän Jumalaa → kâo bơni kơ Ơi Adai
-    res.push(/^bơni( hơơč)?$/.test(it.t) && next && (next.k === "n" || next.f in PRON) ? { ...it, t: it.t + " kơ" } : it);
+    res.push(/^(bơni( hơơč)?|khăp kiăng)$/.test(it.t) && next && (next.k === "n" || next.f in PRON) ? { ...it, t: it.t + " kơ" } : it);
   }
   if (ask && !tail.includes("lĕ")) tail.push("lĕ");
   else if (question && !tail.includes("hă") && res.some(x => x.k === "v")) tail.push("hă");

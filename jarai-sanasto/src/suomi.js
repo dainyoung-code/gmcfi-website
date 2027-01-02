@@ -65,6 +65,8 @@ export const FORMS = {
   "koska": "tähden takia",
   "katkaista, leikata": "leikkaa leikkaan leikkaat leikkasi",
   "kuume": "kuumetta",
+  "kaivata": "kaipaan kaipaat kaipaa kaipaamme kaipaavat ikävöin", "tarvita": "tarvitsen tarvitset tarvitsee tarvitsemme tarvitsette tarvitsevat tarvitsetko", "seurakunta": "kirkko kirkon kirkkoon kirkossa kirkosta kirkolle kirkkoa", "kärryt, vaunut, ajoneuvo": "auto auton autoa autolla autossa autoon autosta autot",
+  "voikaa hyvin": "näkemiin hyvästi", "tervehdys sinulle": "hei moi terve", "olla auki": "auki avoinna", "olla lukossa": "lukossa",
   "pää": "päätä", "muta": "mutaan", "riita": "riitaan", "sade": "sataa satoi sateen",
 };
 // Nämä näyttävät toiselta sanalta, mutta tarkoittavat muuta: ei arvata. (Kirjoitettu ilman ä- ja ö-pisteitä.)

@@ -7613,6 +7613,15 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | pudota maahan | lê̆ ƀơi lŏn | 2 Sam. 17:12 |
 | luopua, jättää taakse | lui hĭ | Sananl. 17:14 |
 
+### Pikkusanat: haettuja arjen sanoja (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kaivata, ikävöidä | khăp kiăng | Fil. 1:8 |
+| tarvita | kơƀah kiăng | Tuom. 19:19 |
+| piha | tơdron sang | 2 Sam. 17:18 |
+| olla auki, avautua | pŏk hĭ | Ap. t. 16:26 |
+| olla lukossa, lukittu | krư̆ kăl | Joh. 20:19 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
