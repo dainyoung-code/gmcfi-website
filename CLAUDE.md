@@ -18,6 +18,7 @@ Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-san
 - Raamatun ääni (bible.com/audio-bible/894): sovelluksessa on vain linkki. Ääntä ei ladata eikä leikata sanoiksi ilman oikeudenomistajan lupaa.
 - `src/lause.js`: suomi → jarai -luonnoksen sanajärjestys (kielto ƀu … ôh, omistaja sanan jälkeen, adjektiivi sanan jälkeen, etusanat amăng/pơ/mơ̆ng). Lisää sääntö vain, jos malli näkyy sanaston lauseissa.
 - `src/suomeksi.js`: jarai → suomi -luonnos (verbien ja sijojen taivutus, kielto, omistusliitteet). Molemmat luonnokset ovat luonnoksia: pidä varoitusteksti näkyvissä.
+- Mennyt aika: jaraissa verbi ei muutu. `suomeksi.js` taivuttaa menneeseen aikaan (PAST, `pastStem`) vain, kun lauseessa on eilen, viime vuonna, … sitten tms.
 - Aihe "Verbit" kokoaa verbit kaikista aiheista (`isVerbEntry` tiedostossa `src/suomeksi.js`). Uusi verbi tulee mukaan itsestään; jos väärä sana näkyy listalla, lisää se listaan LOOKS.
 - Vercelin ilmaisessa paketissa on raja julkaisuille vuorokaudessa (täyttyi 2.1.2027: "Deployment rate limited"). Jokainen push tekee kaksi julkaisua, joten kokoa monta sanaerää yhteen pushiin.
 - Käyttäjän liittämä Raamatun luku: lisää siitä sanat ja lyhyet ilmaukset, älä koko jakeita. Matt. 15, Matt. 16, Luuk. 14, Ap. t. 19, Sananl. 31, Ps. 4, Laul. l. 4 ja 1 Moos. 1 on käyty läpi.
