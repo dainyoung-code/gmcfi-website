@@ -78,6 +78,10 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 .back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--night);font-weight:600;font-size:15px}
 .title{font-size:24px;margin:2px 0 4px}
 
+.fix{margin-top:18px}.fix .acts{margin-top:10px}
+.fix label{display:block;font-size:15px;font-weight:600}
+.fix textarea{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:18px;color:var(--ink);background:var(--card);border:1px solid #8A90A0;border-radius:10px;padding:10px 12px;resize:vertical}
+.fix .own{font-size:16px;overflow-wrap:anywhere}.fix .msg{font-size:14px;color:var(--soft);min-height:20px;margin-top:6px}
 .more{padding:22px 0;display:flex;flex-wrap:wrap;gap:10px}
 a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .btn:disabled{opacity:.45;cursor:default}

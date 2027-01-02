@@ -5,6 +5,7 @@ import { inOrder } from "./lause.js";
 import { finnish } from "./suomeksi.js";
 import { play, soundUrl, stopPlaying } from "./sound.js";
 import Recorder from "./Recorder.jsx";
+import Fix from "./Fix.jsx";
 import "./app.css";
 
 const STEP = 60;
@@ -169,6 +170,7 @@ function Translator({ q, dir, savedIds, onOpen, onSave }) {
             </li>))}</ul>}
         </section>
       )}
+      <Fix q={q} dir={dir} draft={res.whole ? target(res.whole[0]) : known ? draft.map(x => x.t).join(" ") : ""} />
       {others.length > 0 && <section className="like"><h2>Samanlaisia sanastossa</h2><List items={others} dir={dir} savedIds={savedIds} onOpen={onOpen} onSave={onSave} /></section>}
     </>
   );
