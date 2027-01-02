@@ -105,7 +105,7 @@ export function inOrder(parts, short, question) {
   // haluan kotiin → kiăng nao pơ sang
   for (let i = 1; i < items.length; i++) if (/^kotiin$/.test(items[i].f) && /^halua/.test(items[i - 1].f)) { items[i] = { ...items[i], t: "nao pơ sang", k: "x" }; }
   // vanhempi kuin minä → tha hloh kơ kâo, paras → hiam hloh
-  const MORE = { vanhempi: "tha hloh", isompi: "prŏng hloh", suurempi: "prŏng hloh", pienempi: "anet hloh", kovempaa: "kơtang hloh", parempi: "hiam hloh", paras: "hiam hloh", vahvempi: "kơtang hloh" };
+  const MORE = { vanhempi: "tha hloh", isompi: "prŏng hloh", suurempi: "prŏng hloh", pienempi: "anet hloh", kovempaa: "kơtang hloh", parempi: "hiam hloh", paras: "hiam hloh", suurin: "prŏng hloh", vahvempi: "kơtang hloh" };
   items.forEach((it, i) => { const w = MORE[it.f]; if (w && !(it.f === "vanhempi" && i === items.length - 1 && i === 0)) { it.t = w; it.k = "x"; it.miss = false; const n = items[i + 1]; if (n?.f === "kuin") { n.t = "kơ"; n.k = "x"; n.miss = false; } } });
   // kuinka monta ihmistä → hơdôm čô mơnuih
   if (/^kuinka( monta| paljon)?$/.test(items[0]?.f)) { const k = items.findIndex(x => /(^| )ihmis/.test(x.f)); if (k > 0 && k <= 2) { items[k].t = "mơnuih"; items[k].k = "n"; items[k].miss = false; items[0].t = "hơdôm čô"; items[0].miss = false; items.splice(1, k - 1); } }
@@ -135,6 +135,12 @@ export function inOrder(parts, short, question) {
     const put = (t, k = "x") => { it.t = t; it.k = k; it.miss = false; };
     // talossamme ei ole vettä → amăng sang ƀing gơmơi ƀu hơmâo ia ôh
     if (it.f === "ole" && items[i - 1]?.f === "ei" && i > 1 && n && n.k !== "a" && n.k !== "v" && /(ssa|ssä|lla|llä)(ni|si|mme|nne|nsa|nsä)?$/.test(low(items[0].raw)) && !(items[0].f in HAVE)) { it.t = "hơmâo"; if (/^(lapse|isa|aiti|aidi|velje|ihmise|miehe|naise|pojal|tyto)/.test(items[0].f)) items[0].p = { ...items[0].p, guessed: false }; }
+    if (/^(alkaa|alkavat|alkoi)$/.test(low(it.raw)) && i > 0) { it.f = it.f + "_"; mk(it, "čơdơ̆ng", "v"); }
+    if (it.f === "kastettiin" || (it.f === "kasteelle" && i > 0)) { if (it.f === "kasteelle" && /^(men|mene|menna)/.test(items[i - 1].f)) items[i - 1].t = ""; mk(it, "tŭ baptem", "v"); it.p = { ...it.p, guessed: false }; }
+    if (it.f === "sairaiden") { put("ƀing ruă", "n"); it.p = { ...it.p, guessed: false }; }
+    if (it.f === "taivaan" && i > 0 && /^(lo|tek)/.test(items[i - 1].f)) put("adai");
+    if (it.f === "ylos" && /^nouss/.test(items[i - 1]?.f || "")) put("");
+    if (/^armahta|^armahd/.test(it.f) && i > 0) mk(it, "pap", "v");
     if (it.f === "keita" && i === 0 && n) mk(it, "hơtŭk", "v");
     if (/^(halaa|halaan)$/.test(it.f)) mk(it, "kuar", "v");
     if (it.f === "toivon" && i > 0 && /^(anta|anto|minu|sinu|hane|meil|heil)/.test(items[i - 1].f) && items.some(x => /^(anta|anto)/.test(x.f))) put("tơlơi čang rơmang", "x");
@@ -167,6 +173,8 @@ export function inOrder(parts, short, question) {
   if (items.length === 2 && items[1].f === "palaa" && /^(talo|metsa|puu|kirkko|kyla|pelto)$/.test(items[0].f)) return [{ t: "apui ƀơ̆ng" }, { t: items[0].t }];
   if (items[0]?.f === "joka" && items[1]?.k === "v") { items[0].t = "hlơi pô"; }
   const pair = (a, b, t, k = "v") => { for (let i = 0; i + 1 < items.length; i++) if (a.test(items[i].f) && b.test(items[i + 1].f)) { items[i] = { ...items[i], t, k, miss: false }; items.splice(i + 1, 1); } };
+  // kello kymmenen → pluh mông, kello on viisi → rơma mông
+  { const k = items.findIndex(x => x.f === "kello"); if (k >= 0) { const q = /^on$/.test(items[k + 1]?.f) ? k + 2 : k + 1, nu = items[q]; if (nu && !nu.miss && /^(yksi|kaksi|kolme|nelja|viisi|kuusi|seitseman|kahdeksan|yhdeksan|kymmenen|yksitoista|kaksitoista)$/.test(nu.f)) { nu.t += " mông"; nu.k = "x"; items.splice(k, q - k); } } }
   pair(/^(olen|olemme|olet|olette|on|ovat)$/, /^perilla$/, "truh laih"); pair(/^myohaan$/, /^illalla$/, "amăng klăm", "x"); pair(/^(tulen|tulet|tulee|tulemme|tulevat|tule|tuli|tulivat|tulin)$/, /^takaisin$/, "wơ̆t glaĭ"); pair(/^maistu/, /^hyvalta$/, "jing jơma̱n"); pair(/^mihin$/, /^aikaan/, "hơbĭn", "x"); pair(/^(olen|olet|on|olemme|olette|ovat)$/, /^naimisissa$/, "hơmâo sang anŏ laih"); pair(/^jotain$/, /^syotavaa$/, "gơnam ƀơ̆ng", "n");
   if (/^(mina )?olen pahoillani$/.test(items.map(x => x.f).join(" "))) return [{ t: "rơkâo pap mơñai" }];
   if (items.length === 2 && items[0].f === "minua" && /^pelottaa$/.test(items[1].f)) return [{ t: "kâo huĭ" }];
@@ -187,7 +195,7 @@ export function inOrder(parts, short, question) {
     if (/^sisaan$/.test(it.f) && pr && /^(tul|men)/.test(pr.f)) { pr.t = /^tul/.test(pr.f) ? "mŭt rai" : "mŭt nao"; set_(""); }
     if (it.f === "kauniisti") set_("hiam");
     const tens = { kymmenen: "pluh", kaksikymmenta: "duapluh", kolmekymmenta: "klâopluh", neljakymmenta: "pă̱pluh", viisikymmenta: "rơmapluh", kuusikymmenta: "nămpluh", seitsemankymmenta: "tơjuhpluh", kahdeksankymmenta: "sapănpluh", yhdeksankymmenta: "duapănpluh" }[it.f];
-    if (tens) set_(tens);
+    if (tens && !/ mông$/.test(it.t)) set_(tens);
   });
   // olen kolmekymmentä vuotta vanha, hän täyttää kymmenen vuotta → hơmâo … thŭn laih
   const yr = items.findIndex(x => x.f === "vuotta");
@@ -247,7 +255,7 @@ export function inOrder(parts, short, question) {
   flush(question && !items.withWho);
   if (items.withWho) out.push({ t: items.withWho === true ? "hăng hlơi" : items.withWho }, { t: "lĕ" });
   if (items.bee && !out.some(x => /(^| )bĕ$/.test(x.t))) out.push({ t: "bĕ" });
-  if (items.length <= 4 && items.some(x => /^ƀu hơmâo hlơi pô$|^anăm /.test(x.t)) && !out.some(x => /(^| )ôh$/.test(x.t))) out.push({ t: "ôh" });
+  if (items.length <= 4 && items.some(x => /^ƀu \S|^anăm /.test(x.t)) && !out.some(x => /(^| )ôh$/.test(x.t))) out.push({ t: "ôh" });
   return out;
 }
 function oneClause(c, question) {
