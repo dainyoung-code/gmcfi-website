@@ -7833,6 +7833,76 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | ostaa joltakulta | blơi mơ̆ng | 3 Moos. 25:15 |
 | mistä sinä tulet (lyhyt) | mơ̆ng pă ih rai | Joh. 19:9 |
 
+### Arki: Lyhyitä lauseita: neljäs erä Raamatun lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| köyhä ihminen | mơnuih ƀun rin | Sananl. 31:20 |
+| ylpeä ihminen | mơnuih pơgao | Ps. 73:3 |
+| makeampi | mơmĭh hloh | Ps. 19:10 |
+| iloita aina | mơak nanao | Fil. 4:4 |
+| tulla sisälle | mŭt rai | Est. 6:5 |
+| ottaa ja syödä | mă ƀơ̆ng | Matt. 26:26 |
+| kuulua Jumalalle | lŏm kơ Ơi Adai | Ilm. 7:10 |
+| tämä malja, tämä kuppi | kơčŏk anai | 1 Kor. 11:25 |
+| vahvistua, tulla vahvemmaksi | kơtang tui | Tuom. 4:24 |
+| hyvin kovasti, hyvin voimakkaasti | kơtang biă mă | 2 Kun. 20:3 |
+| haluta vain | kơnơ̆ng kiăng | 1 Sam. 8:3 |
+| haluta tietää, haluta tuntea | kiăng kơ thâo | Fil. 3:10 |
+| haluta lähteä | kiăng kơ nao | 1 Tess. 2:18 |
+| haluta tavata | kiăng kơ bưp | Joh. 12:21 |
+| haluta elää | kiăng kơ hơdip | Joh. 6:68 |
+| on ilta, ilta pimenee | klăm mơmŏt | Luuk. 24:29 |
+| kolme vuotta | klâo thŭn | Gal. 1:18 |
+| kolme kuukautta | klâo blan | 2 Moos. 2:2 |
+| oikea tie | jơlan djơ̆ | Jes. 30:21 |
+| lähempi, lähin | jĕ hloh | 4 Moos. 27:11 |
+| puhdas sielu, puhdas mieli | jua rơgoh | 1 Moos. 20:5 |
+| olla vanha | jing tha | 1 Sam. 8:5 |
+| olla vahva | jing kơtang | Laul. l. 8:6 |
+| maistua hyvältä | jing jơma̱n | Sananl. 24:13 |
+| kutsua tänne | iâu rai | 1 Kun. 1:28 |
+| kuunnella ja totella (jotakuta) | hơmư̆ tui | Sananl. 23:22 |
+| kuunnella tarkkaan | hơmư̆ pơñen | Luuk. 9:44 |
+| saada takaisin | hơmâo glaĭ | 1 Sam. 30:12 |
+| on rahaa, omistaa rahaa | hơmâo prăk | Ap. t. 19:24 |
+| elää yksin, yksinään | hơjăn păn | Saarn. 4:8 |
+| mitä tapahtui | hơget tơlơi truh | 1 Sam. 4:16 |
+| etsiä ruokaa | hơduah gơnam ƀơ̆ng | Luuk. 9:12 |
+| syödä yhdessä ruokaa | huă hrŏm | Ap. t. 1:4 |
+| yötä päivää, päivällä ja yöllä | hrơi hăng mlam | Ps. 42:3 |
+| oppinut paljon | hrăm lu | Ap. t. 18:24 |
+| kirje lähetettäväksi | hră mơit | Esra 4:11 |
+| samalla tavalla, noin | hrup hăng anŭn | 1 Moos. 44:17 |
+| totella jotakuta | gưt tui | Mark. 4:41 |
+| rakas ystävä | gơyut khăp | 1 Joh. 4:7 |
+| herkullinen ruoka (lyhyt) | gơnam ƀơ̆ng jơma̱n | Sananl. 18:8 |
+| kaunis koru, koristeet | gơnam pơhrôp | Jes. 61:10 |
+| kulkea tästä läpi | găn nao | 4 Moos. 20:20 |
+| yrittää (tehdä jotakin) | gir kiăng | Tit. 3:12 |
+| parantua, voida parantua | dưi suaih | 1 Piet. 2:24 |
+| saada tehdä työtä | dưi mă bruă | Luuk. 13:14 |
+| voida auttaa | dưi djru | Hepr. 2:18 |
+| seisoa täällä | dŏ dơ̆ng pơ anai | 1 Moos. 24:31 |
+| olla turvassa | dŏ rơnŭk rơnua | 2 Sam. 18:29 |
+| olla nukkumassa | dŏ pĭt | Mark. 5:39 |
+| olla kaukana jostakin | dŏ ataih mơ̆ng | 1 Moos. 35:16 |
+| molemmilla puolilla, molemmat | dua gah | 2 Sam. 9:3 |
+| toisen kerran | tal dua dơ̆ng | Hepr. 9:28 |
+| ajallaan, oikeaan aikaan (lyhyt) | djơ̆ mông | Saarn. 10:17 |
+| kaikkialla maailmassa | djŏp lŏn tơnah | 1 Moos. 11:8 |
+| kiittää aina | bơni nanao | Kol. 3:15 |
+| kirkas ja selvä | bơngač rơđah | Ap. t. 22:11 |
+| Jumalan työ | bruă Ơi Adai | Jes. 61:6 |
+| tämä työ | bruă anai | Neh. 6:3 |
+| se työ | bruă anŭn | 2 Kor. 8:11 |
+| puun hedelmä | boh kơyâo | 1 Moos. 3:6 |
+| viikuna | boh hra | 1 Sam. 25:18 |
+| ostaa vähän | blơi ƀiă | 1 Moos. 44:25 |
+| odottaa aamua (toivoen) | dŏ čang | Ps. 130:6 |
+| kumpi, kuka heistä | hlơi pô amăng | 2 Kun. 9:5 |
+| ottaa vastaan vieras iloiten | mơak ju̱m | Job 31:32 |
+| lähettää terveisiä (lyhyt) | mơit hiăp kơkuh | Room. 16:21 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 

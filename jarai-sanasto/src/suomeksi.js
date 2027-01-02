@@ -207,7 +207,8 @@ export function finnish(parts, short, question) {
     if (x.kind === "v") {
       if (!who && !verbDone && !command && i > 0 && !/^(jotta|ja|tai|kun|jos|että)$/.test(prev?.t)) who = 3;
       const lastWas = lastVerb;
-      lastVerb = x.t.split(" ")[0];
+      const ws = x.t.split(" ");
+      lastVerb = isVerb(ws.at(-1)) ? ws.at(-1) : ws[0]; // voida auttaa → auttaa sinua
       // ñu nao laih → hän on mennyt
       if (!verbDone && !neg && !command && who && n?.j === "laih" && !/^(olla|täytyä|voida|haluta)/.test(x.t)) {
         say(conj("olla", who)); say(who > 3 ? conjAll(x.t, "nut").replace(/[uy]t\b/, "eet") : conjAll(x.t, "nut")); verbDone = true; i++; continue;
