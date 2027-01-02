@@ -263,7 +263,7 @@ export function finnish(parts, short, question) {
         if (kg) continue;
       }
     }
-    if (x.j === "hăng" && n?.kind === "v" && (prev?.kind === "v" || prev?.j === "bĕ")) { say("ja"); verbDone = false; lastVerb = ""; continue; }
+    if (x.j === "hăng" && n?.kind === "v" && (prev?.kind === "v" || prev?.j === "bĕ")) { say("ja"); verbDone = false; lastVerb = ""; if (command && !it[0].j.match(/^(kâo|ih|ñu)$/)) who = 0; continue; }
     if (x.j === "ơ" && n && /^(Jumala|Jeesus|Herra|[a-zäö]+)$/.test(n.t) && n.kind !== "v") { say("oi"); say(n.t); i++; continue; }
     // brơi kâo nao → anna minun mennä
     if (i === 0 && x.j === "brơi" && n?.kind === "p" && it[2]?.kind === "v") { say("anna"); say(P[n.j][2]); say(it[2].t); verbDone = true; who = 2; lastVerb = it[2].t; i = 2; continue; }
