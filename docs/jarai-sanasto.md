@@ -7132,7 +7132,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | maa, maan pinta | tơnah | Joona 1:9 |
 | pelto, viljelys | hơma | Sananl. 31:16 |
 | maa, valtio | čar | Matt. 28:19 |
-| meri | rơsĭ | 2 Moos. 14:22 |
+| meri | rơsĭ, Ia Rơsĭ | 2 Moos. 14:22, 1 Moos. 1:10 |
 | ranta, reuna | ha̱ng | Joh. 6:25 |
 | olento, eläin | mơnơ̆ng | 1 Moos. 6:20 |
 | keppi, tikku | gai | 2 Moos. 4:2 |
@@ -8363,6 +8363,61 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | tuomita oikein | phat kơđi djơ̆ hơnơ̆ng | Sananl. 31:9 |
 | puolustaa köyhiä | Pơgang brơi bĕ kơ tơlơi dưi găl djơ̆ ƀing ƀun rin | Sananl. 31:9 |
 | kuningas Lemuel | pơtao Lemuel | Sananl. 31:1 |
+
+### Arki: 1. Mooseksen kirja 1, luonto ja eläimet (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| taivas ja maa | adai laih anŭn lŏn tơnah | 1 Moos. 1:1 |
+| autio ja tyhjä | sŭl kŭl hông hang | 1 Moos. 1:2 |
+| ei ole muotoa | ƀu hơmâo rup | 1 Moos. 1:2 |
+| valo | tơlơi bơngač | 1 Moos. 1:3 |
+| tulkoon valo! | Brơi hơmâo tơlơi bơngač | 1 Moos. 1:3 |
+| erottaa toisistaan, jakaa erilleen | pơkăh pơpha | 1 Moos. 1:4 |
+| tuli ilta ja tuli aamu | Klăm rơgao laih anŭn mơguah rai | 1 Moos. 1:5 |
+| ensimmäinen päivä | hrơi tal sa | 1 Moos. 1:5 |
+| toinen päivä | hrơi tal dua | 1 Moos. 1:8 |
+| kolmas päivä | hrơi tal klâo | 1 Moos. 1:13 |
+| neljäs päivä | hrơi tal pă̱ | 1 Moos. 1:19 |
+| viides päivä | hrơi tal rơma | 1 Moos. 1:23 |
+| taivaankansi, taivaan kaari | kuăl hŏng | 1 Moos. 1:6 |
+| vesi alapuolella | ia gah yŭ | 1 Moos. 1:7 |
+| vesi yläpuolella | ia gah ngŏ | 1 Moos. 1:7 |
+| kuiva paikka, kuiva maa | anih thu | 1 Moos. 1:9 |
+| kasvit, puut ja ruohot | kơyâo pơtâo | 1 Moos. 1:11 |
+| siemen, siemenet | sar pơjĕh | 1 Moos. 1:11 |
+| hedelmät, joissa on siemeniä | boh čroh hơmâo pơjĕh | 1 Moos. 1:12 |
+| lajinsa mukaan | tui hluai hăng djuai | 1 Moos. 1:12 |
+| vuodenajat, päivät ja vuodet | khul bơyan, khul hrơi, khul thŭn | 1 Moos. 1:14 |
+| vuodenajat | khul bơyan | 1 Moos. 1:14 |
+| loistaa maan päälle, valaista maata | pơčrang ƀơi lŏn tơnah | 1 Moos. 1:15 |
+| isompi valo hallitsee päivää (aurinko) | pul prŏng ƀiă git gai hrơi | 1 Moos. 1:16 |
+| pienempi valo hallitsee yötä (kuu) | pul anet ƀiă git gai mlam | 1 Moos. 1:16 |
+| vesieläimet, meren eläimet | mơnơ̆ng mơnuă amăng ia | 1 Moos. 1:26 |
+| isot vesieläimet | mơnơ̆ng mơnuă prŏng | 1 Moos. 1:21 |
+| elävät olennot | mơnơ̆ng mơnuă hơdip | 1 Moos. 1:20 |
+| linnut, lentävät eläimet | djuai thâo pŏr | 1 Moos. 1:20 |
+| taivaan linnut | čim brĭm hăng adai | 1 Moos. 1:26 |
+| lisääntykää | Pơlar lu jai bĕ | 1 Moos. 1:22 |
+| kotieläimet, karja | hlô mơnơ̆ng rong | 1 Moos. 1:24 |
+| villieläimet, metsän eläimet | hlô mơnơ̆ng glai | 1 Moos. 1:24 |
+| matelijat, ryömivät eläimet | hlô mơnơ̆ng rui | 1 Moos. 1:24 |
+| hyönteiset, ötökät | arơ̆ng aruăč | 1 Moos. 1:24 |
+| iso ja pieni | prŏng laih anŭn anet | 1 Moos. 1:26 |
+| tuore ruoho ja vihannekset | rơ̆k hăng añăm tăm mơtah | 1 Moos. 1:30 |
+| mies ja nainen | đah rơkơi laih anŭn đah kơmơi | 1 Moos. 1:27 |
+| niin tapahtui heti | hơmâo kar hăng anŭn mơtam | 1 Moos. 1:7 |
+
+### Saarna: 1. Mooseksen kirja 1 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| luoda taivas ja maa | hrih pơjing adai laih anŭn lŏn tơnah | 1 Moos. 1:1 |
+| Jumalan Henki | Yang Bơngăt Ơi Adai | 1 Moos. 1:2 |
+| liikkua vetten yllä | pơpư̆ pơgơi nao rai ƀơi jơlah ia | 1 Moos. 1:2 |
+| Jumala näki ja iloitsi | Ơi Adai ƀuh tơlơi anŭn, Ñu mơak yơh | 1 Moos. 1:10 |
+| luoda ihminen | hrih pơjing mơnuih | 1 Moos. 1:27 |
+| Jumalan kaltainen | hrup hăng Ơi Adai | 1 Moos. 1:27 |
+| Jumala siunasi heidät | Ơi Adai bơni hiam kơ ƀing gơñu | 1 Moos. 1:28 |
+| hallita kaikkia eläimiä | git gai djŏp hlô mơnơ̆ng | 1 Moos. 1:28 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
