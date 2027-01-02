@@ -2637,7 +2637,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lähettää terveisiä teille | mơit hiăp kơkuh kơ ƀing gih | Room. 16:21 |
 | minäkin lähetän teille terveisiä | kâo ăt pơhiăp kơkuh nao kơ ƀing gih | Room. 16:22 |
 | koko seurakunta lähettää terveisiä | abih bang Sang Ơi Adai Krist mơit tơlơi pơhiăp kơkuh kơ ƀing gih | Room. 16:16 |
-| hyvästellä | pơčơlah tơngan | Ap. t. 20:1 |
+| hyvästellä | pơčơlah tơngan, čum čơlah | Ap. t. 20:1, 1 Kun. 19:20 |
 | puhua jäähyväiset | pơhiăp pơčơlah tơngan | Ap. t. 20 (otsikko) |
 | antakaa minulle anteeksi | rơkâo kơ ƀing gih pap brơi bĕ kơ kâo | 2 Kor. 12:13 |
 | ehkä | năng ai | 2 Kor. 12:19 |
@@ -5602,7 +5602,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Suomi | Jarai | Kohta |
 |---|---|---|
 | nukkua sikeästi | pĭt wơr | 1 Sam. 26:12 |
-| koko yön | abih mlam | Tuom. 16:2 |
+| koko yön | abih mlam, amăng abih mlam | Tuom. 16:2, Luuk. 5:5 |
 | kerran, eräänä päivänä | hơmâo sa hrơi | Tuom. 16:1 |
 | vielä kerran | sa wơ̆t dơ̆ng | Tuom. 16:18 |
 
@@ -7902,6 +7902,45 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kumpi, kuka heistä | hlơi pô amăng | 2 Kun. 9:5 |
 | ottaa vastaan vieras iloiten | mơak ju̱m | Job 31:32 |
 | lähettää terveisiä (lyhyt) | mơit hiăp kơkuh | Room. 16:21 |
+
+### Arki: Lyhyitä lauseita: viides erä Raamatun lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ostaa ruokaa (lyhyt) | blơi gơnam | Joh. 4:8 |
+| repaleiset vaatteet, rikkinäinen paita | ao tơĭ | Jer. 38:12 |
+| vanha kangas | bơnăl so | Jer. 38:12 |
+| älä mene | anăm nao | 2 Kun. 2:16 |
+| mistä paikasta, mikä paikka | anih pă | Job 2:2 |
+| pellolla | amăng đang hơma | Jer. 29:28 |
+| kolmen kuukauden ajan | amăng klâo blan | 2 Moos. 2:2 |
+| koko elämän ajan | amăng abih tơlơi hơdip | Ps. 63:4 |
+| kirjeessä | amăng hră | Neh. 6:6 |
+| kulkea ympäriinsä, kierrellä | rơbat hyu | Ap. t. 17:23 |
+| katsoa tarkasti | lăng pơñen | Ap. t. 17:23 |
+| nouse ylös, nouse | tơgŭ bĕ | Matt. 9:5 |
+| on kylmä ja sataa | hơjan laih anŭn rơŏt | Ap. t. 28:2 |
+| on kuumetta ja kipua | duăm hăng ruă | Ap. t. 28:8 |
+| makea vesi | ia mơmĭh | Jaak. 3:11 |
+| kitkerä vesi, karvas vesi | ia phĭ̱ | Jaak. 3:11 |
+| lihava lammas | triu rơmŏng | Hes. 34:20 |
+| laiha lammas | triu rơwang | Hes. 34:20 |
+| syödä kylläiseksi | ƀơ̆ng tơl trơi | Jes. 44:16 |
+| olla lämpimässä, pysyä lämpimänä | dŏ pơđao | Jaak. 2:16 |
+| elää rauhassa | hơdip rơnŭk rơno̱m | 2 Kor. 13:11 |
+| istua ja itkeä | dŏ be̱r laih anŭn hia | Neh. 1:4 |
+| uusi taivas | adai phrâo | 2 Piet. 3:13 |
+| uusi maa | lŏn tơnah phrâo | 2 Piet. 3:13 |
+| uusi laulu (lyhyt) | adoh phrâo | Ps. 40:3 |
+| kirkas ja puhdas | bơngač hăng rơgoh | Ilm. 19:8 |
+| päivällä ja illalla | hrơi dơ̆ng laih anŭn mơmŏt | Ps. 55:17 |
+| tuuli ja aallot | angĭn hăng jơlah ia | Mark. 4:41 |
+| kaksi kalaa | dua drơi akan | Mark. 6:38 |
+| yksi paimen | sa pô wai | Joh. 10:16 |
+| yksi lauma | sa tơpul triu | Joh. 10:16 |
+| ostaa vähän ruokaa | blơi ƀiă gơnam ƀơ̆ng | 1 Moos. 44:25 |
+| hoitaa kuningasta | răk wai pơtao | 1 Kun. 1:4 |
+| mennä kaupunkiin | mŭt nao pơ plei | Ap. t. 22:10 |
+| kuulla ja tietää | hơmư̆ hăng thâo | Mark. 4:12 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
