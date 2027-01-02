@@ -18,7 +18,7 @@ const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi mi
 const BREAK = set("ja mutta koska että jos kun sillä vai tai");
 const THIS = Object.fromEntries([..."tämä tämän tätä tässä tällä tähän".split(" ").map(f => [fold(f), "anai"]), ..."tuo tuon tuota tuossa tuolla se sen siinä siihen".split(" ").map(f => [fold(f), "anŭn"])]);
 const ADJ = set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas sokea kuuro");
-export const VERBS = set("täytyä kuulua loistaa puhaltaa jäädä kutoa puuttua mennä tulla tehdä nähdä antaa haluta voida syödä juoda saada sanoa tietää puhua kertoa kysyä vastata kuulla kuunnella lähteä kävellä istua seisoa nukkua herätä odottaa etsiä löytää ottaa tuoda viedä avata sulkea jättää hylätä unohtaa muistaa oppia opettaa lukea kirjoittaa rakastaa luottaa uskoa rukoilla siunata auttaa kiittää ylistää iloita itkeä nauraa laulaa maksaa ostaa myydä jakaa heittää lyödä sitoa kuolla elää palata kääntyä seurata asua pyytää tuntea kantaa armahtaa pelastaa katsoa kutsua pestä ymmärtää parantaa kastaa leikkiä tanssia keittää paistaa rakentaa korjata lähettää näyttää hoitaa levätä juosta pelätä palvella vihata voittaa tarvita totella kokoontua kalastaa metsästää kylvää kasvaa käydä työskennellä matkustaa opiskella");
+export const VERBS = set("parantua nukahtaa suuttua suudella tunnustaa julistaa kumartua erota pysähtyä särkyä syntyä kadota pudota kaatua herättää pukea riisua kaivaa peittää täyttää tavata piilottaa kysellä luvata kokea kärsiä sammuttaa lakaista täytyä kuulua loistaa puhaltaa jäädä kutoa puuttua mennä tulla tehdä nähdä antaa haluta voida syödä juoda saada sanoa tietää puhua kertoa kysyä vastata kuulla kuunnella lähteä kävellä istua seisoa nukkua herätä odottaa etsiä löytää ottaa tuoda viedä avata sulkea jättää hylätä unohtaa muistaa oppia opettaa lukea kirjoittaa rakastaa luottaa uskoa rukoilla siunata auttaa kiittää ylistää iloita itkeä nauraa laulaa maksaa ostaa myydä jakaa heittää lyödä sitoa kuolla elää palata kääntyä seurata asua pyytää tuntea kantaa armahtaa pelastaa katsoa kutsua pestä ymmärtää parantaa kastaa leikkiä tanssia keittää paistaa rakentaa korjata lähettää näyttää hoitaa levätä juosta pelätä palvella vihata voittaa tarvita totella kokoontua kalastaa metsästää kylvää kasvaa käydä työskennellä matkustaa opiskella");
 const LOCAL = /(ssa|ssä|sta|stä|lla|llä|lta|ltä|lle|ona|önä|ksi|[aeiouyäö]h[aeiouyäö]n|aan|ään|een|iin|oon|öön|uun|yyn|seen)((ni|si|nsa|nsä|mme|nne)?)$/;
 
 // Sijapääte → jarain etusana (amăng sang = talossa, mơ̆ng plei = kylästä, pơ sang = kotiin). "-lla" vain paikoille ja ajoille.
@@ -53,6 +53,7 @@ function kindOf(p) {
   if (f in PRON || f in NEG || ASK.has(f) || BREAK.has(f) || f in THIS || FUNC.has(f)) return "x";
   const bs = bases({ p });
   if (bs.some(b => VERBS.has(b)) || /^(olla|nousta|kulkea|juosta|matkustaa|huutaa|tehdä|käydä|peloissaan)/.test(low(w.fi))) return "v";
+  if (/^suut[tu]/.test(f) && f !== "suutari") return "v"; // suuttua = hil (vihainen)
   if (bs.some(b => ADJ.has(b)) || ADJ.has(f)) return "a";
   if (bs.some(b => b.includes(" ")) || /^\d/.test(w.fi)) return "x";
   // Nimisana vain, jos muoto on sanan oma taivutusmuoto.
@@ -134,6 +135,8 @@ function oneClause(c, question) {
       if (again && again !== lastWho) res.push({ t: again });
       lastWho = again || lastWho;
       if (first && !hasSubj && !neg) {
+        // lähdetään, rukoilkaamme → ƀing ta … bĕ
+        if (i === 0 && /(kaamme|käämme|[dtlrn]aan|[dtlrn]ään)$/.test(low(it.raw)) && it.p.guessed) { res.push({ t: "ƀing ta" }, it); tail = ["bĕ"]; hasSubj = true; continue; }
         const who = person(it.raw), isBase = it.p.words.length && !it.p.guessed;
         if (who && !isBase) { res.push({ t: who }); hasSubj = true; lastWho = who; }
         else if (i === 0 && !isBase && !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw)) && !/^(on|oli)$/.test(it.f)) tail = ["bĕ"];

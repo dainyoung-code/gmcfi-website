@@ -122,7 +122,7 @@ export function finnish(parts, short, question) {
     else if (j === "sang") { t = "talo"; kind = "n"; }
     else if (headVerb(t)) kind = "v";
     else if (ADJ.has(t)) kind = "a";
-    else if (!t.includes(" ") && nounStem(t) && !/^(ja|ei|nyt|mitä|mikä|kuka|missä|minne|milloin|miksi|kun|jos|että|mutta|tämä|tuo|se|täällä|siellä|tänään|huomenna|eilen|vain|myös|sitten|kaikki|hyvin|paljon|joka|koska|jotta|sekä|mistä|aina|vielä|jo|kanssa|ennen|lopuksi|takaisin|ylös|alas|pois|heti|pian|ehkä|todellakin|kaukana|yhdessä|runsaasti|aikaisin|vähän|enemmän|liian|kuin|niin|kohta|lähes|melkein|hiljaa|yksin|tunti)$|.(lla|llä|ssa|ssä|sti|ksi)$/.test(t)) kind = "n";
+    else if (!t.includes(" ") && nounStem(t) && !/^(ja|tai|eikä|ei|nyt|mitä|mikä|kuka|missä|minne|milloin|miksi|kun|jos|että|mutta|tämä|tuo|se|täällä|siellä|tänään|huomenna|eilen|vain|myös|sitten|kaikki|hyvin|paljon|joka|koska|jotta|sekä|mistä|aina|vielä|jo|kanssa|ennen|lopuksi|takaisin|ylös|alas|pois|heti|pian|ehkä|todellakin|kaukana|yhdessä|runsaasti|aikaisin|vähän|enemmän|liian|kuin|niin|kohta|lähes|melkein|hiljaa|yksin|tunti)$|.(lla|llä|ssa|ssä|sti|ksi)$/.test(t)) kind = "n";
     return { j, t, kind };
   });
   // Mukana olevat ilmaukset, joiden merkitys tulee säännöstä
@@ -142,6 +142,13 @@ export function finnish(parts, short, question) {
     if (x.j === "ƀu") { neg = true; if (!who) { who = 3; } say(NO[who]); continue; }
     if (x.j === "anăm") { neg = true; who ||= 2; say(who === 5 ? "älkää" : "älä"); command = false; verbDone = "no"; continue; }
     if (/^(samơ̆|laih anŭn|tơdah|tơdang|yuakơ)$/.test(x.j)) { if (x.j === "laih anŭn") { neg = verbDone = false; lastVerb = ""; } else { reset(); lastVerb = ""; } say(x.t); continue; }
+    // khul bơnga → kukat, ƀing mơnuih → ihmiset
+    if ((x.j === "khul" || x.j === "ƀing") && n?.kind === "n" && !isPos(i + 2) && decl(n.t, "t")) {
+      const a = it[i + 2];
+      if (a?.kind === "a" && decl(a.t, "t")) { say(decl(a.t, "t")); i++; }
+      say(decl(n.t, "t")); i++; if (!who && !verbDone) who = 6;
+      continue;
+    }
     // kaksi lasta
     if (x.kind === "num") { say(x.t); if (n?.kind === "n" && x.t !== "yksi" && partitive(n.t)) { say(partitive(n.t)); i++; } continue; }
     // kiăng kơ djru → auttaa (jotta ilman tekijää = perusmuoto)
@@ -172,6 +179,10 @@ export function finnish(parts, short, question) {
     if (x.kind === "v") {
       if (!who && !verbDone && !command && i > 0 && !/^(jotta|ja|tai|kun|jos|että)$/.test(prev?.t)) who = 3;
       lastVerb = x.t.split(" ")[0];
+      // ñu nao laih → hän on mennyt
+      if (!verbDone && !neg && !command && who && n?.j === "laih" && !/^(olla|täytyä|voida|haluta)/.test(x.t)) {
+        say(conj("olla", who)); say(who > 3 ? conjAll(x.t, "nut").replace(/[uy]t\b/, "eet") : conjAll(x.t, "nut")); verbDone = true; i++; continue;
+      }
       if (!verbDone || verbDone === "no") {
         say(command && !who && !neg ? conjAll(x.t, 0) : neg ? conjAll(x.t, 0) : who ? conjAll(x.t, who) : it.length > 1 && i > 0 && ["n", "a"].includes(prev?.kind) ? conjAll(x.t, 3) : command ? conjAll(x.t, 0) : x.t);
         verbDone = true; if (!who) who = 3;
@@ -204,7 +215,7 @@ export function finnish(parts, short, question) {
     }
     if (DROP.has(x.j)) continue;
     if (x.kind === "n") {
-      const o = obj(x.t);
+      const o = prev?.t === "kuin" ? x.t : obj(x.t);
       if (n?.kind === "a" && (it[i + 2]?.kind !== undefined || i + 2 === it.length)) { if (isPos(i + 2)) say(P[it[i + 2].j][2]); say(obj(n.t)); say(isPos(i + 2) ? owned(o, x.t, P[it[i + 2].j][0]) : o); i += isPos(i + 2) ? 2 : 1; if (!who) who = 3; continue; }
       if (n && (n.j === "anai" || n.j === "anŭn")) {
         const kind = o === x.t ? 0 : o === partitive(x.t) ? 2 : 1;

@@ -35,7 +35,7 @@ export const FORMS = {
   "pyytää": "pyydän pyydät pyydä pyytäkää pyysi pyysin", "tuntea": "tunne tunneta tunnen tunnet tuntee tunnemme tuntevat tunsi", "kantaa": "kannan kannat kanna kantoi kantavat kantakaa", "nostaa ylös": "nostaa nostan nosta nosti", "armahtaa": "armahda armahdan armahti", "anteeksi antaa": "anteeksi",
   "pelastaa": "pelasta pelasti pelastat pelastan", "katsoa": "katson katsot katsoo katso katsokaa katsoi katsoivat", "kutsua": "kutsu kutsun kutsui kutsuu kutsutaan", "pestä": "pesen peset pesee pese peski", "loistaa": "loista loistavat", "pukea": "puen pue pukekaa puki",
   "vesi": "vettä veden vedessä vedellä vedestä veteen", "päivä": "päivää päivän päivänä päivät päivässä päiviä", "yö": "yötä yön yöllä yönä", "vuosi": "vuotta vuoden vuonna vuodet vuosia", "äiti": "äidin äidille äitini äitisi äidillä", "isä": "isää isän isälle isäni isäsi isämme isät isien",
-  "lapsi": "lapsena lapsenne lasta lapsen lapset lapsia lasten lapselle lapseni lapsille", "poika": "pojan poikaa pojat poikani pojalle poikia", "isoveli": "veli veljet veljeä veljen veljeni veljesi veljiä veljien veljelle", "isosisko": "sisko sisar siskoni sisareni sisaren sisarensa siskon",
+  "lapsi": "lapsena lapsenne lasta lapsen lapset lapsia lasten lapselle lapseni lapsille", "poika": "pojan poikaa pojat poikani pojalle poikia", "isoveli": "veljelleni veljellesi veljelleen veljensä veljemme veljellä veli veljet veljeä veljen veljeni veljesi veljiä veljien veljelle", "isosisko": "sisko sisar siskoni sisareni sisaren sisarensa siskon",
   "mies": "miehen miestä miehet miehiä miehelle", "nainen": "naisen naista naiset naisia naiselle", "ihminen": "ihmisen ihmistä ihmiset ihmisiä ihmisten ihmiselle ihmisille", "ystävä": "ystävää ystävän ystäväni ystävät ystävälle ystäviä", "käsi": "kätesi kätensä kätemme kättä käden kädet käteni käsiä kädessä käteen",
   "sydän": "sydämen sydämeni sydämesi sydäntä sydämestä sydämessä sydämet sydämemme sydämestäsi", "henki": "hengen henkeä henkeni hengessä henkensä henget", "ruumis, keho": "ruumis ruumiinne ruumiillanne ruumiin ruumiini ruumista", "nimi": "nimen nimeä nimessä nimeni nimesi nimensä nimeen nimet", "elämä": "elämää elämän elämässä elämäni elämäsi",
   "maa": "maan maata maassa maasta maat", "maahan": "maassa", "taivas": "taivaan taivaassa taivaasta taivaaseen taivaat", "meri": "meren merta merellä mereen", "tie": "tien tietä tiellä tiesi katu kadulla katua", "puu": "puun puuta puita puut puiden", "leipä": "leivän leipää leivät leipiä", "ruoka": "ruokaa ruoan ruoasta ruokaan ruuan ruuasta syötävää",
@@ -54,6 +54,9 @@ export const FORMS = {
   "pelastua, päästä vapaaksi": "pääsee pääsimme pääsen", "pitää kädessä, pitää kiinni": "pidä pidän pitäkää", "ylittää, kulkea läpi": "läpi", "jonnekin, luokse": "luona luokseni luonani luonasi luonaan luonamme luonanne", "pyytää hartaasti, anoa": "hartaasti anoa anon", "jonkun edessä": "edessä edessäni edessäsi eteen",
   "ihmeellinen": "ihmeellisiä", "uutinen, ilmoitus": "uutiset uutisia", "kuulua, olla jonkun oma": "kuuluu kuulun kuulut kuulumme kuulua", "sitten": "silloin", "levätä": "lepo lepää lepään levätkää lepäämme lepoa", "lähellä": "vieressä", "aikaisin": "varhain",
   "huutaa kovaa": "huuda huudan huutavat huusi huutaa", "tallata, astua päälle": "astua astun", "ei kenelläkään, ei kukaan": "kukaan kenelläkään ketään kenellekään yksikään", "mitään, yhtään mitään": "mikään yhtään", "pian, kohta tapahtuva": "kohta", "vaikeus, hätä": "hädän hädässä hätää", "nöyrtyä": "nöyrä nöyriä",
+  "hyvä, kaunis": "kauniita kauniin kaunista kauniit", "vihainen": "suutuin suuttua suutun suutu suuttui suuttunut", "suudella": "suutele suutelen suutelee suuteli", "johtaja, herra": "päällikkö päällikön", "laki, määräys": "säännöt sääntö säännön", "säkki, pussi": "laukku laukun laukussa laukkuun", "pieni kolikko": "kolikko kolikon kolikkoa", "perustus": "pohja pohjan pohjalla",
+  "julistaa": "tunnustaa tunnustan tunnustamme tunnusti tunnustakaa", "ruumiin jäsen, osa": "jäsen jäsenet jäseniä", "syksyn sadekausi": "syksy syksyllä sadekausi", "nukahtaa": "nukahti nukahdin", "kehrätä lankaa": "kehrätä", "jäädä eloon": "henkiin eloon", "kansat, maat": "kansakunta kansakunnan", "pysähtyä lepäämään, majoittua": "pysähtyä pysähdy pysähtyi",
+  "kumartua": "kumarru kumartui", "parantua": "parani paranee parannun", "erota": "erosi eroaa", "hyvin": "kovasti oikein", "aikuinen": "aikuiset aikuisen", "suunnitelma": "suunnitelmat",
   "pää": "päätä", "muta": "mutaan", "riita": "riitaan", "sade": "sataa satoi sateen",
 };
 // Nämä näyttävät toiselta sanalta, mutta tarkoittavat muuta: ei arvata. (Kirjoitettu ilman ä- ja ö-pisteitä.)
@@ -86,7 +89,7 @@ export function stems(w) {
   else if (/oida$/.test(w)) add("v", [w.slice(0, -2), w.slice(0, -2) + "tse"]);
   return [...out];
 }
-const OWN = "(ni|si|nsa|mme|nne|an|en)?(ko|kin|kaan|pa)?$";
+const OWN = "(ni|si|nsa|mme|nne|an|en|aan)?(ko|kin|kaan|pa)?$";
 const NOUN = new RegExp("^(n|a|ta|t|tta|[aeiouy]n|h[aeiouy]n|seen|siin|ssa|sta|lla|lta|lle|na|ksi|kse|tta|en|den|tten|ien|in|ia|ja|jen|ita|ihin|)" + OWN);
-const VERB = new RegExp("^(n|t|a|e|o|u|y|i|mme|tte|vat|va|van|kaa|koon|nut|neet|lut|leet|sut|seet|taan|daan|tiin|ttiin|ttu|tu|tut|tty|ty|isi|isin|isit|maan|massa|minen|ma|)(ko|kin|kaan|pa)?$");
+const VERB = new RegExp("^(n|t|a|e|o|u|y|i|mme|tte|vat|va|van|vaa|kaa|kaamme|koon|koot|nut|neet|lut|leet|sut|seet|taan|daan|tiin|ttiin|ttu|tu|tut|tty|ty|isi|isin|isit|maan|massa|minen|ma|)(ko|kin|kaan|pa)?$");
 export const fits = (kind, tail) => (kind === "n" ? NOUN : VERB).test(tail);

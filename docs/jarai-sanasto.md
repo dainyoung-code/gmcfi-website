@@ -738,7 +738,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Jumala, armahda minua | Pap khăp kơ kâo đa, Ơ Ơi Adai ăh | Ps. 51:1 |
 | minä olen tehnyt syntiä | kâo hơmâo ngă soh laih | Ps. 51:4 |
 | pese minut | rao hĭ bĕ kâo | Ps. 51:7 |
-| puhdas sydän | jua pơmĭn jơngeh rơgoh | Ps. 51:10 |
+| puhdas sydän | jua pơmĭn jơngeh rơgoh, pran jua rơgoh | Ps. 51:10, 1 Moos. 20:5 |
 
 ### Seurakunta: kaste (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -3359,7 +3359,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lapset eivät jaksa paljon | ƀing ană bă jing tơdu | 1 Moos. 33:13 |
 | asua hänen luonaan yksi kuukausi | dŏ hrŏm hăng ñu sa blan | 1 Moos. 29:14 |
 | rakkaani | pô kâo khăp, pô kâo khăp hơi | Laul. l. 5:2, Laul. l. 4:8 |
-| kaunis (nainen) | hiam bơnai | 1 Moos. 29:17 |
+| kaunis nainen | hiam bơnai | 1 Moos. 29:17 |
 | komea (mies) | hiam rơkơi | Laul. l. 5:10 |
 | juosta vastaan ja halata | đuaĭ rai kuar mă | 1 Moos. 33:4 |
 
@@ -7583,6 +7583,35 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | metsikkö | ƀut glai | Jaak. 3:5 |
 | valittaa kivusta, valitus | tơlơi pơkrao | 2 Moos. 2:24 |
 | vitsailla (puhua leikillään) | pơhiăp ngor | 1 Moos. 19:14 |
+
+### Pikkusanat: perussanoja lauseista, kuudes osa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tehtävä, annettu työ | bruă jao | Ap. t. 6:3 |
+| kärsiä, kokea (vaikeaa) | tŭ tơlơi | 2 Kor. 11:27 |
+| aikuinen | pơprŏng | 4 Moos. 31:7 |
+| sininen | mik | 2 Moos. 25:4 |
+| helakanpunainen | mriah huč | 2 Moos. 25:4 |
+| harppu | go̱ng trưng | 1 Sam. 16:16 |
+| pensas | pum kơyâo | 2 Moos. 3:2 |
+| nukahtaa | pĭt gui | Ap. t. 20:9 |
+| perämies, merimies | pơgăt sŏng | Ap. t. 27:11 |
+| kupillinen | sa kơčŏk | Mark. 9:41 |
+| kumartua | tơkui | Ps. 113:6 |
+| murtaa (palasiksi) | pơphač | 3 Moos. 2:6 |
+| yksinäinen | hiăl măl | Ps. 102:6 |
+| viileä | rơiêŭ | Jer. 18:14 |
+| takki, viitta | ao phyung | 1 Sam. 2:19 |
+| erota (miehestä, vaimosta) | čơlah | 1 Kor. 7:10 |
+| vasara | mơmu̱t | Ps. 74:6 |
+| haarukka | gai ƀrơ | 1 Sam. 2:13 |
+| tasan, yhtä paljon | pơmơđơr | 2 Moos. 21:35 |
+| itätuuli | angĭn gah ngŏ̱ | 2 Moos. 10:13 |
+| halkeilla (iho) | čơđa̱ng | Job 7:5 |
+| suojapaikka | anih tơui | Job 24:8 |
+| kaste (aamulla) | ia ngo̱m | 2 Moos. 16:13 |
+| pudota maahan | lê̆ ƀơi lŏn | 2 Sam. 17:12 |
+| luopua, jättää taakse | lui hĭ | Sananl. 17:14 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
