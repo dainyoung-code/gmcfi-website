@@ -12,7 +12,7 @@ function serviceWorker() {
     enforce: 'post',
     generateBundle(_, bundle) {
       const files = Object.keys(bundle).filter(f => !f.endsWith('.html') && !f.endsWith('.map'));
-      const pub = readdirSync(at('public'));
+      const pub = readdirSync(at('public'), { withFileTypes: true }).filter(f => f.isFile()).map(f => f.name); // äänet (public/aanet) haetaan vasta kuunneltaessa
       const hash = createHash('sha256').update(files.join()).update(readFileSync(at('index.html')));
       pub.forEach(f => hash.update(readFileSync(at('public/' + f))));
       const source = readFileSync(at('src/sw.js'), 'utf8')

@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { WORDS, TOPIC_LIST, TOPIC_COUNT, BY_ALPHA, LETTERS, search } from "./words.js";
 import { translate, similar } from "./translate.js";
+import { play, soundUrl, stopPlaying } from "./sound.js";
+import Recorder from "./Recorder.jsx";
 import "./app.css";
 
 const STEP = 60;
@@ -26,7 +28,7 @@ function readUrl() {
   const topic = TOPIC_LIST.includes(p.get("aihe")) ? p.get("aihe") : "";
   const view = p.get("nakyma");
   return {
-    tab: topic || view === "aiheet" ? "topics" : view === "tallennetut" ? "saved" : view === "kaantaja" ? "translate" : "search",
+    tab: topic || view === "aiheet" ? "topics" : view === "tallennetut" ? "saved" : view === "kaantaja" ? "translate" : view === "nauhoita" ? "record" : "search",
     topic, q: p.get("q") || "",
     dir: p.get("suunta") === "fi" ? "f" : p.get("suunta") === "jrai" ? "j" : load("jarai-suunta", "j") === "f" ? "f" : "j",
   };
@@ -36,6 +38,7 @@ function toUrl({ tab, topic, q, dir }) {
   if (tab === "topics" && !topic) p.set("nakyma", "aiheet");
   if (tab === "translate") p.set("nakyma", "kaantaja");
   if (tab === "saved") p.set("nakyma", "tallennetut");
+  if (tab === "record") p.set("nakyma", "nauhoita");
   if (topic) p.set("aihe", topic);
   if (q.trim()) p.set("q", q.trim());
   p.set("suunta", dir === "f" ? "fi" : "jrai");
@@ -76,6 +79,12 @@ function Sheet({ w, dir, saved, onSave, onClose }) {
   const ref = useRef(null);
   const [copied, setCopied] = useState(false);
   const [voice, setVoice] = useState(null);
+  const [sound, setSound] = useState(null);
+  useEffect(() => {
+    let url, gone = false;
+    soundUrl(w).then(u => { if (gone) { u && URL.revokeObjectURL(u); return; } url = u; setSound(u); });
+    return () => { gone = true; stopPlaying(); if (url) URL.revokeObjectURL(url); };
+  }, [w]);
   useEffect(() => { ref.current.showModal(); }, []);
   useEffect(() => {
     const s = window.speechSynthesis;
@@ -87,7 +96,7 @@ function Sheet({ w, dir, saved, onSave, onClose }) {
   }, []);
   const text = `${w.jra} = ${w.fi}`;
   const copy = async () => { try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* ei lupaa */ } };
-  const speak = () => { const u = new SpeechSynthesisUtterance(w.fi.replace(/\([^)]*\)/g, "")); u.voice = voice; u.lang = voice.lang; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u); };
+  const speak = () => { stopPlaying(); const u = new SpeechSynthesisUtterance(w.fi.replace(/\([^)]*\)/g, "")); u.voice = voice; u.lang = voice.lang; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u); };
   const big = t => "big" + (t.length > 32 ? " long" : "");
   const jra = <div key="j"><p className="lang">jarai</p><p className={big(w.jra) + " jra"} lang="jra">{w.jra}</p></div>;
   const fi = <div key="f"><p className="lang">suomi</p><p className={big(w.fi)}>{w.fi}</p></div>;
@@ -97,7 +106,8 @@ function Sheet({ w, dir, saved, onSave, onClose }) {
         <div className="bar"><span>{w.topic}</span><button aria-label="Sulje" onClick={() => ref.current.close()}><Icon n="close" /></button></div>
         {dir === "j" ? [jra, fi] : [fi, jra]}
         <div className="acts">
-          <button className="btn" onClick={() => onSave(w)}>{saved ? "Poista tallennetuista" : "Tallenna"}</button>
+          {sound && <button className="btn" onClick={() => { window.speechSynthesis?.cancel(); play(sound); }}>Kuuntele jaraiksi</button>}
+          <button className={sound ? "btn line" : "btn"} onClick={() => onSave(w)}>{saved ? "Poista tallennetuista" : "Tallenna"}</button>
           {voice && <button className="btn line" onClick={speak}>Kuuntele suomeksi</button>}
           <button className="btn line" onClick={copy} aria-live="polite">{copied ? "Kopioitu" : "Kopioi"}</button>
           {navigator.share && <button className="btn line" onClick={() => navigator.share({ text }).catch(() => {})}>Jaa</button>}
@@ -195,7 +205,7 @@ export default function App() {
   const setDir = d => { setLetter(""); go({ dir: d }); };
   const save = w => { const n = savedIds.has(w.id) ? saved.filter(x => x !== w.id) : [...saved, w.id]; setSaved(n); store("jarai-tallennetut", n); };
   const tabTo = t => { setLetter(""); go({ tab: t, topic: "", q: (t === "translate" && tab === "search") || (t === "search" && tab === "translate") ? q : "" }, t !== tab || !!topic); };
-  const showTopics = tab === "topics" && !topic, translating = tab === "translate";
+  const showTopics = tab === "topics" && !topic, translating = tab === "translate", recording = tab === "record";
   const shown = flipped ? other(dir) : dir;
   const placeholder = (dir === "j" ? "Hae jaraiksi" : "Hae suomeksi") + (topic ? " tästä aiheesta" : tab === "saved" ? " tallennetuista" : "");
 
@@ -207,7 +217,7 @@ export default function App() {
       </header>
 
       {!showTopics && (
-        <div className={"tools" + (translating ? " free" : "")}>
+        <div className={"tools" + (translating || recording ? " free" : "")}>
           <div className="wrap">
             <div className="dir" role="group" aria-label="Käännössuunta">
               <button aria-pressed={dir === "j"} onClick={() => setDir("j")}>Jarai → suomi</button>
@@ -239,11 +249,18 @@ export default function App() {
         {showTopics && <>
           <h2 className="title">Aiheet</h2>
           <ul className="topics">{TOPIC_LIST.map(t => <li key={t}><button onClick={() => go({ topic: t, q: "" }, true)}>{t}<span>{TOPIC_COUNT[t]}</span></button></li>)}</ul>
+          <p className="more"><button className="btn line" onClick={() => go({ tab: "record", topic: "", q: "" }, true)}>Nauhoita ääntämyksiä</button></p>
         </>}
 
         {translating && <Translator q={q} dir={dir} savedIds={savedIds} onOpen={setOpen} onSave={save} />}
 
-        {!showTopics && !translating && <>
+        {recording && <>
+          <button className="back" onClick={() => window.history.state?.push ? window.history.back() : go({ tab: "topics", q: "" })}><Icon n="back" />Kaikki aiheet</button>
+          <h2 className="title">Nauhoita ääntämyksiä</h2>
+          <Recorder hits={q.trim() ? items : null} />
+        </>}
+
+        {!showTopics && !translating && !recording && <>
           {topic && <><button className="back" onClick={() => window.history.state?.push ? window.history.back() : go({ topic: "", q: "" })}><Icon n="back" />Kaikki aiheet</button><h2 className="title">{topic}</h2></>}
           {tab === "saved" && <h2 className="title">Tallennetut</h2>}
           {flipped && <p className="note" role="status">{dir === "j" ? "Jaraiksi ei löytynyt. Nämä löytyivät suomeksi." : "Suomeksi ei löytynyt. Nämä löytyivät jaraiksi."}</p>}
@@ -259,7 +276,7 @@ export default function App() {
       <nav className="tabs" aria-label="Sovelluksen näkymät">
         <div className="wrap">
           {[["search", "Sanasto", "search"], ["translate", "Kääntäjä", "translate"], ["topics", "Aiheet", "topics"], ["saved", "Tallennetut", "star"]].map(([k, l, i]) =>
-            <button key={k} aria-current={tab === k ? "page" : undefined} onClick={() => tabTo(k)}><Icon n={i} />{l}</button>)}
+            <button key={k} aria-current={tab === k || (recording && k === "topics") ? "page" : undefined} onClick={() => tabTo(k)}><Icon n={i} />{l}</button>)}
         </div>
       </nav>
 

@@ -14,3 +14,4 @@ Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-san
 - Fontti `src/fonts/` on Noto Sansista leikattu: jos sanastoon tulee uusi kirjain, tarkista että se on fontissa.
 - `tools/lisaa-sanat.py tiedosto.txt` lisää sanat sanastoon (`# Otsikko`, `suomi | jarai | Kohta`).
 - Älä lue bible.com- tai bloomlibrary.org-sivuja koneellisesti: molempien käyttöehdot kieltävät automaattisen lukemisen (tarkistettu 2.1.2027). Uutta tekstiä saa vain käyttäjältä (tiedosto, kuva, liitetty teksti) tai luvan kautta. Koko Raamattu ehdittiin käydä läpi ennen tätä.
+- Äänet: `src/Recorder.jsx` (Aiheet → Nauhoita ääntämyksiä, `?nakyma=nauhoita`) ja `src/sound.js`. Nauhoitukset jäävät käyttäjän laitteeseen; hän lähettää niistä tiedoston `jarai-aanet.zip`. Julkaisu: `python3 jarai-sanasto/tools/lisaa-aanet.py jarai-aanet.zip` tekee mp3:t kansioon `public/aanet` ja luettelon `src/aanet.json`. Vain jarain puhujan omia nauhoituksia, ja lukijan pitää suostua julkaisuun.
