@@ -185,7 +185,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lapset (oma perhe) | ƀing ană bă | Ef. 6:1 |
 | vanhemmat | amĭ ama | Ef. 6:1 |
 | poika / tytär | ană đah rơkơi / ană đah kơmơi | Ap. t. 2:17 |
-| perhe, talo | sang anŏ | 2 Moos. 20:10 |
+| perhe (talon väki) | sang anŏ | 2 Moos. 20:10 |
 | apostolit | ƀing ding kơna pơjao | Ap. t. 2:42 |
 | kansat, maat | lŏn čar | Matt. 28:19 |
 | kieli | tơlơi pơhiăp | Ap. t. 2:6 |
@@ -3519,7 +3519,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | minä maksan hinnan | kâo či kla nua | 1 Moos. 23:13 |
 | oikea hinta | nua djơ̆ | 1 Moos. 23:9 |
 | punnita | pơkơtraŏ | 1 Moos. 23:16 |
-| ostaa viljaa, riisiä | blơi pơdai | 1 Moos. 41:57 |
+| ostaa viljaa (riisiä) | blơi pơdai | 1 Moos. 41:57 |
 | varastoida viljaa | răk pioh pơdai | 1 Moos. 41:49 |
 | varastorakennus | pưk tông | 1 Moos. 41:56 |
 | hän rikastui | ñu jing hĭ pơdrŏng | 1 Moos. 26:13 |
@@ -6140,7 +6140,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | isä, lupasit sen | Ơ ama, ih hơmâo ƀuăn laih | Tuom. 11:36 |
 | hänellä on vain yksi lapsi | kơnơ̆ng hơmâo sa čô ană anŭn đôč | Tuom. 11:34 |
 | mene lapseni | nao bĕ ană ăh | Tuom. 11:38 |
-| minun ystäväni (tytöt) | ƀing gơyut đah kơmơi kâo | Tuom. 11:37 |
+| naispuoliset ystäväni | ƀing gơyut đah kơmơi kâo | Tuom. 11:37 |
 | olla raskaana ja synnyttää pian | pi kian jĕ či tơkeng | Jes. 26:17 |
 
 ### Arki: Keho: kipu ja hampaat (luettu suoraan JBSV14:stä)
@@ -7183,15 +7183,15 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Suomi | Jarai | Kohta |
 |---|---|---|
 | puhaltaa (tuuli) | thut | 2 Moos. 10:13 |
-| palvella (jotakuta) | mă bruă kơ | 2 Sam. 16:19 |
+| palvella (jotakuta) | mă bruă kơ | Room. 12:11 |
 | jakaa (kaikille) | pơpha | Joh. 6:11 |
 | ajaa (ajoneuvoa) | gai rơdêh | 2 Kun. 9:20 |
-| hylätä | hơngah lui | Ps. 94:14 |
+| hylätä | hơngah lui | Room. 11:2 |
 | lyödä | taih | Matt. 10:17 |
 | kulua, mennä ohi | rơgao | Room. 13:12 |
 | sitoa | akă | Jes. 1:6 |
-| heittää | glŏm | 2 Sam. 16:6 |
-| loistaa | pơčrang | Ps. 72:5 |
+| heittää | glŏm | 2 Moos. 4:3 |
+| loistaa | pơčrang | Joh. 1:5 |
 | lähettää (kirje tai tavara) | mơit | 2 Kun. 5:5 |
 | sytyttää | tuč | Tuom. 15:5 |
 | tuomita, ratkaista | phat | Ap. t. 18:12 |
@@ -7267,21 +7267,21 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | Kristus | Krist | Ef. 4:12 |
 | elämä | tơlơi hơdip | Sananl. 3:2 |
-| rukous | tơlơi iâu laĭ | Ps. 54:2 |
+| rukous | tơlơi iâu laĭ | Sananl. 15:29 |
 | maailma | lŏn tơnah | Matt. 13:39 |
-| kruunu | đoăn pơtao | Ilm. 19:12 |
+| kruunu | đoăn pơtao | Matt. 27:29 |
 | ulkona, ulos | gah rơngiao | Matt. 25:10 |
 | ilman, vailla | ƀu hơmâo | 1 Kun. 22:17 |
-| mistä | mơ̆ng pă | 2 Sam. 1:3 |
+| mistä | mơ̆ng pă | Joh. 19:9 |
 | heti | mơtam | 2 Kun. 9:3 |
-| näin, tällä tavalla | tui anai | 1 Kun. 22:5 |
+| näin, tällä tavalla | tui anai | Room. 12:19 |
 | ei vielä | aka | 2 Kun. 9:16 |
 | aikaisin | ưm | Jes. 5:11 |
 | kunnes | tơl | Tuom. 6:18 |
 | toinen, muu | pơkŏn | Matt. 2:12 |
 | ääneen, kovalla äänellä | kraih | Neh. 8:3 |
 | tarkasti, huolella | pơñen | Luuk. 9:44 |
-| jano, janoinen | mơhao ia | Tuom. 15:18 |
+| jano, janoinen | mơhao ia | Ilm. 22:17 |
 | savu, höyry | asăp | Jes. 6:4 |
 | puun lehti | hla | 1 Moos. 3:7 |
 | sotilas (lyhyt muoto) | tơhan | Ps. 130:6 |
@@ -7534,6 +7534,55 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | ylihuominen | kơdih | 1 Sam. 20:12 |
 | kuun päivä (päivämäärässä) | lơ | Hes. 40:1 |
 | hämärä | hơhuñ | 2 Kun. 7:5 |
+
+### Pikkusanat: perussanoja lauseista, viides osa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| viisitoista | pluh-rơma | Jes. 38:5 |
+| kuudes | tal năm | 2 Moos. 16:5 |
+| seitsemäs | tal tơjuh | Neh. 8:1 |
+| läheinen, lähellä oleva | jĕ giăm | Ps. 55:13 |
+| vieressä, pitkin (tietä) | kơtuai | 1 Moos. 49:17 |
+| ei koskaan vielä | aka ƀu | Ap. t. 14:8 |
+| liikaa, liian paljon | lu đơi | Sananl. 25:16 |
+| teot, työt | khul bruă | Ef. 2:10 |
+| ajatukset, ajatus | tơlơi pơmĭn | Joona 3:9 |
+| vastaus | tơlơi laĭ glaĭ | Sananl. 15:1 |
+| ylistys | tơlơi bơni hơơč | Ilm. 5:13 |
+| ylösnousemus kuolleista | tơlơi hơdip glaĭ | 1 Kor. 15:12 |
+| muutama päivä | ƀiă hrơi | Ap. t. 10:48 |
+| kiivetä (puuhun) | đĭ ƀơi | Luuk. 19:4 |
+| tarpeeksi, riittää johonkin | djŏp kơ | 2 Moos. 16:4 |
+| mennä edeltä, mennä ensin | nao hlâo | 1 Moos. 33:14 |
+| auttaja | pô djru | 1 Moos. 2:18 |
+| tuli sammuu | apui thăm | Sananl. 26:20 |
+| sammuttaa (tuli) | pơthăm | Laul. l. 8:7 |
+| vajota, upota (mutaan) | glŭt | Jer. 38:6 |
+| käheä | ƀrĕh | Ps. 69:3 |
+| lyhde | čơnap | Ps. 126:6 |
+| jalanjälki, askel | yak | 1 Piet. 2:21 |
+| hyvä onni, onnekas | bưng mơyŭn | 1 Moos. 30:11 |
+| vähentää (tehdä heikommaksi) | pơtơdu | Jes. 25:5 |
+| tuhota, turmella | pơrai | Ps. 39:11 |
+| koi (hyönteinen) | mot | Ps. 39:11 |
+| erehdys | tơlơi tơhuăl | 1 Moos. 43:12 |
+| kylvää (siementä) | răh | Saarn. 11:6 |
+| miekan tuppi | hrum | Joh. 18:11 |
+| kerätä, koota (aarteita) | pơkom | Matt. 6:20 |
+| kohottaa (ääntä) | pơyơ̆ng | Jes. 40:9 |
+| surettaa | pơrơngot | 2 Kor. 2:4 |
+| paaduttaa, kovettaa | pơkhăng | Hepr. 3:8 |
+| irrota, pudota irti | tơhlăh | Job 31:22 |
+| päästä vapaaksi, irti | tơklaih | Ps. 124:7 |
+| herättää eloon | pơhơdip | Room. 4:24 |
+| erottaa (oikea väärästä) | pơkơnăl | 1 Kun. 3:9 |
+| tarkoittaa, aikoa tehdä | kơñăm | 1 Moos. 50:20 |
+| tehdä sokeaksi, sokaista | pơbum | Ap. t. 22:11 |
+| kirjakäärö | tơkŭl hră | Ilm. 1:11 |
+| terttu (rypäleitä) | hmŭl | 4 Moos. 13:23 |
+| metsikkö | ƀut glai | Jaak. 3:5 |
+| valittaa kivusta, valitus | tơlơi pơkrao | 2 Moos. 2:24 |
+| vitsailla (puhua leikillään) | pơhiăp ngor | 1 Moos. 19:14 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu

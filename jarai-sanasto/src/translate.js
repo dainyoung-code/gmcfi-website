@@ -91,6 +91,8 @@ export function translate(text, from) {
     for (let n = Math.min(MAX[from], words.length - i); n > 0; n--) {
       const key = words.slice(i, i + n).join(" ");
       if (!INDEX[from].has(key)) continue;
+      // "tämä on minun" ei saa katkaista lausetta "tämä on minun taloni"
+      if (from === "f" && n > 1 && i + n < words.length && /^(minun|sinun|hanen|meidan|teidan|heidan)$/.test(words[i + n - 1])) continue;
       const exact = !marked || INDEX[from].get(key).some(x => spelled(x.w, from, raw.slice(i, i + n).join(" ")));
       if (exact || n === 1) options.push({ n, key, cost: exact ? 1 : 5 });
     }

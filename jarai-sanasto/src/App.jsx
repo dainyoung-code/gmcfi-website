@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { WORDS, TOPIC_LIST, TOPIC_COUNT, BY_ALPHA, LETTERS, search } from "./words.js";
 import { translate, similar } from "./translate.js";
+import { inOrder } from "./lause.js";
 import { play, soundUrl, stopPlaying } from "./sound.js";
 import Recorder from "./Recorder.jsx";
 import "./app.css";
@@ -145,6 +146,7 @@ function Translator({ q, dir, savedIds, onOpen, onSave }) {
   const target = w => (dir === "j" ? w.fi : w.jra), source = w => (dir === "j" ? w.jra : w.fi);
   const short = w => target(w).replace(/\s*\([^)]*\)/g, "").split(/[,/]/)[0].trim();
   if (!res) return <p className="hint">{dir === "j" ? "Kirjoita jarain sana tai lause. Erikoismerkkejä ei tarvitse kirjoittaa." : "Kirjoita suomen sana tai lyhyt lause."}</p>;
+  const draft = dir === "j" ? res.parts.map(p => (p.words.length ? { t: short(p.words[0]) } : { t: p.src, miss: true })) : inOrder(res.parts, short, /\?\s*$/.test(q));
   const out = dir === "j" ? undefined : "jra", known = res.parts.some(p => p.words.length);
   const others = res.whole ? like.filter(w => !res.whole.includes(w)) : like;
   return (
@@ -156,9 +158,9 @@ function Translator({ q, dir, savedIds, onOpen, onSave }) {
         </section>
       ) : (
         <section className="result" aria-live="polite">
-          <h2>Sanasta sanaan</h2>
-          {known && <p className="draft" lang={out}>{res.parts.map((p, i) => <span key={i} className={p.words.length ? "" : "miss"}>{p.words.length ? short(p.words[0]) : p.src} </span>)}</p>}
-          <p className="warn">{known ? "Tämä ei ole valmis käännös. Sanojen järjestys ja taivutus voivat olla väärin." : "Näitä sanoja ei ole vielä sanastossa."}</p>
+          <h2>{dir === "j" || !known ? "Sanasta sanaan" : "Luonnos"}</h2>
+          {known && <p className="draft" lang={out}>{draft.map((x, i) => <span key={i} className={x.miss ? "miss" : ""}>{x.t} </span>)}</p>}
+          <p className="warn">{known ? "Tämä ei ole valmis käännös. Sanojen järjestys ja merkitys voivat olla väärin." : "Näitä sanoja ei ole vielä sanastossa."}</p>
           {known && <ul className="parts">{res.parts.map((p, i) => (
             <li key={i}>
               <span className="src" lang={dir === "j" ? "jra" : undefined}>{p.src}{p.guessed && <small>{source(p.words[0]).replace(/\s*\([^)]*\)/g, "")}</small>}</span>

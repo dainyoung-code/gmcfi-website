@@ -1,0 +1,160 @@
+// Suomi → jarai: pieni kielioppi sanojen järjestykseen. Jokainen sääntö näkyy sanaston lauseissa:
+//   en tiedä = kâo ƀu thâo ôh, minun huoneeni = sang kâo, uusi laulu = tơlơi adoh phrâo, tämä kylä = plei anai,
+//   auta minua! = djru kâo bĕ, mitä sinä näet? = hơget ih ƀuh lĕ?, puhutko …? = ih pơhiăp … hă?
+// Jos sääntö ei varmasti sovi, sanat jäävät suomen järjestykseen.
+import { FORMS, stems, fits } from "./suomi.js";
+import { fold } from "./words.js";
+
+const set = s => new Set(s.split(" ").map(fold));
+const low = s => s.toLowerCase().normalize("NFC");
+const PRON = {};
+for (const [jra, list] of Object.entries({
+  "kâo": "minä minun minua minut mä mun mua", "ih": "sinä sinun sinua sinut sä sun sua", "ñu": "hän hänen häntä hänet",
+  "ƀing gơmơi": "me meidän meitä meidät", "ƀing gih": "te teidän teitä teidät", "ƀing gơñu": "he heidän heitä heidät",
+})) for (const f of list.split(" ")) PRON[fold(f)] = jra;
+const SUBJ = set("minä sinä hän me te he mä sä"), GEN = set("minun sinun hänen meidän teidän heidän mun sun");
+const NEG = { en: "kâo", et: "ih", ei: "", emme: "ƀing gơmơi", ette: "ƀing gih", eivat: "" };
+const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi milloin miten kuinka montako");
+const BREAK = set("ja mutta koska että jos kun sillä vai tai");
+const THIS = Object.fromEntries([..."tämä tämän tätä tässä tällä tähän".split(" ").map(f => [fold(f), "anai"]), ..."tuo tuon tuota tuossa tuolla se sen siinä siihen".split(" ").map(f => [fold(f), "anŭn"])]);
+const ADJ = set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas sokea kuuro");
+const VERBS = set("täytyä kuulua loistaa puhaltaa jäädä kutoa puuttua mennä tulla tehdä nähdä antaa haluta voida syödä juoda saada sanoa tietää puhua kertoa kysyä vastata kuulla kuunnella lähteä kävellä istua seisoa nukkua herätä odottaa etsiä löytää ottaa tuoda viedä avata sulkea jättää hylätä unohtaa muistaa oppia opettaa lukea kirjoittaa rakastaa luottaa uskoa rukoilla siunata auttaa kiittää ylistää iloita itkeä nauraa laulaa maksaa ostaa myydä jakaa heittää lyödä sitoa kuolla elää palata kääntyä seurata asua pyytää tuntea kantaa armahtaa pelastaa katsoa kutsua pestä ymmärtää parantaa kastaa leikkiä tanssia keittää paistaa rakentaa korjata lähettää näyttää hoitaa levätä juosta pelätä palvella vihata voittaa tarvita totella kokoontua kalastaa metsästää kylvää kasvaa käydä työskennellä matkustaa opiskella");
+const LOCAL = /(ssa|ssä|sta|stä|lla|llä|lta|ltä|lle|ona|önä|ksi|[aeiouyäö]h[aeiouyäö]n|aan|ään|een|iin|oon|öön|uun|yyn|seen)((ni|si|nsa|nsä|mme|nne)?)$/;
+
+// Sijapääte → jarain etusana (amăng sang = talossa, mơ̆ng plei = kylästä, pơ sang = kotiin). "-lla" vain paikoille ja ajoille.
+const PLACE = set("pelto puutarha"), ON = set("joki ranta tie vuori pöytä järvi meri katto sänky"), TIME = set("yö päivä aamu ilta talvi kesä viikko");
+const bases = it => fold(it.p.words[0].fi.replace(/\([^)]*\)/g, "")).split(/[,/;]/).map(x => x.trim());
+// "maan" ja "puun" ovat genetiivejä, "minulle" ei ole paikka
+const local = it => LOCAL.test(low(it.raw)) && !(it.p?.words.length && bases(it).some(b => fold(it.raw) === b + "n")) && !/^(minu|sinu|häne|mei|tei|hei|kaik)/.test(low(it.raw));
+const WHO = set("jumala jeesus herra kristus");
+function prep(it) {
+  const f = low(it.raw).replace(/(ni|si|nsa|nsä|mme|nne)$/, ""), base = bases(it);
+  const is = s => base.some(b => s.has(b));
+  if (!it.p.guessed) return null;
+  if (/^koti|^koton/.test(f) && !/(sta|lta)$/.test(f)) return /(in|na|ona|ssa)$/.test(f) ? "pơ" : null;
+  if (/(ssa|ssä)$/.test(f)) return "amăng";
+  if (base.some(b => fold(f) === b + "ta" || (/nen$/.test(b) && fold(f) === b.slice(0, -3) + "sta")) || f === "lasta") return null; // partitiivi: sairasta, naista
+  if (/(sta|stä|lta|ltä)$/.test(f)) return "mơ̆ng";
+  if (/(lla|llä)$/.test(f)) return is(TIME) || is(PLACE) ? "amăng" : is(ON) ? "ƀơi" : null;
+  if (/lle$/.test(f)) return is(PLACE) || is(ON) ? "pơ" : "kơ";
+  if (/ehen$/.test(f) || (/een$/.test(f) && base.some(b => /e$/.test(b)))) return null; // genetiivi: miehen, perheen
+  if (/([aeiouyäö])\1n$|([aiouyäö])h\2n$|seen$/.test(f)) return is(WHO) ? "kơ" : fold(f) === base[0] + "n" ? null : "pơ";
+  return null;
+}
+// perheesi puolesta → brơi kơ sang anŏ ih
+const POST = /^(puolesta|kanssa|edessä|luona|luokse|kautta|takia|vuoksi|mukaan|läpi|päällä|päälle|alla|vieressä)/;
+const HAVE = { minulla: "kâo", sinulla: "ih", hanella: "ñu", meilla: "ƀing gơmơi", teilla: "ƀing gih", heilla: "ƀing gơñu" };
+
+// Mikä sana on: v = verbi, a = adjektiivi, n = nimisana, x = muu (ei siirretä).
+const FUNC = set("tänne sinne täältä sieltä ei ja mutta kun jos että nyt tänään huomenna eilen täällä siellä aina vain myös sitten ehkä kaikki paljon vähän usein heti pian joka kanssa jonkin jonkun");
+function kindOf(p) {
+  const f = fold(p.src), w = p.words[0];
+  if (!w || p.src.includes(" ")) return "x";
+  if (f in PRON || f in NEG || ASK.has(f) || BREAK.has(f) || f in THIS || FUNC.has(f)) return "x";
+  const bs = bases({ p });
+  if (bs.some(b => VERBS.has(b)) || /^(olla|nousta|kulkea|juosta|matkustaa|huutaa|tehdä|käydä|peloissaan)/.test(low(w.fi))) return "v";
+  if (bs.some(b => ADJ.has(b)) || ADJ.has(f)) return "a";
+  if (bs.some(b => b.includes(" ")) || /^\d/.test(w.fi)) return "x";
+  // Nimisana vain, jos muoto on sanan oma taivutusmuoto.
+  const isForm = b => b === f || stems(b).some(s => s[0] === "n" && f.startsWith(s.slice(1)) && fits("n", f.slice(s.length - 1))) || (FORMS[bs[0]] || "").split(" ").some(x => fold(x) === f);
+  return bs.some(isForm) || Object.entries(FORMS).some(([b, l]) => bs.includes(fold(b)) && l.split(" ").some(x => fold(x) === f)) ? "n" : "x";
+}
+
+const person = raw => {
+  const f = low(raw);
+  if (/^(on|oli|onko|oliko)$/.test(f) || /([aeiouyäö])\1n$|[aeiouyäö]h[aeiouyäö]n$/.test(f)) return null;
+  if (/mme$/.test(f)) return "ƀing gơmơi";
+  if (/tte(ko)?$/.test(f)) return "ƀing gih";
+  if (/(nut|nyt|neet|vat|vät)$/.test(f)) return null;
+  if (/[^aäeo]t(ko|kö)?$|[aäeoö]t(ko|kö)?$/.test(f) && !/(at|ät)$/.test(f.replace(/[aä][aä]t$/, ""))) return "ih";
+  if (/[aeiouyäö]n(ko|kö)?$/.test(f) && !/(maan|mään|taan|tään|daan|dään)$/.test(f)) return "kâo";
+  return null;
+};
+
+// parts = translate()-palat, short = sana → lyhyt käännös. Palauttaa [{ t, miss }].
+export function inOrder(parts, short, question) {
+  const items = parts.map(p => ({ p, raw: p.src, f: fold(p.src), t: p.words.length ? short(p.words[0]) : p.src, miss: !p.words.length, k: kindOf(p) }));
+  // Samannäköiset sanat: voi (voida / voi), jää (jäädä / jää), näin (nähdä / näin)
+  items.forEach((it, i) => {
+    const n = items[i + 1], verb = t => { it.t = t; it.k = "v"; it.miss = false; };
+    if (it.f === "voi" && items.slice(i + 1, i + 4).some(x => x.k === "v")) verb("dưi");
+    if (it.f === "jaa" && i === 0 && n) verb("dŏ");
+    if (it.f === "nain" && n && (n.k === "n" || n.k === "a" || n.f in PRON)) { verb("ƀuh"); it.p = { ...it.p, guessed: true }; }
+  });
+  const out = [];
+  let clause = [];
+  const flush = last => { out.push(...oneClause(clause, last)); clause = []; };
+  for (const it of items) {
+    if (BREAK.has(it.f) && clause.some(x => x.k === "v")) { flush(false); out.push(it); } else clause.push(it);
+  }
+  flush(question);
+  return out;
+}
+function oneClause(c, question) {
+  let tail = [], hasSubj = false, neg = false, lastWho = null;
+  const res = [];
+  const ask = c.length > 1 && ASK.has(c[0].f);
+  // minulla on / onko sinulla / minulla ei ole → kâo hơmâo / ih hơmâo … hă / kâo ƀu hơmâo … ôh
+  const own = c.findIndex(x => HAVE[x.f]), near = own < 0 ? "" : [c[own - 1]?.f, c[own + 1]?.f, c[own + 2]?.f].join(" ");
+  const have = own >= 0 && near.match(/\b(onko|eiko|ei ole|ei|on|oli)\b/);
+  if (have) {
+    const no = /^ei/.test(have[1]);
+    c = c.filter((x, i) => i < own - 1 || i > own + 2 || !/^(onko|eiko|ei|ole|on|oli|ollut)$/.test(x.f)).flatMap(x => (HAVE[x.f] ? [{ t: HAVE[x.f], k: "x", f: "", raw: "" }, { t: no ? "ƀu hơmâo" : "hơmâo", k: "x", f: "", raw: "" }] : [x]));
+    hasSubj = true; neg = no; if (no) tail = ["ôh"]; if (/ko$/.test(have[1])) tail.push("hă");
+  }
+  for (let i = 0; i < c.length; i++) {
+    const it = c[i], next = c[i + 1];
+    if (SUBJ.has(it.f) || (it.k === "n" && !local(it) && !res.some(x => x.k === "v"))) hasSubj = true;
+    // kieltosana: en tule → kâo ƀu rai ôh
+    if (it.f in NEG && c.length > 1) {
+      if (!hasSubj && NEG[it.f]) res.push({ t: NEG[it.f] });
+      if (!res.some(x => /^ƀu /.test(x.t))) res.push({ t: "ƀu" });
+      neg = hasSubj = true; tail = ["ôh"];
+      continue;
+    }
+    if (it.f === "ala" || it.f === "alkaa") { if (c.length > 1) { res.push({ t: "anăm" }); tail = ["ôh"]; neg = hasSubj = true; continue; } }
+    const post = next && POST.test(low(next.raw)) && !next.miss;
+    if (post && (GEN.has(it.f) || it.k === "n")) { res.push(next, ...(GEN.has(it.f) ? [{ t: PRON[it.f] }] : noun(it, false))); i++; continue; }
+    if (POST.test(low(it.raw)) && !it.miss && /(ni|si|mme|nne)$/.test(low(it.raw))) { res.push(it, { t: { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih" }[low(it.raw).match(/(ni|si|mme|nne)$/)[1]] }); continue; }
+    // minun taloni → sang kâo
+    if (GEN.has(it.f) && next && next.k === "n") { res.push(...lead(next), next, ...(next.t.endsWith(" " + PRON[it.f]) ? [] : [{ t: PRON[it.f] }])); hasSubj ||= !local(next); i++; continue; }
+    // tämä talo → sang anai
+    if (it.f in THIS && next && (next.k === "n" || (next.k === "a" && c[i + 2]?.k === "n"))) {
+      if (next.k === "a") { res.push(...lead(c[i + 2]), c[i + 2], next, { t: THIS[it.f] }); hasSubj ||= !local(c[i + 2]); i += 2; } else { res.push(...lead(next), next, { t: THIS[it.f] }); hasSubj ||= !local(next); i++; }
+      continue;
+    }
+    // iso talo → sang prŏng
+    if (it.k === "a" && next?.k === "n") { res.push(...lead(next), next, it, ...noun(next, false).slice(1)); hasSubj ||= !local(next); i++; continue; }
+    // Jumalan poika → ană Ơi Adai
+    if (it.k === "n" && next?.k === "n" && it.p.guessed && /n$/.test(it.f) && !local(it) && !local(next)) { res.push(next, ...noun(it, false)); hasSubj = true; i++; continue; }
+    if (it.k === "n") { res.push(...noun(it)); continue; }
+    if (it.k === "v") {
+      const first = !res.some(x => x.k === "v");
+      const again = !first && !neg && it.p.guessed && person(it.raw);
+      if (again && again !== lastWho) res.push({ t: again });
+      lastWho = again || lastWho;
+      if (first && !hasSubj && !neg) {
+        const who = person(it.raw), isBase = it.p.words.length && !it.p.guessed;
+        if (who && !isBase) { res.push({ t: who }); hasSubj = true; lastWho = who; }
+        else if (i === 0 && !isBase && !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw)) && !/^(on|oli)$/.test(it.f)) tail = ["bĕ"];
+      }
+      if (first && /(ko|kö)$/.test(low(it.raw)) && !ask && !neg) tail.push("hă");
+      const done = /^(olen|olet|on|olemme|olette|ovat|ole|oli|olivat)$/.test(it.f) && c.slice(i + 1, i + 4).some(x => x.k === "v" && /(nut|nyt|neet|lut|lyt|leet|ssut|ssyt|sseet|rrut)$/.test(low(x.raw)));
+      if (done) { if (!neg) { res.push({ ...it, k: "x", t: "hơmâo" }); tail.push("laih"); } continue; }
+      // olla + paikka → dŏ
+      if (/^(olen|olet|on|olemme|olette|ovat|oli|olin|ole|olenko|oletko|onko)$/.test(it.f) && (c.slice(0, i).some(x => x.f === "missa") || (next && (local(next) || /^(täällä|siellä|tässä|missä)/.test(low(next.raw)))))) { res.push({ ...it, t: "dŏ" }); continue; }
+    }
+    // kiitän Jumalaa → kâo bơni kơ Ơi Adai
+    res.push(/^bơni( hơơč)?$/.test(it.t) && next && (next.k === "n" || next.f in PRON) ? { ...it, t: it.t + " kơ" } : it);
+  }
+  if (ask && !tail.includes("lĕ")) tail.push("lĕ");
+  else if (question && !tail.includes("hă") && res.some(x => x.k === "v")) tail.push("hă");
+  return [...res, ...tail.filter(t => !res.length || res.at(-1).t.split(" ").at(-1) !== t).map(t => ({ t }))];
+}
+// äitini → amĭ kâo (omistusliite)
+const lead = it => { const t = it.p && prep(it); return t ? [{ t }] : []; };
+function noun(it, withPrep = true) {
+  const m = low(it.raw).match(/(ni|si|mme|nne)$/), base = it.p.words[0] && fold(it.p.words[0].fi);
+  const own = m && it.t !== "tơdruă" && it.p.guessed && base !== it.f ? { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih" }[m[1]] : null;
+  return [...(withPrep ? lead(it) : []), it, ...(own ? [{ t: own }] : [])];
+}
