@@ -5779,7 +5779,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Suomi | Jarai | Kohta |
 |---|---|---|
 | sinä yönä, jona Herra Jeesus kavallettiin | Khua Yang Yêsu, amăng mlam arăng pơblư̆ hĭ Ñu | 1 Kor. 11:23 |
-| hän otti leivän | mă ƀañ tơpŭng | 1 Kor. 11:23 |
+| ottaa leipä | mă ƀañ tơpŭng | 1 Kor. 11:23 |
 | hän kiitti Jumalaa ja mursi leivän | tơdang Ñu bơni hơơč laih kơ Ơi Adai, Ñu pĕ ƀañ anŭn | 1 Kor. 11:24 |
 | tämä on minun ruumiini, joka on teidän puolestanne | anai yơh jing drơi jan Kâo, jing drơi jan pơala kơ ƀing gih | 1 Kor. 11:24 |
 | tehkää tämä minun muistokseni (1 Kor.) | ngă bĕ tơlơi anai amăng tơlơi djă̱ hơdơr kơ Kâo | 1 Kor. 11:24 |
