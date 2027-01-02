@@ -249,7 +249,8 @@ export default function App() {
         {showTopics && <>
           <h2 className="title">Aiheet</h2>
           <ul className="topics">{TOPIC_LIST.map(t => <li key={t}><button onClick={() => go({ topic: t, q: "" }, true)}>{t}<span>{TOPIC_COUNT[t]}</span></button></li>)}</ul>
-          <p className="more"><button className="btn line" onClick={() => go({ tab: "record", topic: "", q: "" }, true)}>Nauhoita ääntämyksiä</button></p>
+          <p className="more"><button className="btn line" onClick={() => go({ tab: "record", topic: "", q: "" }, true)}>Nauhoita ääntämyksiä</button>
+            <a className="btn line" href="https://www.bible.com/audio-bible/894/GEN.1.JBSV14" target="_blank" rel="noreferrer">Kuuntele Raamattua jaraiksi</a></p>
         </>}
 
         {translating && <Translator q={q} dir={dir} savedIds={savedIds} onOpen={setOpen} onSave={save} />}
