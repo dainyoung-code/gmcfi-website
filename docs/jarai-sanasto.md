@@ -5900,7 +5900,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lupaa minulle | ƀuăn hăng kâo bĕ | Tuom. 15:12 |
 | mistä voin tietää? | hiư̆m kâo dưi thâo | 1 Moos. 15:8 |
 | jos pidät minua ystävänäsi | tơdah ih pơmĭn kâo jing gơyut hăng ih | 1 Sam. 27:5 |
-| luotan sinuun | ih hơmâo jing laih anih kâo kơnang | 1 Sam. 29:6 |
+| sinä olet ollut turvani | ih hơmâo jing laih anih kâo kơnang | 1 Sam. 29:6 |
 | tässä minä olen, lähetä minut | kâo yơh anai. Pơkiaŏ kâo bĕ! | Jes. 6:8 |
 | palatkaa kotikaupunkiinne | ƀing gih wơ̆t glaĭ bĕ pơ plei gih pô | 1 Sam. 8:22 |
 
@@ -7814,7 +7814,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kertoa uudestaan, kertoa jollekulle | ruai glaĭ | 2 Kun. 8:4 |
 | tulla katsomaan sairasta, tulla käymään | rai čuă | Ps. 41:6 |
 | iso kivi | pơtâo prŏng | 1 Sam. 14:33 |
-| lähettää joku | pơkiaŏ rai | Dan. 6:22 |
+| lähettää (joku) | pơkiaŏ rai | Dan. 6:22 |
 | valehdella jollekulle | pơhiăp ƀlŏr | Tuom. 16:10 |
 | puhua hiljaa ja lempeästi | pơhiăp tơdu | 1 Moos. 34:3 |
 | toiselle puolelle | pơ ha̱ng gah adih | Luuk. 8:22 |
