@@ -2870,7 +2870,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | nenärengas | buai adŭng | 1 Moos. 24:30 |
 | hopea- ja kultakorut | gơnam pơhrôp drơi jan ngă hăng amrăk laih anŭn mah | 1 Moos. 24:53 |
-| huntu | khăn rơpi̱h | 1 Moos. 24:65 |
+| huntu | khăn rơpi̱h, khăn pơgang | 1 Moos. 24:65, Laul. l. 4:1 |
 | heinä | rơ̆k krô | 1 Moos. 24:25 |
 
 ### Rukous: Ps. 25 (luettu suoraan JBSV14:stä)
@@ -5012,7 +5012,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | sade tulee oikeaan aikaan | brơi rai ia hơjan amăng djơ̆ bơyan | Hes. 34:26 |
 | aasi tuntee isäntänsä seimen | aseh glai thâo krăn atong rơ̆k khua ñu | Jes. 1:3 |
 | kurkkumaa, melonimaa | hơma mơkai | Jes. 1:8 |
-| leopardi | djrang | Jer. 13:23 |
+| leopardi | djrang, rơmung djrang | Jer. 13:23, Laul. l. 4:8 |
 | vajota mutaan | glŭt amăng lŏn glŭt hlŭ̱ | Jer. 38:6 |
 | tyhjä kaivo | ia dơmŭn thu | Jer. 38:1 |
 
@@ -5425,7 +5425,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Arki: Perhe: rakkaus ja kauniit sanat (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| sinä olet hyvin kaunis | ih hiam rô̆ biă mă | Laul. l. 1:15 |
+| sinä olet hyvin kaunis | ih hiam rô̆ biă mă, Ih hiam rô̆ biă mă yơh | Laul. l. 1:15, Laul. l. 4:1 |
 | sinä olet komea (miehelle) | ih hiam rơkơi biă mă | Laul. l. 1:16 |
 | hän on hyvin kaunis (nainen) | jing hiam bơnai biă mă, ñu hiam bơnai biă mă yơh | 2 Sam. 14:27, Ps. 45:13 |
 | sinä olet vienyt sydämeni | ih hơmâo klĕ mă laih pran jua kâo | Laul. l. 4:9 |
@@ -7636,6 +7636,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | elokuva | phim | Jorai Bible -sovellus |
 | Psalmit | Adoh Bơni Hơơč | Ps. 4:1 |
 | Sananlaskut | Pơrơtưh | Sananl. 31:1 |
+| Laulujen laulu | Adoh Hiam | Laul. l. 4:1 |
 | Matteuksen evankeliumi | Mathiơ | Matt. 15:1 |
 | Luukkaan evankeliumi | Luk | Luuk. 14:1 |
 | Apostolien teot | Bruă Mơnuă | Ap. t. 19:1 |
@@ -8449,6 +8450,43 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | mennä makuulle, mennä nukkumaan | nao đih pĭt | Ps. 4:8 |
 | ajattele tarkasti | pơmĭn dơlăm bĕ | Ps. 4:4 |
 | on paljon riisiä ja viiniä | hơmâo pơdai laih anŭn ia boh kơƀâo rơbeh rơbai | Ps. 4:7 |
+
+### Arki: Laulujen laulu 4, kehon osat ja rakkaus (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| rakkaani, rakas ystäväni | Ơ gơyut khăp kâo hơi | Laul. l. 4:1 |
+| kultaseni (jota rakastan) | Ơ pô kâo khăp hơi | Laul. l. 4:8 |
+| silmäsi | Mơta ih | Laul. l. 4:1 |
+| hiuksesi | ƀŭk ih | Laul. l. 4:1 |
+| vuohilauma | tơpul bơbe | Laul. l. 4:1 |
+| tulla alas vuorelta | trŭn rai mơ̆ng čư̆ | Laul. l. 4:1 |
+| valkoiset hampaat | tơgơi ih kô̱̆ | Laul. l. 4:2 |
+| punainen lanka | mơrai mriah | Laul. l. 4:3 |
+| kaunis suu | amăng bah ih hiam biă mă | Laul. l. 4:3 |
+| granaattiomenan puolikas | sămkrah boh pumƀre | Laul. l. 4:3 |
+| tuhat kilpeä | sa-rơbâo boh khiơl | Laul. l. 4:4 |
+| rohkea ja vahva sotilas | tơhan pơblah khĭn kơtang | Laul. l. 4:4 |
+| aseet | gơnam pơblah | Laul. l. 4:4 |
+| rinta, rinnat | tơsâo | Laul. l. 4:5 |
+| peuran poikanen | ană rơsa | Laul. l. 4:5 |
+| kaksoset (eläimen) | tuh kơmar | Laul. l. 4:5 |
+| pimeys katoaa | tơlơi kơnăm mơmŏt đuaĭ hĭ | Laul. l. 4:6 |
+| ei ole mitään vikaa, ei ole haavaa | ƀu hơmâo gru rơka hơget ôh | Laul. l. 4:7 |
+| kaulakoru, helmet | añŭ pơtâo yom | Laul. l. 4:9 |
+| rakkautesi on ihana | tơlơi khăp ih jing hiam biă mă | Laul. l. 4:10 |
+| parempi kuin viini | mơak hloh kơ ia tơpai | Laul. l. 4:10 |
+| hyvä tuoksu | mơnâo ƀâo hiam | Laul. l. 4:10 |
+| kielen alla | gah yŭ jơlah | Laul. l. 4:11 |
+| vaatteittesi tuoksu | mơnâo ƀâo hiam mơ̆ng sum ao ih | Laul. l. 4:11 |
+| lukittu puutarha | đang krư̆ khuă hĭ | Laul. l. 4:12 |
+| lukita, lukossa | krư̆ khuă hĭ | Laul. l. 4:12 |
+| suljettu lähde | ia bluh kơđŏl hĭ | Laul. l. 4:12 |
+| hyvät hedelmät | boh čroh jơma̱n | Laul. l. 4:13 |
+| sahrami, keltainen mauste | kơñit | Laul. l. 4:14 |
+| aaloe | alôê | Laul. l. 4:14 |
+| herää! | mơdưh bĕ | Laul. l. 4:16 |
+| puhaltaa puutarhaan | thut ƀơi đang kâo | Laul. l. 4:16 |
+| syödä hyviä hedelmiä | ƀơ̆ng khul boh čroh hiam jơma̱n | Laul. l. 4:16 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
