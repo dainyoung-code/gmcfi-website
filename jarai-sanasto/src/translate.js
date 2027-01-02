@@ -32,10 +32,10 @@ const name = w => (/^\p{Lu}/u.test(w.fi) ? 1 : 0);
 for (const k of ["j", "f"]) for (const list of INDEX[k].values()) list.sort((a, b) => a.rank - b.rank || name(a.w) - name(b.w));
 
 // Suomen taivutetut muodot ja synonyymit → sanaston sana (lista: suomi.js).
-const FI = {};
+const FI = {}, FI_RAW = {};
 for (const [base, forms] of Object.entries(FORMS)) {
   const key = clean(base);
-  if (INDEX.f.has(key)) for (const f of forms.split(" ")) FI[fold(f)] ??= key;
+  if (INDEX.f.has(key)) for (const f of forms.split(" ")) { FI[fold(f)] ??= key; (FI_RAW[fold(f)] ??= new Set()).add(f); }
 }
 
 const WORD_LIST = [...INDEX.f.keys()].filter(k => !k.includes(" ") && k.length > 3);
@@ -47,7 +47,8 @@ const sameLetters = (key, raw, n) => !/[äö]/.test(raw) || INDEX.f.get(key).som
 // Arvaus taivutetusta suomen sanasta: "taloon" → "talo". Mieluummin ei mitään kuin väärä sana.
 function guess(word, raw) {
   const plain = word.replace(/ko$/, ""); // oletko → olet
-  for (const w of [word, plain]) { if (FI[w]) return FI[w]; if (w !== word && INDEX.f.has(w)) return w; }
+  for (const w of [word, plain]) { if (FI[w] && (!/[äö]/.test(nfc(raw)) || [...FI_RAW[w]].some(f => nfc(raw).startsWith(f) || f === nfc(raw)))) return FI[w]; // sää ei ole saa
+    if (w !== word && INDEX.f.has(w)) return w; }
   if (word.length < 4 || NO_GUESS.test(word)) return null;
   // Ensin oikea taivutus (pisin vartalo), sitten pelkkä samanlainen alku.
   for (let n = word.length; n > 2; n--) for (const kind of ["n", "v"]) {

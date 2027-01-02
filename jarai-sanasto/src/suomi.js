@@ -15,7 +15,7 @@ export const FORMS = {
   "tehdä": "teen teet tekee teemme teette tekevät tee tehkää teki tein teit tekivät tehnyt tehneet tekemään tehdään", "nähdä": "näen näet näkee näemme näette näkevät näe näki näin nähnyt nähneet näimme",
   "antaa": "annan annat annamme annatte antavat anna antakaa antoi annoin antoivat antanut annetaan annettu", "haluta": "haluan haluat haluaa haluamme haluatte haluavat halusi halusin haluatko tahtoa tahdon tahdot tahtoo tahdomme",
   "voida": "voin voit voi voimme voitte voivat voisi voitko voinko voiko", "syödä": "söit söimme söitte söitkö syötkö syöttekö syön syöt syö syömme syötte syövät syökää söi söin söivät syönyt syömään syödään", "juoda": "joitko juotko joivat joimme juon juot juo juomme juotte juovat juokaa joi join juonut juomaan",
-  "saada": "saaneet saakaa saivatko saan saat saa saamme saatte saavat sai sain saivat saanut saanko saako", "sanoa": "sanoit sanoivat sanoimme sanon sanot sanoo sanoi sanoin sanovat sano sanokaa sanonut", "tietää": "tiedän tiedät tiedämme tietävät tiedä tiesi tiesin osata osaan osaat osaa osaamme osaavat",
+  "saada": "saitko saimme saitte saatko saaneet saakaa saivatko saan saat saa saamme saatte saavat sai sain saivat saanut saanko saako", "sanoa": "sanoit sanoivat sanoimme sanon sanot sanoo sanoi sanoin sanovat sano sanokaa sanonut", "tietää": "tiedän tiedät tiedämme tietävät tiedä tiesi tiesin osata osaan osaat osaa osaamme osaavat",
   "puhua": "puhun puhut puhuu puhumme puhuvat puhu puhukaa puhui puhuin puhunut puhumaan", "kertoa": "kerron kerrot kertoo kerromme kertovat kerro kertokaa kertoi kertoivat kertonut", "kysyä": "kysyn kysyt kysyy kysymme kysy kysykää kysyi",
   "vastata": "vastaan vastaat vastaa vastaavat vastatkaa vastasi vastannut", "kuulla": "kuulen kuulet kuulee kuulemme kuulevat kuule kuuli kuulin kuulleet kuullut kuultu", "kuunnella": "kuuntelen kuuntelet kuuntelee kuuntele kuunnelkaa kuunteli kuuntelemaan",
   "peloissaan": "pelästyi pelästyä pelätä pelkää pelkään pelkäät pelkäävät pelätkö pelkäsi pelkäsin pelkäsivät pelätkää pelkäämme", "nousta ylös": "nousta nouse nousee nousen nouskaa nousi nousivat nousemme", "nousta eloon": "noussut",
@@ -24,7 +24,7 @@ export const FORMS = {
   "nukkua": "nukun nukut nukkuu nuku nukkukaa nukkui nukkumaan nukuin", "herätä": "herätä herään heräsin", "odottaa": "odotan odotat odotamme odottavat odota odottakaa odotti", "etsiä": "etsin etsit etsii etsimme etsitte etsivät etsi etsikää",
   "löytää": "löydän löydät löytyy löysi löysin löydä löytänyt", "ottaa": "otan otat otamme ottavat ota ottakaa otti ottivat ottanut", "tuoda": "tuon tuot tuo tuokaa toi toin tuonut", "viedä": "vien viet vie viekää vei vein",
   "avata": "avaan avaat avaa avatkaa avasi avasivat", "sulkea": "suljen suljet sulje sulki", "jättää": "jätän jätät jätä jättäkää jätti jättivät", "hylätä": "hylkää hylkään hylkäät hylkäsi hylännyt hylkäävät", "unohtaa": "unohda unohdan unohdat unohdin unohtanut unohtakaa",
-  "muistaa": "muistan muistat muista muistakaa muistamme", "oppia": "opin opit oppii oppimaan", "opettaa": "opetan opetat opeta opettakaa opetti opettanut", "lukea": "luen luet lukee lue lukekaa luki", "kirjoittaa": "kirjoitan kirjoita kirjoitti",
+  "muistaa": "muistan muistat muista muistakaa muistamme", "oppia": "opin opit oppii oppimaan", "opettaa": "opetan opetat opeta opettakaa opetti opettanut", "lukea": "luemme luette lukevat lukemaan lukenut luin luen luet lukee lue lukekaa luki", "kirjoittaa": "kirjoitan kirjoita kirjoitti",
   "rakastaa": "rakastan rakastat rakastamme rakastavat rakasta", "luottaa": "luotan luotat luotamme luota luottakaa", "uskoa": "uskon uskot uskoo uskomme uskovat uskokaa uskoi", "toivoa": "toivon toivot toivomme",
   "rukoilla": "rukoilen rukoilet rukoilee rukoilemme rukoile rukoilkaa rukoili rukoilevat", "siunata": "siunaa siunaan siunatkoon siunasi siunaat siunatkaa siunaamme", "auttaa": "autan autat autamme auta auttakaa auttoi auttavat auttanut",
   "kiittää": "kiitos kiitä kiitän kiitämme kiittäkää kiittävät kiitti", "iloita": "iloitsen iloitse iloitkaa iloitsemme iloitsi riemuitkaa", "itkeä": "itken itket itkee itke itkekää itki", "nauraa": "nauran nauroi naura",
@@ -67,6 +67,7 @@ export const FORMS = {
   "kuume": "kuumetta",
   "kaivata": "kaipaan kaipaat kaipaa kaipaamme kaipaavat ikävöin", "tarvita": "tarvitsen tarvitset tarvitsee tarvitsemme tarvitsette tarvitsevat tarvitsetko", "seurakunta": "kirkko kirkon kirkkoon kirkossa kirkosta kirkolle kirkkoa", "kärryt, vaunut, ajoneuvo": "auto auton autoa autolla autossa autoon autosta autot",
   "voikaa hyvin": "näkemiin hyvästi", "tervehdys sinulle": "hei moi terve", "olla auki": "auki avoinna", "olla lukossa": "lukossa",
+  "lumi": "lunta lumen",
   "pää": "päätä", "muta": "mutaan", "riita": "riitaan", "sade": "sataa satoi sateen",
 };
 // Nämä näyttävät toiselta sanalta, mutta tarkoittavat muuta: ei arvata. (Kirjoitettu ilman ä- ja ö-pisteitä.)
