@@ -781,7 +781,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | punainen | mriah | Ilm. 6:4 |
 | valkoinen | kô̱̆ | Ilm. 6:2 |
 | musta | jŭ̱ | Ilm. 6:5 |
-| kalpea | pur | Ilm. 6:8 |
+| kalpea | pur, ƀlơ̆ | Ilm. 6:8, Dan. 5:6 |
 | vihreä, tuore | mơtah | 1 Moos. 1:30 |
 | sininen lanka | mơrai mik | 2 Moos. 25:4 |
 | purppuralanka | mơrai mla̱ng | 2 Moos. 25:4 |
@@ -6579,7 +6579,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lakaista pois | kih huet | Jes. 14:23 |
 | pesuallas | kơƀŭng | 1 Kun. 7:38 |
 | repaleiset vaatteet | sum ao tơĭ tel | 2 Sam. 1:2 |
-| puuvilla | hơmlơi | Jes. 19:9 |
+| puuvilla | hơmlơi, kơpaih | Jes. 19:9, 4 Moos. 12:10 |
 | lanka, yksi lanka | sa arăt hrĕ | 1 Moos. 14:23 |
 | kahva | grŏn | Tuom. 3:22 |
 | tanko, salko | gai pơkăl | 4 Moos. 21:8 |
@@ -7010,7 +7010,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | pyytää hartaasti, anoa | kwưh | Fil. 4:6 |
 | toivo, toivoa | čang rơmang | Room. 15:13 |
 | rauha, rauhallinen | rơno̱m | Ps. 34:14 |
-| rauhassa, turvassa | rơnua | Ps. 4:8 |
+| rauhassa, turvassa | rơnua, rơnŭk rơnua | Ps. 4:8, Ps. 4:8 |
 | liitto, liittyä yhteen | pơgop | 1 Joh. 1:3 |
 | kunnia, maine | ang | Luuk. 2:14 |
 | laki, käsky, tapa | juăt | Joh. 13:34 |
@@ -7417,6 +7417,123 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kahdeksankymmentä | sapănpluh | Ps. 90:10 |
 | huutaa kovaa | ur dreo | Esra 3:12 |
 | yön aikana | amăng mlam | Job 30:17 |
+
+### Pikkusanat: tavallisia sanapareja lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| mitä asiaa, mikä asia | hơget tơlơi | Matt. 20:21 |
+| luottaa ja uskoa johonkuhun | đaŏ kơnang kơ | Joh. 3:15 |
+| yksi ihminen, eräs | sa čô | Ruut 4:13 |
+| ei tiedä, ei osaa | ƀu thâo | Joh. 9:12 |
+| ei enää (jatku) | dơ̆ng tah | Luuk. 7:13 |
+| kaikki asiat | abih bang tơlơi | 1 Joh. 3:20 |
+| kaikki ihmiset | abih bang mơnuih | Gal. 6:10 |
+| ihmiset | ƀing mơnuih | 4 Moos. 13:28 |
+| olla yhdessä jonkun kanssa | dŏ hrŏm hăng | 1 Sam. 16:18 |
+| kylän väki, kansa | ană plei | Ps. 100:3 |
+| hilpeä, riemukas | mơak mơai | Sananl. 15:13 |
+| elää vielä, olla yhä | ăt dŏ | 1 Moos. 45:28 |
+| ymmärtää hyvin | thâo hluh | Sananl. 25:3 |
+| tunnistaa, tuntea joku | thâo krăn | Ps. 139:1 |
+| etsiä (kadonnutta) | hơduah sem | Joh. 20:15 |
+| ystävykset | gơyut gơyâo | Luuk. 15:6 |
+| tuoda tänne | ba rai | 1 Moos. 43:31 |
+| palata johonkin | glaĭ pơ | 1 Kun. 1:53 |
+| mennä johonkin | nao pơ | Ap. t. 27:43 |
+| yhdessä samassa paikassa | hrŏm hơbĭt | Ap. t. 1:6 |
+| keitä | ƀing hlơi | 1 Moos. 48:8 |
+| tehdä jonkun mukaan, noudattaa | ngă tui | Jaak. 1:22 |
+| aivan kuin, olla kuin | jing kar hăng | 1 Kor. 14:20 |
+| se asia | tơlơi anŭn | Tuom. 6:29 |
+| tämä asia | tơlơi anai | 4 Moos. 13:30 |
+| pian, kohta tapahtuva | jĕ či | Luuk. 8:24 |
+| mitään, yhtään mitään | hơget gĕt | Luuk. 22:35 |
+| jonkun edessä | ƀơi anăp | 2 Sam. 6:14 |
+| jonkun nimessä | amăng anăn | Jaak. 5:14 |
+| eräänä päivänä | sa hrơi | Tuom. 16:1 |
+| olla hyvä | jing hiam | Ps. 100:5 |
+| tehdä hyvää | ngă hiam | Gal. 4:12 |
+| mennä yhdessä jonkun kanssa | nao hrŏm hăng | Ruut 1:16 |
+| huutaa avuksi | iâu kwưh | Ps. 28:1 |
+| ei kenelläkään, ei kukaan | ƀu hơmâo hlơi pô | Room. 3:10 |
+| levoton, hämmentynyt | rŭng răng | Ps. 142:6 |
+| vaikeus, hätä | tơlơi tơnap | 2 Kun. 6:28 |
+| uutinen, ilmoitus | tơlơi pơthâo | Ps. 112:7 |
+
+### Pikkusanat: perussanoja lauseista, neljäs osa (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hakea (vettä) | sŏ | Joh. 4:7 |
+| kiehua, poreilla (lyhyt muoto) | blŭk | Job 41:31 |
+| koskea, koskettaa | tĕk | 2 Moos. 19:13 |
+| siepata (lyhyt muoto) | hơñăk | Ilm. 12:5 |
+| hakata polttopuita (lyhyt muoto) | kŏh | Joos. 9:21 |
+| kuoria (lyhyt muoto) | lo̱k | 1 Moos. 30:37 |
+| maksaa veroa (lyhyt muoto) | duh | Room. 13:6 |
+| metsästää (lyhyt muoto) | lua | 1 Moos. 27:3 |
+| haihtua (lyhyt muoto) | hơyŭh | Ps. 68:2 |
+| puhaltaa (torveen) | ayŭp | Tuom. 7:18 |
+| jyristä (ukkonen) | đăh | Ilm. 11:19 |
+| haukkua (koira) | grŏh | 2 Moos. 11:7 |
+| palmikoida | amoăñ | 1 Piet. 3:3 |
+| pudistaa (päätä) | tơtăh | Mark. 15:29 |
+| avata, irrottaa (solmu) | tơleh | Luuk. 3:16 |
+| vahtia | krăp | Luuk. 20:20 |
+| piirtää kuva | ča̱r | Hes. 4:1 |
+| paikattu | thep | Joos. 9:5 |
+| jauhaa (viljaa) | tơ̆p | Matt. 24:41 |
+| nielaista | lun | Job 7:19 |
+| huokaista (lyhyt muoto) | kơhôih | Ps. 77:3 |
+| pilkkoa (lihaa) | tơčŏh | Miika 3:2 |
+| märehtiä (lyhyt muoto) | mơmăh | 5 Moos. 14:6 |
+| samentaa | pơčơkŏl | Hes. 32:2 |
+| inhota (lyhyt muoto) | hơƀak | Hes. 6:9 |
+| leikata (kynnet) | čơkăp | 5 Moos. 21:12 |
+| vaihtaa (vaatteet) | plih | 1 Moos. 41:14 |
+| laskea alas köydellä | pơañreng | Mark. 2:4 |
+| sekoittaa (johonkin) | lŭk | 3 Moos. 2:4 |
+| sulaa (lyhyt muoto) | lê̱k | Ps. 147:18 |
+| tapella (lyhyt muoto) | pơtaih | 5 Moos. 25:11 |
+| häiritä jotakuta | pơtơpăk | Luuk. 11:7 |
+| estää (jotakuta tulemasta) | khă | Mark. 10:14 |
+| vapauttaa (veloista) | phư | 5 Moos. 15:1 |
+| puskea (sarvilla) | bơnŭh | 2 Moos. 21:28 |
+| höylätä | tơluăh | Jes. 44:13 |
+| tippua | tơdjŏh | Sananl. 27:15 |
+| viedä alas, purkaa (kuorma) | pơtrŭn | Ap. t. 21:3 |
+| tuijottaa (lyhyt muoto) | gle̱ng | Ps. 22:17 |
+| päällystää (lyhyt muoto) | lo̱m | 2 Moos. 26:32 |
+| kurittaa (lyhyt muoto) | phak | 2 Moos. 32:34 |
+| huijata (lyhyt muoto) | pleč | 1 Moos. 29:25 |
+| hiki (lyhyt muoto) | hâŏ | 1 Moos. 3:19 |
+| nilkka (lyhyt muoto) | kañ | Ap. t. 3:7 |
+| kantapää (lyhyt muoto) | kơđŭl | 1 Moos. 3:15 |
+| pohje (lyhyt muoto) | pơtih | Dan. 10:6 |
+| parta | blâo ka̱ng | 1 Moos. 41:14 |
+| saha (lyhyt muoto) | anuă | 2 Sam. 12:31 |
+| polku (lyhyt muoto) | glong | Luuk. 3:4 |
+| raja (maan) | guai | Joos. 1:4 |
+| kanto (puun) | atŭt | Jes. 11:1 |
+| nuppu (lyhyt muoto) | mơtuăt | 4 Moos. 17:5 |
+| alttari (lyhyt muoto) | kơnưl | 1 Moos. 12:7 |
+| kipinä (lyhyt muoto) | anga̱r | Job 41:19 |
+| tuhka (lyhyt muoto) | hơbâo | Est. 4:1 |
+| lammastarha (lyhyt muoto) | war | Joh. 10:1 |
+| torni (lyhyt muoto) | kơtŭm | Neh. 3:1 |
+| paperi | hră mơar | 2 Joh. 1:12 |
+| maakunta | kwar | Ap. t. 23:34 |
+| kuuro (lyhyt muoto) | tơngĭl | Luuk. 7:22 |
+| kypsä (hedelmä) | hơnui | Aam. 8:1 |
+| liukas | tơbơr | Ps. 73:18 |
+| sileä | daŏ | Luuk. 3:5 |
+| tylsä (terä) | čŭl | Saarn. 10:10 |
+| kallellaan (lyhyt muoto) | pơče̱ng | Dan. 7:5 |
+| nuori ja vihreä (ruoho) | mơda | Mark. 6:39 |
+| matala (vesi) | đêl | Ap. t. 27:41 |
+| kivinen | rơga | Matt. 13:5 |
+| ylihuominen | kơdih | 1 Sam. 20:12 |
+| kuun päivä (päivämäärässä) | lơ | Hes. 40:1 |
+| hämärä | hơhuñ | 2 Kun. 7:5 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu

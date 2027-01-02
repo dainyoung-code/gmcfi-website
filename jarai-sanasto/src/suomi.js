@@ -77,7 +77,7 @@ export function stems(w) {
   else if (/[lnr]{2}a$/.test(w)) add("v", [w.slice(0, -2) + "e", w.slice(0, -2) + "i", w.slice(0, -2)]);
   else if (/sta$/.test(w)) add("v", [w.slice(0, -2) + "e", w.slice(0, -2) + "i", w.slice(0, -2)]);
   else if (/ita$/.test(w)) add("v", [w.slice(0, -1) + "se", w.slice(0, -1) + "si", w.slice(0, -1)]);
-  else if (/[aou]ta$/.test(w)) add("v", [w.slice(0, -2) + "a", w.slice(0, -2) + "si", w.slice(0, -1), w.slice(0, -2) + "n"]);
+  else if (/..[aou]ta$/.test(w)) add("v", [w.slice(0, -2) + "a", w.slice(0, -2) + "si", w.slice(0, -1), w.slice(0, -2) + "n"]);
   else if (/oida$/.test(w)) add("v", [w.slice(0, -2), w.slice(0, -2) + "tse"]);
   return [...out];
 }
