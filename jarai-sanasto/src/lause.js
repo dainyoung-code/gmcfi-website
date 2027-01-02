@@ -14,7 +14,7 @@ for (const [jra, list] of Object.entries({
 })) for (const f of list.split(" ")) PRON[fold(f)] = jra;
 const SUBJ = set("minä sinä hän me te he mä sä"), GEN = set("minun sinun hänen meidän teidän heidän mun sun");
 const NEG = { en: "kâo", et: "ih", ei: "", emme: "ƀing gơmơi", ette: "ƀing gih", eivat: "" };
-const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi milloin miten kuinka montako paljonko");
+const ASK = set("ketä mitä mikä missä mistä minne mihin kuka kenen kenet miksi milloin miten kuinka montako paljonko");
 const BREAK = set("ja mutta koska että jos kun sillä vai tai");
 const THIS = Object.fromEntries([..."tämä tämän tätä tässä tällä tähän".split(" ").map(f => [fold(f), "anai"]), ..."tuo tuon tuota tuossa tuolla se sen siinä siihen".split(" ").map(f => [fold(f), "anŭn"])]);
 const ADJ = set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas sokea kuuro kallis helppo vaikea väsynyt nälkäinen janoinen rohkea kypsä kipeä laiska ahkera viisas tyhmä leveä kapea matala syvä sileä liukas vihreä sininen tuore lihava laiha vapaa nopea hidas");
@@ -65,6 +65,7 @@ function kindOf(p) {
 
 const person = raw => {
   const f = low(raw);
+  if (/^(osaan|puhun|otan|annan)(ko|kö)?( |$)/.test(f)) return "kâo";
   if (/^(teen|syön|juon|vien|tuon|saan|myyn|jään)(ko|kö)?$/.test(f)) return "kâo";
   if (/^(on|oli|onko|oliko)$/.test(f) || /([aeiouyäö])\1n$|[aeiouyäö]h[aeiouyäö]n$/.test(f)) return null;
   if (/mme$/.test(f)) return "ƀing gơmơi";
@@ -101,6 +102,16 @@ export function inOrder(parts, short, question) {
   if (items.some(it => HAVE[it.f] || /^(minulla|sinulla|hanella|meilla|teilla|heilla) /.test(it.f))) items.forEach((it, i) => { if (it.t === "čơđai") it.t = /^(kaksi|kolme|nelja|viisi|kuusi|seitseman|kahdeksan)$/.test(items[i - 1]?.f) ? "čô ană" : "ană"; });
   // haluan kotiin → kiăng nao pơ sang
   for (let i = 1; i < items.length; i++) if (/^kotiin$/.test(items[i].f) && /^halua/.test(items[i - 1].f)) { items[i] = { ...items[i], t: "nao pơ sang", k: "x" }; }
+  // vanhempi kuin minä → tha hloh kơ kâo, paras → hiam hloh
+  const MORE = { vanhempi: "tha hloh", isompi: "prŏng hloh", suurempi: "prŏng hloh", pienempi: "anet hloh", parempi: "hiam hloh", paras: "hiam hloh", vahvempi: "kơtang hloh" };
+  items.forEach((it, i) => { const w = MORE[it.f]; if (w && !(it.f === "vanhempi" && i === items.length - 1 && i === 0)) { it.t = w; it.k = "x"; it.miss = false; const n = items[i + 1]; if (n?.f === "kuin") { n.t = "kơ"; n.k = "x"; n.miss = false; } } });
+  // kuinka monta ihmistä → hơdôm čô mơnuih
+  if (/^kuinka( monta| paljon)?$/.test(items[0]?.f)) { const k = items.findIndex(x => /(^| )ihmis/.test(x.f)); if (k > 0 && k <= 2) { items[k].t = "mơnuih"; items[k].k = "n"; items[k].miss = false; items[0].t = "hơdôm čô"; items[0].miss = false; items.splice(1, k - 1); } }
+  // lainaa minulle rahaa → brơi kâo čan prăk, kysyn sinulta → tơña kơ ih
+  if (items[0] && /^lainaa$/.test(items[0].f) && items[1]?.f === "minulle") { items[0].t = "brơi kâo čan"; items.splice(1, 1); }
+  for (let i = 1; i < items.length; i++) { const w = { minulta: "kâo", sinulta: "ih", hanelta: "ñu", meilta: "ƀing gơmơi", teilta: "ƀing gih", heilta: "ƀing gơñu" }[items[i].f]; if (w && /^(kysy|pyyd|pyys|pyyt)/.test(items[i - 1].f)) { items[i].t = "kơ " + w; items[i].p = { ...items[i].p, guessed: false }; items[i].k = "x"; } }
+  // juo vettä → mơñum ia bĕ
+  const last_ = items.length - 1; if (last_ > 0 && (items[1].k === "n" || last_ === 1) && / bĕ$/.test(items[0].t)) { items[0].t = items[0].t.replace(/ bĕ$/, ""); items.bee = true; }
   // oma lapsi = ană, lapsi yleensä = čơđai
   items.forEach((it, i) => { if (it.t === "čơđai" && (/^(laps|last).+(ni|si|nsa|mme|nne)$|^lastaan$/.test(low(it.raw)) || GEN.has(items[i - 1]?.f))) it.t = "ană"; });
   // mene kotiisi → pơ sang ih
@@ -151,6 +162,8 @@ export function inOrder(parts, short, question) {
     if (BREAK.has(it.f) && clause.some(x => x.k === "v")) { flush(false); out.push(it); } else clause.push(it);
   }
   flush(question);
+  if (items.bee && !out.some(x => /(^| )bĕ$/.test(x.t))) out.push({ t: "bĕ" });
+  if (items.some(x => /^ƀu hơmâo hlơi pô$/.test(x.t)) && !out.some(x => /(^| )ôh$/.test(x.t))) out.push({ t: "ôh" });
   return out;
 }
 function oneClause(c, question) {
@@ -208,7 +221,7 @@ function oneClause(c, question) {
         // avaan, leikkaan, pelkään: minä-muoto, vaikka lopussa on pitkä vokaali
         const who = /(aan|ään)(ko|kö)?$/.test(low(it.raw)) && bases(it).some(b => /[aou]ta$/.test(b)) ? "kâo" : person(it.raw), isBase = it.p.words.length && !it.p.guessed;
         if (who && !isBase) { res.push({ t: who }); hasSubj = true; lastWho = who; }
-        else if (i === 0 && !isBase && (/^(lepää|herää|avaa|leikkaa|lainaa|korjaa)$/.test(low(it.raw)) || !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw))) && !/^(on|oli)$/.test(it.f)) { if (!/^kiitos/.test(it.f)) tail = ["bĕ"]; }
+        else if (i === 0 && !isBase && (/^(lepää|herää|avaa|vastaa|leikkaa|lainaa|korjaa)$/.test(low(it.raw)) || !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw))) && !/^(on|oli)$/.test(it.f)) { if (!/^kiitos/.test(it.f)) tail = ["bĕ"]; }
       }
       if (first && /(ko|kö)$/.test(low(it.raw)) && !ask && !neg) tail.push("hă");
       const done = /^(olenko|oletko|onko|olemmeko|oletteko|ovatko|olen|olet|on|olemme|olette|ovat|ole|oli|olivat)$/.test(it.f) && c.slice(i + 1, i + 4).some(x => x.k === "v" && /(nut|nyt|neet|lut|lyt|leet|ssut|ssyt|sseet|rrut)$/.test(low(x.raw)));

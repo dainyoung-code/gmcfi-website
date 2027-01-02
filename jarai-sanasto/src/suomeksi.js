@@ -17,7 +17,7 @@ const ODD = { olla: ["ole", "ole"], tehdä: ["teke", "tee"], nähdä: ["näke", 
   maata: ["makaa", "makaa"], kuunnella: ["kuuntele", "kuuntele"], ajatella: ["ajattele", "ajattele"], suudella: ["suutele", "suutele"], riidellä: ["riitele", "riitele"], kiistellä: ["kiistele", "kiistele"], taistella: ["taistele", "taistele"], työskennellä: ["työskentele", "työskentele"], tapella: ["tappele", "tappele"], kulkea: ["kulke", "kulje"], hakea: ["hake", "hae"], lähteä: ["lähte", "lähde"] };
 function verbStem(w) {
   if (ODD[w]) return ODD[w];
-  if (/[dt][aä]$/.test(w) && /(oida|öidä|uoda|yödä|aada|iedä|yydä)$/.test(w)) return [w.slice(0, -2), w.slice(0, -2)];
+  if (/[dt][aä]$/.test(w) && /(oida|öidä|uida|äydä|äydä|uoda|yödä|aada|iedä|yydä)$/.test(w)) return [w.slice(0, -2), w.slice(0, -2)];
   if (/(ll|nn|rr|st)[aä]$/.test(w)) { const s = w.slice(0, -2) + "e"; return [s, s]; }
   if (/it[aä]$/.test(w)) { const s = w + "x"; return [s.slice(0, -2) + "se", s.slice(0, -2) + "se"]; }
   if (/[aouyäeö]t[aä]$/.test(w)) { const s = w.slice(0, -2) + w.at(-1); return [s, s]; }
@@ -93,7 +93,7 @@ const NO = [, "en", "et", "ei", "emme", "ette", "eivät"];
 const ADJ = new Set("kateellinen kiireinen lämmin ahkera laiska iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas kipeä sokea kuuro vihreä kallis herkullinen helppo vaikea väsynyt nälkäinen rohkea kypsä laiska viisas matala syvä sileä liukas lihava laiha kova kylläinen janoinen märkä ahkera vapaa rikki valmis".split(" "));
 const PREP = { "amăng": "ssa", "ƀơi": "lla", "mơ̆ng": "sta", "pơ": "in", "kơ": "lle", "nao pơ": "in", "glaĭ pơ": "in", "truh kơ": "in" };
 const DROP = new Set(["ôh", "yơh", "laih", "đa", "ăh", "hơi", "či", "hĭ", "kơ", "sĭt yơh"]), QUEST = new Set(["lĕ", "hă", "mơ̆", "mơ̆n"]);
-const VERB = /(taa|tää|kaa|kää|paa|pää|vaa|vää|naa|nää|laa|lää|ella|ellä|illa|illä|oida|öidä|iedä|uoda|yödä|yydä|aada|hdä|nua|hua|sua|skea|lkea|tkeä|skeä|ksyä|syä|sty[aä]|ntua|ntyä|oa|stua|stuä|ata|ätä|ota|uta|ytä|usta|estä|uosta|ulla|uolla|urra|ennä|ia|iä|lvää|ymmärtää)$/;
+const VERB = /(taa|tää|kaa|kää|paa|pää|vaa|vää|naa|nää|laa|lää|ella|ellä|illa|illä|oida|öidä|iedä|uoda|yödä|yydä|aada|hdä|nua|hua|sua|skea|lkea|tkeä|skeä|ksyä|syä|sty[aä]|ntua|ntyä|oa|stua|stuä|ata|ätä|ota|uta|ytä|usta|estä|uosta|ulla|uolla|uida|urra|ennä|ia|iä|lvää|ymmärtää)$/;
 const NOTVERB = new Set("maa pää vapaa kunnia asia leipä".split(" "));
 const headVerb = t => { const w = t.split(" ")[0]; return isVerb(w) && (t === w || !/^(ja|tai)$/.test(t.split(" ")[1])); };
 const conjAll = (t, p) => { const [w, ...rest] = t.split(" "); return [conj(w, p), ...rest].join(" "); };
@@ -123,6 +123,15 @@ export function finnish(parts, short, question) {
     if (/^ƀu dưi nao$/.test(j)) { open.push(one("ƀu", "ei"), one("dưi", "voida"), one("nao", "mennä")); return; }
     if (j === "ƀu dưi" && next) { open.push(one("ƀu", "ei"), one("dưi", "voida")); return; }
     if (j === "hơmư̆ bĕ" && next) { open.push(one("hơmư̆", "kuulla"), one("bĕ", "bĕ")); return; }
+    if (j === "ƀu hơmâo hlơi pô" && next) { open.push(one("hlơi pô_", "kukaan"), one("ƀu", "ei")); return; }
+    if (j === "hiam hloh" && parts.length > 1) { open.push(one("hiam", "hyvä"), one("hloh", "enemmän")); return; }
+    const very = i && j.match(/^(\S+) biă mă$/), adj = very && translate(very[1], "j")?.whole?.find(w => ADJ.has(short(w)));
+    if (adj) { open.push({ src: very[1], words: [adj] }, one("biă mă", "hyvin")); return; }
+    if (j === "plei" && nx === "prŏng") { open.push(one("plei prŏng", "kaupunki")); return; }
+    if (j === "prŏng" && pv === "plei") return;
+    const on = next && j.match(/^(\S+) ƀơi$/), onV = on && translate(on[1], "j")?.whole?.find(w => headVerb(short(w)));
+    if (onV && !P[nx]) { open.push({ src: on[1], words: [onV] }, one("ƀơi", "jonkin päällä")); return; }
+    if (j === "ƀu thâo" && next?.words[0] && isVerb(short(next.words[0]))) { open.push(one("ƀu", "ei"), one("thâo", "osata")); return; }
     if (j === "thâo hluh") { open.push({ src: j, words: [{ fi: "ymmärtää", jra: j }] }); return; }
     if (j === "phŭn" && next && nfc(next.src) === "kơyâo") { open.push({ src: "phŭn kơyâo", words: [{ fi: "puu", jra: "phŭn kơyâo" }] }); return; }
     if (j === "kơyâo" && i && nfc(parts[i - 1].src) === "phŭn") return;
@@ -170,12 +179,23 @@ export function finnish(parts, short, question) {
   for (let i = it.length - 2; i > 0; i--) if ((it[i - 1].kind === "num" || it[i - 1].j === "hơdôm") && /^(čô|drơi|boh|ƀĕ|blah|pŏk|ară|ƀe̱|klŏ|hnơč)$/.test(it[i].j) && it[i + 1].kind === "n") it.splice(i, 1);
   // prŏng biă mă → hyvin iso, yom đơi → liian kallis
   for (let i = 1; i < it.length; i++) if (/^(biă mă|đơi|hloh)$/.test(it[i].j) && it[i - 1].kind === "a") { it[i - 1] = { ...it[i - 1], adv: { "biă mă": "hyvin", "đơi": "liian", "hloh": "enemmän" }[it[i].j] }; it.splice(i, 1); i--; }
+  // Hră anai jing hră hlơi → kenen kirja tämä on
+  if (it.length >= 4 && it.at(-1).j === "hlơi" && it.at(-2).kind === "n" && it.some(x => x.t === "olla") && it.some(x => x.j === "anai" || x.j === "anŭn")) return [{ t: "kenen" }, { t: it.at(-2).t }, { t: it.some(x => x.j === "anai") ? "tämä" : "se" }, { t: "on?" }];
   // kysymyssana alkuun: Ih ngă hơget lĕ → mitä sinä teet
   if (it.some(x => QUEST.has(x.j)) || question || !it.some(x => x.j === "ôh")) { const q = it.findIndex(x => /^(hơget|hơget tơlơi|pơpă|pă|mơ̆ng pă|pơpă anih|hơbĭn|hlơi|hlơi pô)$/.test(x.j)); if (q > 0 && it.slice(0, q).every(x => ["v", "x", "p", "n"].includes(x.kind) && !/^(ƀu|hăng|laih anŭn)$/.test(x.j)) && it.slice(0, q).some(x => x.kind === "v")) it.unshift(...it.splice(q, 1)); }
   for (const x of it) if (/^hơget( tơlơi)?$/.test(x.j)) x.t = it.some(y => y.j === "ƀu" || y.j === "anăm") ? "mitään" : "mitä";
   const where = it.find(x => /^(pơpă( anih)?|pă)$/.test(x.j)); if (where && (where.j === "pă" || it.some(x => x.j === "dŏ"))) where.t = "missä";
   const who_ = it.findIndex(x => x.j === "hlơi");
   if (who_ === 1 && it[0].kind === "n" && /^(anai|anŭn)$/.test(it[2]?.j) && it.length <= 4) return [{ t: "kenen" }, { t: it[0].t }, { t: it[2].j === "anai" ? "tämä" : "se" }, { t: "on?" }];
+  // Bơni kơ ih lu → kiitos sinulle paljon
+  if (/^bơni/.test(it[0]?.j) && it.some(x => /(^| )ih$/.test(x.j)) && it.length <= 4 && it.every(x => ["bơni", "kơ", "ih", "kơ ih", "lu", "bơni kơ"].includes(x.j))) return [{ t: "kiitos" }, { t: "sinulle" }, ...(it.some(x => x.j === "lu") ? [{ t: "paljon" }] : [])];
+  // tha hloh kâo → vanhempi kuin minä
+  const CMP = { vanha: "vanhempi", hyvä: "parempi", iso: "isompi", suuri: "suurempi", pieni: "pienempi", kaunis: "kauniimpi", vahva: "vahvempi", pitkä: "pidempi", kallis: "kalliimpi" };
+  for (let i = 0; i < it.length; i++) if (it[i].adv === "enemmän" && CMP[it[i].t]) {
+    it[i] = { ...it[i], t: CMP[it[i].t], adv: null };
+    let k = i + 1; if (it[k]?.j === "kơ") it.splice(k, 1);
+    if (P[it[k]?.j]) it[k] = { j: "", t: "kuin " + P[it[k].j][1], kind: "x" }; else if (it[k]?.kind === "n") it[k] = { j: "", t: "kuin " + it[k].t, kind: "x" };
+  }
   // Anăn ih hơget → mikä sinun nimesi on
   const nm = it.findIndex(x => x.j === "anăn"); if (nm >= 0 && it.length === 3 && it.some(x => /^hơget/.test(x.j)) && it.some(x => x.kind === "p")) { const q = P[it.find(x => x.kind === "p").j]; return [{ t: "mikä" }, { t: q[2] }, { t: owned("nimi", "nimi", q[0]) }, { t: "on?" }]; }
   const out = [], say = (t, miss) => out.push({ t, miss });
@@ -255,10 +275,14 @@ export function finnish(parts, short, question) {
       if (!verbDone || verbDone === "no") {
         say(command && !who && !neg ? conjAll(x.t, 0) : neg ? conjAll(x.t, 0) : who ? conjAll(x.t, who) : it.length > 1 && i > 0 && ["n", "a"].includes(prev?.kind) ? conjAll(x.t, 3) : command ? conjAll(x.t, 0) : x.t);
         verbDone = true; if (!who) who = 3;
-      } else say(/^(oppia|mennä|tulla|opettaa|kutsua|pyytää)$/.test(lastWas) && !x.t.includes(" ") ? conj(x.t, "maan") : x.t);
+      } else say(/^(oppia|mennä|tulla|opettaa|kutsua|pyytää)$/.test(lastWas) ? conjAll(x.t, "maan") : x.t);
       if ((x.j === "nao pơ" || x.j === "glaĭ pơ") && n?.kind === "n") { const f = decl(n.t === "talo" ? "koti" : n.t, "in"), a = it[i + 2]; if (f) { if (a?.kind === "p" && it[i + 3]?.kind !== "v") { poss(P[a.j]); say(owned(f, n.t, P[a.j][0])); i++; } else say(f); i++; } }
       continue;
     }
+    if (x.j === "kơ" && n && lastVerb === "kysyä" && P[n.j]) { say([, "minulta", "sinulta", "häneltä", "meiltä", "teiltä", "heiltä"][P[n.j][0]]); i++; continue; }
+    if (x.j === "hră" && /^(kirjoittaa|lähettää)$/.test(lastVerb)) { say("kirjeen"); continue; }
+    // lu gơyut → monta ystävää
+    if (x.j === "lu" && n?.kind === "n" && !MASS.has(n.t) && partitive(n.t)) { say("monta"); say(partitive(n.t)); i++; continue; }
     // djru kơ ih → auttaa sinua, bơni kơ Yahweh → ylistää Herraa
     if (x.j === "kơ" && n && verbDone && PARTV.has(lastVerb) && !/^(antaa|puhua|laulaa|rukoilla|pyytää|opettaa|haluta|keittää)$/.test(lastVerb)) {
       if (P[n.j]) { say(P[n.j][3]); i++; continue; }
@@ -306,8 +330,10 @@ export function finnish(parts, short, question) {
     if (/^(kaukana|lähellä)$/.test(x.t) && !verbDone && who && !neg) { say(conj("olla", who)); verbDone = true; lastVerb = "olla"; }
     if (x.kind === "a" && verbDone === "no") { say("ole"); verbDone = true; lastVerb = "olla"; }
     if (x.kind === "a" && !verbDone && who && !neg) { say(conj("olla", who)); verbDone = true; lastVerb = "olla"; }
-    if (!who && !verbDone && /^\p{L}{4,}t$/u.test(x.t) && it.slice(i + 1).some(y => y.kind === "v")) who = 6;
+    if (!who && !verbDone && /^(kaikki )?\p{L}{4,}t$/u.test(x.t) && it.slice(i + 1).some(y => y.kind === "v")) who = 6;
     if (x.adv) say(x.adv);
+    // me olemme iloisia
+    if (x.kind === "a" && who > 3 && lastVerb === "olla" && /nen$/.test(x.t)) { say(x.t.slice(0, -3) + har(x.t, "sia")); continue; }
     say(x.t, x.miss);
   }
   const res = out.filter(x => x.t);

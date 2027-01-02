@@ -1,6 +1,9 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "auto": "autonsa autoni autosi automme",
+  "purra": "puri purin puree purevat purivat purrut",
+  "juosta": "juoksen juokset juoksee juoksemme juoksevat juokse juoksi juoksin juoksivat juossut",
   "ommella": "ompelen ompelet ompelee ompelemme ompelevat ompele ompeli ompelin",
   "uida": "ui uin uit uimme uivat uinut uimaan",
   "paha": "huono huonoa huonon huonot huonoja",
@@ -36,7 +39,7 @@ export const FORMS = {
   "kiittää": "kiitos kiitä kiitän kiitämme kiittäkää kiittävät kiitti", "iloita": "iloitsen iloitse iloitkaa iloitsemme iloitsi riemuitkaa", "itkeä": "itken itket itkee itke itkekää itki", "nauraa": "nauran nauroi naura",
   "laulaa": "lauletaan laulakaamme laulan laulat laulamme laula laulakaa lauloi laulavat", "laulut": "laulu laulua laulun lauluja", "palvella": "palvelen palvelee palvelemme palvele palvelkaa palveli palvelemaan", "tehdä työtä": "töihin töissä työskennellä työskentelen työskentelee työskentelemme työskentele",
   "maksaa": "maksan maksat maksamme maksa maksoi korvata korvaan", "ostaa": "ostan ostat ostamme osta osti ostin ostaisi", "myydä": "myyn myyt myy myi", "jakaa (kaikille)": "jaan jaa jakakaa jakoi", "puhaltaa": "puhalsi puhaltavat", "heittää": "heitän heitä heitti heittivät heittäkää",
-  "lyödä": "lyön lyöt lyö löi löivät", "sitoa": "sidon sido sitoi", "kuolla": "kuolen kuolee kuoli kuolivat kuollut kuolleet kuolleista kuolleen kuolemme", "elää": "elän elät elämme elävät elä eläkää eli elossa elävä elävää elävän eläneet",
+  "lyödä": "lyön lyöt lyö löi löivät", "sitoa": "sidon sido sitoi", "kuolla": "kuoli kuolin kuolivat kuollut kuolee kuolevat kuolen kuolee kuoli kuolivat kuollut kuolleet kuolleista kuolleen kuolemme", "elää": "elän elät elämme elävät elä eläkää eli elossa elävä elävää elävän eläneet",
   "syntyä": "synnyin syntyi syntynyt syntyy syntyivät", "palata": "palaan palaat palaa palatkaa palasi palasivat palannut palaamme", "kääntyä": "käänny kääntykää kääntyi käännyn", "seurata": "seuraa seuraan seuraamme seuratkaa seurasi seurasivat", "asua": "jääneet jäämään jäävä jäänyt asun asut asuu asumme asuvat asui asuin pysyä pysyn pysyy pysykää pysy jään jää jäi jäädä jäädään",
   "pyytää": "pyydän pyydät pyydä pyytäkää pyysi pyysin", "tuntea": "tunne tunneta tunnen tunnet tuntee tunnemme tuntevat tunsi", "kantaa": "kannan kannat kanna kantoi kantavat kantakaa", "nostaa ylös": "nostaa nostan nosta nosti", "armahtaa": "armahda armahdan armahti", "anteeksi antaa": "anteeksi",
   "pelastaa": "pelasta pelasti pelastat pelastan", "katsoa": "katson katsot katsoo katso katsokaa katsoi katsoivat", "kutsua": "kutsu kutsun kutsui kutsuu kutsutaan", "pestä": "pesi pesin pesit pesivät pesimme pesen peset pesee pese peski", "loistaa": "loista loistavat", "pukea": "puen pue pukekaa puki",

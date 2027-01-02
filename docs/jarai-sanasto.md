@@ -718,7 +718,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | orjantappurakruunu | đoăn pơtao hăng hrĕ rơ̆k drơi | Matt. 27:29 |
 | juutalaisten kuningas | Pơtao kơ ƀing Yehudah | Matt. 27:29 |
 | Golgata | Golgotha | Matt. 27:33 |
-| hän kuoli | tơĭ pran | Matt. 27:50 |
+| hän antoi henkensä, hän kuoli | tơĭ pran | Matt. 27:50 |
 | Todella tämä oli Jumalan Poika | Sĭt Pô anai yơh jing Ană Ơi Adai | Matt. 27:54 |
 
 ### Joulu: enkeli ja Maria (luettu suoraan JBSV14:stä)
@@ -6214,7 +6214,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Pikkusanat: lauseen rakentaminen (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| monta ihmistä (sanan edessä) | ƀing | Ps. 135:2 |
+| joukko ihmisiä (sanan edessä) | ƀing | Ps. 135:2 |
 | monta (esineiden edessä) | khul | Ps. 36:6 |
 | asia (tekee verbistä nimisanan) | tơlơi | Ps. 36:5 |
 | kehotus: tee näin! (lauseen lopussa) | bĕ | Ps. 81:1 |
