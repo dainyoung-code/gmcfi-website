@@ -5,6 +5,7 @@ Jarai (`jra`): käytä aina sanastoa `docs/jarai-sanasto.md` (pohjana Raamattu J
 Kerää uudet sanat vain JBSV14-Raamatusta, ei uutisista eikä muista sanakirjoista (käyttäjän ohje 1.1.2027).
 
 ## Sanasto-sovellus (jarai-sanasto/)
+**SIIRRETTY 2.1.2027 omaan repoon `dainyoung-code/jarai-sanasto` (yksityinen), ja Vercel julkaisee sovelluksen sieltä. Älä muuta enää kansiota `jarai-sanasto/` tässä repossa. Uudet sanat lisätään uuden repon tiedostoon `docs/jarai-sanasto.md`; täällä oleva sanasto on kopio sivuston jarainkielisiä tekstejä varten. Alla oleva on vanhaa ohjetta.**
 Jarai–suomi–jarai sanasto ja kääntäjä: https://jarai-sanasto.vercel.app. Ihan oma sovelluksensa, ei osa seurakunnan sivua (käyttäjän toive 2.1.2027): ei seurakunnan nimeä eikä linkkejä. Vanha osoite /sanasto ohjaa sinne.
 Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-sanasto` (Root Directory `jarai-sanasto`). Jokainen push julkaisee molemmat projektit.
 - `src/App.jsx` näkymät, `src/words.js` haku, `src/translate.js` kääntäjä (sanasta sanaan, pisin osuma ensin), `src/sw.js` toiminta ilman nettiä.
