@@ -7762,6 +7762,77 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | ei muutu | ƀu pơplih | Mal. 3:6 |
 | ei hylkää | ƀu hơngah lui | Room. 11:2 |
 
+### Arki: Lyhyitä lauseita: kolmas erä Raamatun lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ei ole lapsia | ƀu hơmâo ană | 1 Moos. 15:2 |
+| ei voi lähteä, ei voi tulla mukaan | ƀu dưi nao | 1 Kun. 13:9 |
+| ei mitään syötävää | ƀu hơmâo gơnam ƀơ̆ng | Mark. 8:1 |
+| muinoin, ennen aikaan | đưm hlâo | Hepr. 11:2 |
+| nostaa käsi ylös | đĭ tơngan | Neh. 8:6 |
+| olla synnyttämässä (lyhyt muoto) | đih apui | 1 Moos. 38:28 |
+| maata sängyssä | đih ƀơi sưng | Ap. t. 28:8 |
+| jokaisen täytyy | rĭm čô khŏm | 1 Kor. 11:28 |
+| synnyttää pian | jĕ či tơkeng | Jes. 26:17 |
+| saviruukku (lyhyt muoto) | čeh lŏn | Ps. 31:12 |
+| paljon enemmän | lu hloh | Luuk. 19:8 |
+| palata pian | wơ̆t glaĭ tañ | 2 Kun. 1:5 |
+| huutaa kovalla äänellä | ur kraih | Sananl. 1:20 |
+| vahinko | tơlơi răm | 2 Moos. 22:6 |
+| uusi asia | tơlơi phrâo | Jes. 43:19 |
+| ilo, riemu | tơlơi mơak | Jes. 35:10 |
+| mitä se tarkoittaa | hơget tơlơi kiăng laĭ | Ap. t. 17:20 |
+| mitä mieltä olet | hơget tơlơi ih pơmĭn | Matt. 22:17 |
+| tulevaisuus, tuleva elämä | tơlơi hơdip pơanăp | Jer. 31:17 |
+| oikeudenmukaisesti, oikein | hăng tơlơi djơ̆ | 5 Moos. 16:18 |
+| nousta seisomaan | tơgŭ dŏ dơ̆ng | Neh. 8:5 |
+| jos joku | tơdah hlơi pô | Jaak. 1:5 |
+| tyytyä, riittää minulle | tŭ djŏp | Hepr. 13:5 |
+| tulla alas, laskeutua tänne | trŭn rai | 1 Tim. 1:15 |
+| jonkin vuoden kuluttua | thŭn tơdơi | Gal. 1:18 |
+| tietää varmasti | thâo sĭt | 2 Kun. 5:15 |
+| kuiva ja vedetön | thu krô | 5 Moos. 8:15 |
+| hyvin nopeasti, pian | tañ biă mă | Ilm. 22:12 |
+| rikkoa, lyödä rikki | taih pơčah | 3 Moos. 11:33 |
+| jonkin aikaa | sui ƀiă | 1 Moos. 26:3 |
+| oma koti (sinun) | sang ih pô | 2 Sam. 11:8 |
+| mutta ei ole | samơ̆ ƀu hơmâo | Jes. 41:17 |
+| suuri joukko (ihmisiä) | sa tơpul mơnuih | Ilm. 7:9 |
+| yksi kuukausi | sa blan | 4 Moos. 11:20 |
+| tunti, tunnin aika | rơwang mông | Joh. 11:9 |
+| kävellä jonkin päällä | rơbat ƀơi | Joh. 6:19 |
+| kävellä ympäri | rơbat jum dar | 2 Sam. 11:2 |
+| kulkea läpi, kulkea ohi | rơbat găn | 4 Moos. 20:19 |
+| hyvin levoton | rŭng răng biă mă | Ps. 142:6 |
+| säilyttää, varastoida | răk pioh | 1 Moos. 41:49 |
+| odottaa kärsivällisesti (lyhyt) | gir run dŏ tơguan | Ps. 37:7 |
+| kertoa uudestaan, kertoa jollekulle | ruai glaĭ | 2 Kun. 8:4 |
+| tulla katsomaan sairasta, tulla käymään | rai čuă | Ps. 41:6 |
+| iso kivi | pơtâo prŏng | 1 Sam. 14:33 |
+| lähettää joku | pơkiaŏ rai | Dan. 6:22 |
+| valehdella jollekulle | pơhiăp ƀlŏr | Tuom. 16:10 |
+| puhua hiljaa ja lempeästi | pơhiăp tơdu | 1 Moos. 34:3 |
+| toiselle puolelle | pơ ha̱ng gah adih | Luuk. 8:22 |
+| tuolla, tuonne | pơ adih | Jes. 28:10 |
+| nukkua rauhassa (lyhyt) | pĭt rơnŭk | Ps. 4:8 |
+| vanha ihminen, vanhus | pô tha | 1 Moos. 43:33 |
+| työntekijä, työmies | pô mă bruă | 1 Tim. 5:18 |
+| puhaltaa pois, ajaa pois | puh pơđuaĭ | Jes. 41:16 |
+| pukeutua kauniiksi, laittautua | prap rơmet | Jes. 61:10 |
+| valmistaa jollekulle | prap pre brơi | 2 Kun. 9:21 |
+| kylät ja kylän asukkaat | plei pla | Mark. 6:36 |
+| juuri tulla, saapua juuri | phrâo truh | 1 Sam. 9:12 |
+| monta erilaista | phara phara | 1 Tim. 5:13 |
+| tehdä pahaa | ngă sat | 1 Moos. 31:36 |
+| mennä syömään | nao ƀơ̆ng huă | Luuk. 11:37 |
+| mennä nopeasti | nao tañ | 1 Sam. 9:12 |
+| mennä eteenpäin | nao pơanăp | Sananl. 4:25 |
+| mennä kotiin | nao pơ sang | 1 Moos. 19:2 |
+| mennä töihin | nao mă bruă | Matt. 20:4 |
+| lainata joltakulta | rơkâo čan mơ̆ng | 2 Kun. 4:3 |
+| ostaa joltakulta | blơi mơ̆ng | 3 Moos. 25:15 |
+| mistä sinä tulet (lyhyt) | mơ̆ng pă ih rai | Joh. 19:9 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
