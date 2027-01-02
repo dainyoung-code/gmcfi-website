@@ -7434,7 +7434,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | hilpeä, riemukas | mơak mơai | Sananl. 15:13 |
 | elää vielä, olla yhä | ăt dŏ | 1 Moos. 45:28 |
 | ymmärtää hyvin | thâo hluh | Sananl. 25:3 |
-| tunnistaa, tuntea joku | thâo krăn | Ps. 139:1 |
+| tuntea (joku), tunnistaa | thâo krăn | Ps. 139:1 |
 | etsiä (kadonnutta) | hơduah sem | Joh. 20:15 |
 | ystävykset | gơyut gơyâo | Luuk. 15:6 |
 | tuoda tänne | ba rai | 1 Moos. 43:31 |
