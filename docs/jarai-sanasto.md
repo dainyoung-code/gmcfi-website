@@ -4022,7 +4022,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | hääateria | tơlơi ƀơ̆ng huă pơkol | Matt. 22:2 |
 | tulkaa syömään | rai bĕ kiăng kơ ƀơ̆ng huă, rai ƀơ̆ng bĕ | Matt. 22:4, Sananl. 9:5 |
-| kaikki on valmista | abih bang bruă hơmâo giŏng laih | Matt. 22:4 |
+| kaikki on valmista | abih bang bruă hơmâo giŏng laih, abih bang gơnam prap pre giŏng laih | Matt. 22:4, Luuk. 14:17 |
 | he eivät halunneet tulla | ƀing gơñu ƀu kiăng rai ôh | Matt. 22:3 |
 | juhlavieraat | ƀing tuai ƀơ̆ng huă | Matt. 22:11 |
 | syödä pöydän ääressä | ƀơ̆ng huă ƀơi kơƀa̱ng | 2 Sam. 9:10 |
@@ -4201,7 +4201,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kansi | kơnŏp | 2 Kun. 12:9 |
 | tehdä pieni reikä | ƀŏh amăng anet | 2 Kun. 12:9 |
 | kivenhakkaajat | ƀing khăt boh pơtâo, ƀing treh pơtâo | 2 Kun. 12:12, Esra 3:7 |
-| kulut, menot | tơlơi pơhoăč | 2 Kun. 12:12 |
+| kulut, menot, kustannukset | tơlơi pơhoăč | 2 Kun. 12:12 |
 | laskea rahat | yap khul prăk, yap prăk | 2 Kun. 12:10, 2 Kun. 22:4 |
 | maksaa työntekijöille | kla kơ ƀing mă bruă | 2 Kun. 12:14 |
 | työnjohtaja | khua wai lăng abih bang ƀing mă bruă, khua wai bruă | 1 Kun. 5:14, 2 Kun. 22:5 |
@@ -7634,6 +7634,8 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Tuomarien kirja | Khua Phat Kơđi | Jorai Bible -sovellus |
 | Ruutin kirja | HʼRut | Jorai Bible -sovellus |
 | elokuva | phim | Jorai Bible -sovellus |
+| Matteuksen evankeliumi | Mathiơ | Matt. 15:1 |
+| Luukkaan evankeliumi | Luk | Luuk. 14:1 |
 | Apostolien teot | Bruă Mơnuă | Ap. t. 19:1 |
 ### Arki: Lyhyitä lauseita: poimittu Raamatun lauseista (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -8260,6 +8262,54 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Jeesuksen nimessä | Amăng anăn Yêsu | Ap. t. 19:13 |
 | epäjumalan temppeli | sang yang rơba̱ng | Ap. t. 19:24 |
 | ihmisten tekemät jumalat | ƀing yang mơnuih mơnam pơkra | Ap. t. 19:26 |
+
+### Arki: Luukas 14, kutsu, juhla ja rakentaminen (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| laskea kustannukset | yap lăng kơ tơlơi pơhoăč | Luuk. 14:28 |
+| ei pysty saamaan valmiiksi | ƀu dưi pơgiŏng hĭ | Luuk. 14:29 |
+| alkaa rakentaa taloa | čơdơ̆ng ma̱n pơdơ̆ng laih sang | Luuk. 14:30 |
+| kutsua ystävät | jak iâu ƀing gơyut gơyâo | Luuk. 14:12 |
+| talon isäntä, isäntä | khua sang | Luuk. 14:21 |
+| häät, hääjuhla | anih ƀơ̆ng huă dŏ rơkơi bơnai | Luuk. 14:8 |
+| lounas (päivällä) | tơlơi ƀơ̆ng huă ƀơi yang hrơi dơ̆ng | Luuk. 14:12 |
+| tehdä juhlaruokaa | pơkra tơlơi ƀơ̆ng huă | Luuk. 14:13 |
+| valita paikka | ruah mă anih dŏ | Luuk. 14:7 |
+| paras paikka, kunniapaikka | anih dŏ yom pơpŭ | Luuk. 14:7 |
+| huonoin paikka, viimeinen paikka | anih dŏ ƀu yom pơpŭ | Luuk. 14:9 |
+| anna paikkasi hänelle | Lui brơi bĕ anih dŏ gih kơ pô anai | Luuk. 14:9 |
+| tule pian! | Rai tañ bĕ | Luuk. 14:17 |
+| ostin juuri pellon | Kâo phrâo blơi laih hơma | Luuk. 14:18 |
+| menen katsomaan peltoani | kâo kiăng nao lăng hơma kâo | Luuk. 14:18 |
+| menin juuri naimisiin (mies sanoo) | Kâo phrâo dŏ bơnai | Luuk. 14:20 |
+| härkäpari, kaksi härkää | grop rơmô dui | Luuk. 14:19 |
+| etsiä syy, ettei tarvitse mennä | hơduah tơhơnal tơlơi ƀu kiăng nao | Luuk. 14:18 |
+| kapea katu, kuja | jơlan kơčep | Luuk. 14:21 |
+| mene nopeasti | Jač amač nao bĕ | Luuk. 14:21 |
+| ei ole vielä täynnä | ăt aka bă | Luuk. 14:22 |
+| talo täyttyy ihmisistä | sang kâo či bă hăng mơnuih | Luuk. 14:23 |
+| maksaa takaisin jollekin | kla glaĭ kơ | Luuk. 14:14 |
+| tarkkailla, pitää silmällä | dŏ krăp lăng | Luuk. 14:1 |
+| turvotus, vesipöhö | ruă pơur | Luuk. 14:2 |
+| pudota kaivoon | lê̆ amăng ia dơmun | Luuk. 14:5 |
+| rampa (jalka) | jo tơkai | Luuk. 14:13 |
+| kymmenentuhatta (ihmistä) | sa-rơbăn čô | Luuk. 14:31 |
+| kaksikymmentätuhatta (ihmistä) | dua-rơbăn čô | Luuk. 14:31 |
+| harkita tarkkaan, miettiä ensin | pơmĭn črong sai lăng | Luuk. 14:31 |
+| lähettiläs, edustaja | khua pơala | Luuk. 14:32 |
+| tehdä rauha, neuvotella rauhasta | pơhiăp pơrơno̱m | Luuk. 14:32 |
+| hyödyllinen, hyöty | tơlơi tŭ yua | Luuk. 14:35 |
+| heittää ulos, heittää pois | glŏm hĭ | Luuk. 14:35 |
+
+### Saarna: Luukas 14 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| parantaa sapattina | pơsuaih mơnuih amăng hrơi Saƀat | Luuk. 14:3 |
+| Jumala alentaa ylpeän | Ơi Adai či ngă kơ ñu luă gŭ hĭ | Luuk. 14:11 |
+| se, joka nöyrtyy | hlơi pô luă gŭ ñu pô | Luuk. 14:11 |
+| vanhurskaiden ylösnousemus | hrơi Ñu pơhơdip glaĭ ƀing mơnuih tơpă hơnơ̆ng | Luuk. 14:14 |
+| pitää Jeesusta tärkeimpänä | yap Kâo jing yom pơphan hloh | Luuk. 14:26 |
+| olla Jeesuksen opetuslapsi | jing hĭ ding kơna Kâo | Luuk. 14:27 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
