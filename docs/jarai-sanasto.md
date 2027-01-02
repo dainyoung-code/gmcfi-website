@@ -7635,6 +7635,55 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Ruutin kirja | HʼRut | Jorai Bible -sovellus |
 | elokuva | phim | Jorai Bible -sovellus |
 
+### Arki: Lyhyitä lauseita: poimittu Raamatun lauseista (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kaikesta sydämestä | hăng abih pran jua | Kol. 3:23 |
+| uskoa sydämessä, luottaa (johonkin) | đaŏ kơnang amăng | Ps. 119:42 |
+| olla vielä elossa | ăt dŏ hơdip | 1 Moos. 45:28 |
+| hallita, pitää huolta (johtaja) | wai lăng | 1 Tim. 3:6 |
+| tämä maailma | lŏn tơnah anai | 1 Tim. 1:15 |
+| puhua jonkun kanssa | pơhiăp hăng | 2 Joh. 1:12 |
+| naapurissa, lähellä | re̱ng gah | Room. 13:9 |
+| aivan yksin | kơnơ̆ng hơjăn | 1 Sam. 21:1 |
+| toivoa, että | kwưh kiăng | 1 Sam. 25:6 |
+| olla täällä, jäädä tänne | dŏ pơ anai | 2 Kun. 2:2 |
+| asua lähellä | dŏ jĕ | Ap. t. 10:6 |
+| jäädä jäljelle | dŏ glaĭ | Aam. 5:15 |
+| viedä mukanaan, saattaa | dui ba | 1 Sam. 30:15 |
+| täynnä jotakin | bă hăng | Saarn. 11:3 |
+| siinä paikassa | pơ anih anŭn | Jaak. 4:13 |
+| tiellä, kadulla | ƀơi jơlan | Sananl. 1:20 |
+| ei puutu, ei ole puutetta | ƀu kơƀah | Luuk. 22:35 |
+| ei voi tehdä | ƀu dưi ngă | Room. 7:18 |
+| hylätä, jättää yksin | đuaĭ lui | Sananl. 27:10 |
+| mennä ulos käymään | tơbiă nao | 1 Moos. 34:1 |
+| yksi vuosi | sa thŭn | 1 Sam. 27:7 |
+| tulla tänne | rai pơ anai | Ilm. 4:1 |
+| ikuisesti, aina ja iankaikkisesti | nanao hlŏng lar | Ps. 136:1 |
+| hyvin iloinen | mơak biă mă | 1 Moos. 30:13 |
+| tarkoittaa (mitä se tarkoittaa) | kiăng laĭ | Ef. 5:2 |
+| mikä tavara, mikä esine | hơget gơnam | Sak. 5:6 |
+| pelästyä kovasti | huĭ bra̱l | 1 Sam. 28:5 |
+| sinä päivänä | amăng hrơi anŭn | 3 Moos. 23:28 |
+| johonkin asti, saakka | hlŏng truh | Ap. t. 28:23 |
+| olla juuri tekemässä | hlak ngă | Neh. 6:3 |
+| älä ole vihainen | anăm hil | 1 Moos. 18:30 |
+| älä anna (jonkun tehdä) | anăm brơi | Jer. 38:24 |
+| joka ilta (lyhyt muoto) | rĭm klăm | Ps. 92:2 |
+| ei nähdä, ei löytää | ƀu ƀuh | 1 Sam. 9:4 |
+| palata takaisin johonkin | wơ̆t glaĭ pơ | Mal. 3:7 |
+| huolet, levottomuus | tơlơi rŭng răng | Ps. 142:2 |
+| pimeys (jossa ei näe) | tơlơi kơnăm mơmŏt | Joh. 1:5 |
+| lähteä jostakin, tulla ulos | tơbiă rai | Sananl. 7:15 |
+| tehdä kaikki, mitä | ngă tui abih bang | 2 Sam. 15:15 |
+| mutta ei | samơ̆ ƀu | Jes. 41:17 |
+| yksi kirje, arkki paperia | sa pŏk hră | 2 Kun. 5:5 |
+| hoitaa ja kasvattaa (lasta) | răk rong | 1 Moos. 35:8 |
+| olla huolissaan jostakusta | pơmĭn ƀlơ̆ng kơ | 1 Sam. 10:2 |
+| kotimaahan, maahan (johonkin) | pơ lŏn čar | Matt. 2:13 |
+| heikot ihmiset | ƀing tơdu | Ap. t. 20:35 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
