@@ -1,6 +1,7 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "pudota": "putosi putoaa putoan putosin putosivat",
   "pysähtyä": "pysähdyn pysähdyt pysähdymme pysähtyy pysähtyvät pysähdy pysähtyi",
   "turvapaikka": "turvani turvamme turvasi",
   "aloittaa": "aloitetaan aloitetaanko",

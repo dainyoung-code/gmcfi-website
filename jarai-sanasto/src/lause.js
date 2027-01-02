@@ -144,6 +144,19 @@ export function inOrder(parts, short, question) {
     if (it.f === "keita" && i === 0 && n) mk(it, "hơtŭk", "v");
     if (/^(halaa|halaan)$/.test(it.f)) mk(it, "kuar", "v");
     if (it.f === "toivon" && i > 0 && /^(anta|anto|minu|sinu|hane|meil|heil)/.test(items[i - 1].f) && items.some(x => /^(anta|anto)/.test(x.f))) put("tơlơi čang rơmang", "x");
+    // tuli köyhäksi → jing hĭ ƀun rin
+    if (/^(tulla|tulen|tulee|tuli|tulin|tulivat|tulevat)$/.test(it.f) && n && /ksi$/.test(n.f)) mk(it, "jing hĭ", "v");
+    if (/^(luo|luokse)$/.test(it.f) && i > 0 && items[i - 1].k === "n") { items[i - 1].t = "pơ " + items[i - 1].t; put(""); }
+    if (it.f === "vastaan" && i > 1 && /^(juoks|men|tul)/.test(items[i - 2].f) && /^(hanta|minua|sinua|meita|heita)$/.test(items[i - 1].f)) { items[i - 2].t = (/^juoks/.test(items[i - 2].f) ? "đuaĭ nao" : "nao") + " bưp"; put(""); }
+    if (/^(vanhempi|nuorempi)$/.test(it.f) && n && /^(vel|sisar|sisko)/.test(n.f)) { n.t = /^vel/.test(n.f) ? (it.f === "vanhempi" ? "ayŏng" : "adơi") : it.f === "vanhempi" ? "amai" : "adơi"; put(""); }
+    if (/^kadonnu(t|tta)$/.test(it.f) && n?.k === "n") put("rơngiă", "a");
+    if (/^johannes$/.test(it.f)) put("Yôhan", "n");
+    if (/^(veivat|vei|vein)$/.test(it.f)) mk(it, "ba", "v");
+    if (/^haudalle$/.test(it.f)) { put("pơ pơsat"); }
+    if (/^opetuslapsille(en)?$/.test(it.f)) put("kơ ƀing ding kơna" + (/en$/.test(it.f) ? " ñu" : ""));
+    if (it.f === "monta" && it.t === "khul") put("lu");
+    if (i === 0 && /^Ơ /.test(it.t) && n?.k === "v") it.t = it.t.slice(2);
+    if (/^kateen(sa|i)$|^kateesi$/.test(it.f) && items.slice(0, i).some(x => /^tart/.test(x.f))) { const g = GEN.has(items[i - 1]?.f) && items[i - 1]; if (g) { put(PRON[g.f]); g.t = ""; } else put("ñu"); }
     if (it.f === "rikki") put("răm", "a");
     if (/^(kenka|kengat|kenkani|kenkasi|kenkansa|kenkia)$/.test(it.f)) { put("tơkhŏ", "n"); it.p = { ...it.p, guessed: true, words: it.p.words.length ? it.p.words : [{ fi: "kenkä", jra: "tơkhŏ" }] }; }
     if (/^matka(ni|mme)?$/.test(it.f)) put("jơlan", "n");
@@ -255,6 +268,8 @@ export function inOrder(parts, short, question) {
   flush(question && !items.withWho);
   if (items.withWho) out.push({ t: items.withWho === true ? "hăng hlơi" : items.withWho }, { t: "lĕ" });
   if (items.bee && !out.some(x => /(^| )bĕ$/.test(x.t))) out.push({ t: "bĕ" });
+  // uskoa ilman kohdetta: đaŏ kơnang kơ → đaŏ
+  for (let i = 0; i < out.length; i++) if (/^đaŏ kơnang kơ$/.test(out[i].t) && (!out[i + 1] || /^(ôh|hă|bĕ|laih)$/.test(out[i + 1].t))) out[i] = { ...out[i], t: "đaŏ" };
   if (items.length <= 4 && items.some(x => /^ƀu \S|^anăm /.test(x.t)) && !out.some(x => /(^| )ôh$/.test(x.t))) out.push({ t: "ôh" });
   return out;
 }
