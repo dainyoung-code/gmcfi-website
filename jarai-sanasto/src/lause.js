@@ -122,6 +122,13 @@ export function inOrder(parts, short, question) {
   const mk = (it, t, k) => { it.t = t; it.k = k; it.miss = false; it.p = { ...it.p, guessed: true }; };
   items.forEach((it, i) => {
     const n = items[i + 1];
+    if (it.f === "tuuli puhaltaa" && items[i - 1]?.k === "a") { it.t = "angĭn " + items[i - 1].t + " thut"; it.k = "x"; items[i - 1].t = ""; }
+    if (it.f === "tuuli" && i <= 1) { it.k = "n"; it.t = "angĭn"; it.miss = false; }
+    if (it.f === "tulvii") mk(it, "blai", "v");
+    if (/^(teemme|teen|tee|tekee|teki|tekivat)$/.test(it.f) && n?.f === "tulen") { n.t = "apui"; n.k = "n"; n.miss = false; }
+    if (it.f === "suoraan") { it.t = "tơpă"; it.k = "x"; it.miss = false; }
+    if (/^(vasen|oikea)$/.test(it.f) && n && /^(kasi|jalka|silma|korva|puoli)/.test(n.f)) { it.t = it.f === "vasen" ? "ieo" : "hơnuă"; it.k = "a"; n.k = "n"; }
+    if (/^(hinta|hinnat)$/.test(items[0].f) && /^korkea/.test(it.f)) { it.t = "yom"; it.miss = false; }
     if (/^(hae|haen|haemme|hakee|haki|hain)$/.test(it.f)) mk(it, "nao mă", "v");
     if (/^(heraan|heraat|heraatko|heraamme)$/.test(it.f)) mk(it, "mơdưh", "v");
     // pidän sinusta → khăp kơ ih
@@ -132,6 +139,8 @@ export function inOrder(parts, short, question) {
     if (it.f === "ole" && items[i - 1]?.f === "ei" && i === 1 && n && i + 2 === items.length && !/^(taalla|siella|kotona)$/.test(n.f) && n.k !== "a") it.t = "hơmâo";
     if (/^(nousi|nousen|nousee|nousivat|nousimme)$/.test(it.f) && n && /(vuorelle|veneeseen|laivaan|katolle|puuhun)$/.test(n.f)) it.t = "đĭ";
   });
+  // talo palaa → apui ƀơ̆ng sang
+  if (items.length === 2 && items[1].f === "palaa" && /^(talo|metsa|puu|kirkko|kyla|pelto)$/.test(items[0].f)) return [{ t: "apui ƀơ̆ng" }, { t: items[0].t }];
   if (items[0]?.f === "joka" && items[1]?.k === "v") { items[0].t = "hlơi pô"; }
   const pair = (a, b, t, k = "v") => { for (let i = 0; i + 1 < items.length; i++) if (a.test(items[i].f) && b.test(items[i + 1].f)) { items[i] = { ...items[i], t, k, miss: false }; items.splice(i + 1, 1); } };
   pair(/^(tulen|tulet|tulee|tulemme|tulevat|tule|tuli|tulivat|tulin)$/, /^takaisin$/, "wơ̆t glaĭ"); pair(/^maistu/, /^hyvalta$/, "jing jơma̱n"); pair(/^mihin$/, /^aikaan/, "hơbĭn", "x"); pair(/^(olen|olet|on|olemme|olette|ovat)$/, /^naimisissa$/, "hơmâo sang anŏ laih"); pair(/^jotain$/, /^syotavaa$/, "gơnam ƀơ̆ng", "n");
