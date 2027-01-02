@@ -1819,7 +1819,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | taivaan portti | amăng ja̱ng kơ plei hiam | 1 Moos. 28:17 |
 | Jumalan talo | sang Ơi Adai dŏ | 1 Moos. 28:17 |
 | minä varjelen sinua, minne menetkin | Kâo či dŏ hrŏm hăng ih laih anŭn răk wai ih pơpă anih ih nao | 1 Moos. 28:15 |
-| pylväs | gơ̆ng | 1 Moos. 28:18 |
+| pylväs | gơ̆ng, tơmĕh | 1 Moos. 28:18, Tuom. 16:25 |
 
 ### Rukous: Jeesuksen rukous (Joh. 17) ja Ps. 37 (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -6139,7 +6139,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 |---|---|---|
 | isä, lupasit sen | Ơ ama, ih hơmâo ƀuăn laih | Tuom. 11:36 |
 | hänellä on vain yksi lapsi | kơnơ̆ng hơmâo sa čô ană anŭn đôč | Tuom. 11:34 |
-| mene, lapseni | nao bĕ ană ăh | Tuom. 11:38 |
+| mene lapseni | nao bĕ ană ăh | Tuom. 11:38 |
 | minun ystäväni (tytöt) | ƀing gơyut đah kơmơi kâo | Tuom. 11:37 |
 | olla raskaana ja synnyttää pian | pi kian jĕ či tơkeng | Jes. 26:17 |
 
@@ -7331,6 +7331,92 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | kaikenlainen, kaikenlaista | djŏp mơta | Ps. 144:13 |
 | siunaus | tơlơi bơni hiam | Ps. 127:3 |
 | täydellinen, ehyt | hlo̱m ƀo̱m | Jes. 26:3 |
+
+### Pikkusanat: perussanoja lauseista, kolmas osa (tekeminen) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| pestä (vaatteita, verkkoja) | bŏh | Luuk. 5:2 |
+| kyntää (peltoa) | kai | Job 39:10 |
+| hakata, halkaista | blah | 1 Moos. 22:3 |
+| kaivaa | klơi | Luuk. 6:48 |
+| kaataa (puu) | dro̱m | 2 Kun. 6:5 |
+| peittää | go̱m | 1 Kun. 19:13 |
+| rapata, sivellä | pik | 3 Moos. 14:42 |
+| kolkuttaa (lyhyt muoto) | khŏk | Ilm. 3:20 |
+| antaa nimi | pơanăn | Luuk. 2:21 |
+| parantua, tulla terveeksi | hla̱o | Jes. 38:21 |
+| parantaa (tehdä terveeksi) | pơhla̱o | 2 Kun. 20:5 |
+| ilahduttaa, miellyttää | pơmơak | Sananl. 10:1 |
+| puhdistaa (tehdä puhtaaksi) | pơrơgoh | 1 Joh. 1:7 |
+| pelotella (lyhyt muoto) | pơhuĭ | 2 Tim. 1:7 |
+| piilottaa | pơdŏp | 2 Moos. 2:2 |
+| piiloutua (lyhyt muoto) | kơdŏp | 1 Moos. 3:8 |
+| täyttää | pơbă | Joh. 2:7 |
+| tavata, kohdata | bưp | Joh. 12:21 |
+| ruokkia | čem | Ps. 81:10 |
+| virrata | rô | Ps. 147:18 |
+| lakaista | kih | Luuk. 11:25 |
+| tutista, täristä | tơtư̆ | Dan. 5:6 |
+| kilpailla | pơlông | Saarn. 9:11 |
+| purkaa | ruh | Luuk. 12:18 |
+| halata (lyhyt muoto) | kuar | 1 Moos. 33:4 |
+| puida | prăh | 3 Moos. 26:5 |
+| tuhlata (lyhyt muoto) | pơhoăč | Luuk. 16:1 |
+| veistää, hakata | treh | Jer. 29:2 |
+| kasvaa (ruoho, hiukset) | čăt | Ps. 147:8 |
+| riidellä, kiistellä | pơrơsua | 1 Moos. 13:8 |
+| järistä | pơpư̆ | Matt. 27:51 |
+| loppua, päättyä | đŭt | Luuk. 1:33 |
+| hukkua (veteen) | tram | Luuk. 8:24 |
+| olla velkaa (lyhyt muoto) | đo̱m | Room. 13:8 |
+| nolata, häpäistä | pơmlâo | Sananl. 25:8 |
+| lakastua (lyhyt muoto) | gliu | Jes. 40:7 |
+| vierittää | tơglŭng | Matt. 27:60 |
+| lyödä käsiä yhteen, läpsäyttää | păh | Ps. 47:1 |
+
+### Pikkusanat: perussanoja lauseista, kolmas osa (muut) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| vanki | mơnă | Ap. t. 16:25 |
+| esikoinen (lyhyt muoto) | kơčoa | Luuk. 2:7 |
+| varjo, suoja | tơui | Laul. l. 2:3 |
+| jalkineet, sandaalit | tơkhŏ sanđal | Joos. 9:5 |
+| orpo | tơhrit | Jaak. 1:27 |
+| leski (lyhyt muoto) | kơmai | 1 Kun. 17:9 |
+| helma | jăh | 2 Moos. 28:33 |
+| vyö (lyhyt muoto) | hơdrăng | Matt. 3:4 |
+| kilpi (lyhyt muoto) | khiơl | Ps. 84:11 |
+| pala, murunen | čơđeh | 2 Sam. 6:19 |
+| pari (kaksi yhdessä) | pe̱r | Aam. 8:6 |
+| kourallinen | kơpŏt | 1 Kun. 17:12 |
+| pöly, roska | ƀruih | Luuk. 6:41 |
+| haavan jälki | nam rơka | Ps. 38:5 |
+| märkä | mơsăh | Laul. l. 5:2 |
+| lihava | rơmŏng | 1 Moos. 41:26 |
+| tasainen | tơhnă̱ | 5 Moos. 22:8 |
+| naimaton (lyhyt muoto) | hlai | 1 Kor. 7:8 |
+| erilainen, eri | phara | 1 Kor. 14:10 |
+| samanlainen, sama | kar kaĭ | Room. 14:5 |
+| nopeasti (kävellä) | hơmăr | 1 Moos. 33:13 |
+| muinoin, kauan sitten | đưm | Hepr. 11:2 |
+| vähitellen (lyhyt muoto) | ƀrư̆ | Saarn. 6:11 |
+| luonto, luonteenlaatu | kơnuih | Ef. 4:22 |
+| eläin (lyhyt muoto) | hlô | Ps. 148:10 |
+| ääni, melu | dơnai | Job 37:2 |
+| leijona (lyhyt muoto) | rơmung | Dan. 6:7 |
+| omena (lyhyt muoto) | pôm | Laul. l. 2:5 |
+| kymmenentuhatta | rơbăn | Tuom. 7:3 |
+| uuni (lyhyt muoto) | tơpur | 3 Moos. 11:35 |
+| häät (lyhyt muoto) | pơkol | Ilm. 19:7 |
+| puhdas (sydän) | jơngeh | Matt. 5:8 |
+
+### Pikkusanat: perussanoja lauseista, toinen osa (muut) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| ateria | tơlơi ƀơ̆ng huă | Matt. 22:2 |
+| kahdeksankymmentä | sapănpluh | Ps. 90:10 |
+| huutaa kovaa | ur dreo | Esra 3:12 |
+| yön aikana | amăng mlam | Job 30:17 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu

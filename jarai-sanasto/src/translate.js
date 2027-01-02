@@ -1,7 +1,7 @@
 // Kääntäjä: etsii tekstistä sanaston sanat ja lauseet (pisin osuma ensin).
 // Se ei tunne kielioppia, joten tulos on sanasta sanaan, ei valmis käännös.
 import { WORDS, fold, search } from "./words.js";
-import { FORMS, NO_GUESS } from "./suomi.js";
+import { FORMS, NO_GUESS, stems, fits } from "./suomi.js";
 
 const clean = s => fold(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const nfc = s => s.toLowerCase().normalize("NFC");
@@ -27,7 +27,9 @@ for (const w of WORDS) {
     if (alts.length > 1 && alts.every(a => a.split(" ").length <= 2) && clean(dst).split(" ").length <= 4) alts.forEach(a => put(k, a, w, 1));
   }
 }
-for (const k of ["j", "f"]) for (const list of INDEX[k].values()) list.sort((a, b) => a.rank - b.rank);
+// Arkisana ennen erisnimeä: "isäni" on oma isä, ei Isä (Jumala).
+const name = w => (/^\p{Lu}/u.test(w.fi) ? 1 : 0);
+for (const k of ["j", "f"]) for (const list of INDEX[k].values()) list.sort((a, b) => a.rank - b.rank || name(a.w) - name(b.w));
 
 // Suomen taivutetut muodot ja synonyymit → sanaston sana (lista: suomi.js).
 const FI = {};
@@ -37,6 +39,8 @@ for (const [base, forms] of Object.entries(FORMS)) {
 }
 
 const WORD_LIST = [...INDEX.f.keys()].filter(k => !k.includes(" ") && k.length > 3);
+const STEMS = new Map();
+for (const key of INDEX.f.keys()) if (!key.includes(" ") && key.length > 2) for (const s of stems(key)) STEMS.set(s, [...(STEMS.get(s) || []), key]);
 // Ä ja ö erottavat sanoja (väärä ei ole vaara), joten arvattu alku tarkistetaan myös niiden kanssa.
 const sameLetters = (key, raw, n) => !/[äö]/.test(raw) || INDEX.f.get(key).some(x => nfc(x.w.fi).split(/[^\p{L}]+/u).some(t => t.slice(0, n) === raw.slice(0, n)));
 
@@ -45,12 +49,18 @@ function guess(word, raw) {
   const plain = word.replace(/ko$/, ""); // oletko → olet
   for (const w of [word, plain]) { if (FI[w]) return FI[w]; if (w !== word && INDEX.f.has(w)) return w; }
   if (word.length < 5 || NO_GUESS.test(word)) return null;
+  // Ensin oikea taivutus (pisin vartalo), sitten pelkkä samanlainen alku.
+  for (let n = word.length; n > 2; n--) for (const kind of ["n", "v"]) {
+    if (!fits(kind, word.slice(n))) continue;
+    const hit = (STEMS.get(kind + word.slice(0, n)) || []).find(k => sameLetters(k, nfc(raw), Math.min(n, k.length) - 2));
+    if (hit) return hit;
+  }
   let best = null, top = 0;
   for (const k of WORD_LIST) {
     let n = 0;
     while (n < k.length && n < word.length && k[n] === word[n]) n++;
     const cut = k.length - n, tail = word.length - n;
-    if (n < 4 || cut > 2 || tail > 5 || (cut && n < 6)) continue;
+    if (n < 4 || cut > 2 || tail > 4 || (cut && n < 6)) continue;
     const score = n * 2 - cut * 2 - tail;
     if (score > top && sameLetters(k, nfc(raw), n)) { top = score; best = k; }
   }
