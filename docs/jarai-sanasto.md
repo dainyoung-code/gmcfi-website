@@ -6819,7 +6819,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | marmori | pơtâo marbrơ | 1 Aik. 29:2 |
 | timantti | pơtâo diamôn | Hes. 3:9 |
 | rubiini | rubi | Jes. 54:12 |
-| rikki, tulikivi | kơsum | Ilm. 14:10 |
+| tulikivi, rikki (aine) | kơsum | Ilm. 14:10 |
 
 ### Arki: Aika: päivämäärä (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
@@ -8142,6 +8142,12 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | yli jäänyt ruoka, tähteet | gơnam ƀơ̆ng rơbeh | Matt. 15:37 |
 | neljätuhatta miestä | pă̱-rơbâo čô đah rơkơi | Matt. 15:38 |
 | neljätuhatta | pă̱-rơbâo | Matt. 15:38 |
+
+### Arki: Sanoja Matteuksen luvusta 15 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tytär | ană dra | Matt. 15:28 |
+| sairaat | ƀing ruă | Matt. 15:30 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu

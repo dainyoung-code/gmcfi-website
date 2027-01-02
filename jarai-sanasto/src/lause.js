@@ -87,6 +87,10 @@ export function inOrder(parts, short, question) {
     if (it.f === "nain" && n && (n.k === "n" || n.k === "a" || n.f in PRON)) { verb("ƀuh"); it.p = { ...it.p, guessed: true }; }
   });
   items.slice(0, -1).forEach(it => { it.t = it.t.replace(/( lĕ| hă| mơ̆)?\?$/, ""); }); // kysymyksen merkki vain loppuun
+  // poikani (kun en puhuttele häntä) → ană đah rơkơi kâo
+  items.forEach(it => { const m = low(it.raw).match(/^poika(ni|si|nsa|mme|nne)$/); if (m && items.length > 1) { it.t = "ană đah rơkơi " + { ni: "kâo", si: "ih", nsa: "ñu", mme: "ƀing gơmơi", nne: "ƀing gih" }[m[1]]; it.k = "x"; it.miss = false; } });
+  // isoisäni on vanha → tha
+  if (items.some(x => /^(aiti|isa|iso|ukki|mummo|mies|miehe|vaimo|nainen|ihminen|veli|velje|sisko)/.test(x.f))) items.forEach(it => { if (it.f === "vanha") it.t = "tha"; });
   // oma lapsi = ană, lapsi yleensä = čơđai
   items.forEach((it, i) => { if (it.t === "čơđai" && (/^(laps|last).+(ni|si|nsa|mme|nne)$|^lastaan$/.test(low(it.raw)) || GEN.has(items[i - 1]?.f))) it.t = "ană"; });
   // mene kotiisi → pơ sang ih
@@ -169,7 +173,7 @@ function oneClause(c, question) {
     // talossa on kolme huonetta → amăng sang hơmâo klâo adŭ
     if (/^(on|oli)$/.test(it.f) && i === 1 && c[0].k === "n" && local(c[0]) && next) { if (next.k === "a" && i + 2 === c.length) continue; res.push({ ...it, k: "v", t: "hơmâo" }); continue; }
     const post = next && POST.test(low(next.raw)) && !next.miss;
-    if (post && (GEN.has(it.f) || it.k === "n")) { res.push(next, ...(GEN.has(it.f) ? [{ t: PRON[it.f] }] : noun(it, false))); i++; continue; }
+    if (post && (GEN.has(it.f) || (it.k === "n" && !/(ni|si|mme|nne)$/.test(low(next.raw))))) { res.push(next, ...(GEN.has(it.f) ? [{ t: PRON[it.f] }] : noun(it, false))); i++; continue; }
     if (POST.test(low(it.raw)) && !it.miss && /(ni|si|mme|nne)$/.test(low(it.raw))) { res.push(it, { t: { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih" }[low(it.raw).match(/(ni|si|mme|nne)$/)[1]] }); continue; }
     // minun taloni → sang kâo
     if (GEN.has(it.f) && next && next.k === "n") { res.push(...lead(next), next, ...(next.t.endsWith(" " + PRON[it.f]) ? [] : [{ t: PRON[it.f] }])); hasSubj ||= !local(next); i++; continue; }
@@ -194,7 +198,7 @@ function oneClause(c, question) {
         // avaan, leikkaan, pelkään: minä-muoto, vaikka lopussa on pitkä vokaali
         const who = /(aan|ään)(ko|kö)?$/.test(low(it.raw)) && bases(it).some(b => /[aou]ta$/.test(b)) ? "kâo" : person(it.raw), isBase = it.p.words.length && !it.p.guessed;
         if (who && !isBase) { res.push({ t: who }); hasSubj = true; lastWho = who; }
-        else if (i === 0 && !isBase && !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw)) && !/^(on|oli)$/.test(it.f)) tail = ["bĕ"];
+        else if (i === 0 && !isBase && (/^(lepää|herää|avaa|leikkaa|lainaa|korjaa)$/.test(low(it.raw)) || !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw))) && !/^(on|oli)$/.test(it.f)) { if (!/^kiitos/.test(it.f)) tail = ["bĕ"]; }
       }
       if (first && /(ko|kö)$/.test(low(it.raw)) && !ask && !neg) tail.push("hă");
       const done = /^(olenko|oletko|onko|olemmeko|oletteko|ovatko|olen|olet|on|olemme|olette|ovat|ole|oli|olivat)$/.test(it.f) && c.slice(i + 1, i + 4).some(x => x.k === "v" && /(nut|nyt|neet|lut|lyt|leet|ssut|ssyt|sseet|rrut)$/.test(low(x.raw)));
