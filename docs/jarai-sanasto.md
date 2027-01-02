@@ -7381,7 +7381,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | esikoinen (lyhyt muoto) | kơčoa | Luuk. 2:7 |
 | varjo, suoja | tơui | Laul. l. 2:3 |
 | jalkineet, sandaalit | tơkhŏ sanđal | Joos. 9:5 |
-| orpo | tơhrit | Jaak. 1:27 |
+| orpo | tơhrit, tơhrit tơhruai | Jaak. 1:27, Joh. 14:18 |
 | leski (lyhyt muoto) | kơmai | 1 Kun. 17:9 |
 | helma | jăh | 2 Moos. 28:33 |
 | vyö (lyhyt muoto) | hơdrăng | Matt. 3:4 |
@@ -8028,6 +8028,70 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | vaivata (taikinaa) | ñăč tơpŭng | 2 Sam. 13:8 |
 | valittaa (kivusta) | pơkrao | 2 Moos. 2:24 |
 | voidella (öljyllä) | trôč ia jâo | 1 Sam. 16:3 |
+### Arki: Sanoja lauseiden sisältä (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| matkia, tehdä samoin | hla̱ tui | 2 Kun. 17:15 |
+| vihainen ilme (kasvot) | ƀô̆ mơta hil | Sananl. 25:23 |
+| vääristellä | pơwĕ hĭ | Jer. 23:36 |
+| pane pata tulelle | drŏng bĕ gŏ | 2 Kun. 4:38 |
+| viljellä | čuăr jêk | 2 Sam. 9:10 |
+| muokata pelto, äestää | traih huar | Jes. 28:24 |
+| sekoittaa sekaisin | pơlŭk lăk | 1 Moos. 11:7 |
+| järistä (maa) | rơyŭh rơyăh | Ps. 18:7 |
+| herjata | ƀrưh mơhiăh | Matt. 12:31 |
+| kuiskata (korvaan) | pơhiăp hơmač | Luuk. 12:3 |
+| mene pois | wĕh đuaĭ bĕ | 1 Moos. 19:9 |
+| kuuma, helteinen | pơđiă pơhang | Luuk. 12:55 |
+| elää sovussa | hơdip hơdrăm | 1 Piet. 3:8 |
+| hakata, jyskyttää (sydän) | tơthŭk tơthăk | Ps. 38:10 |
+| viivytellä | dŏ kơ̆ng kư | Tuom. 18:9 |
+| viivyttää (asiaa) | pơtrưĭ hĭ | Ap. t. 25:17 |
+| lahjus | gơnam plŏm ƀlŏr | 5 Moos. 16:19 |
+| kuumeessa, kuumeinen | duăm ruă hĭr hăr | Job 30:30 |
+| kuolla jonkun puolesta | djai hrua | Room. 5:8 |
+| poimia (maasta) | duñ mă | Ruut 2:2 |
+| tähkä, maahan jäänyt vilja | pơdai rŭh | Ruut 2:2 |
+| hyvin vaikea | tơnap tap | Neh. 1:3 |
+| panna miekka tuppeen | črŏ̱ glaĭ | Joh. 18:11 |
+| painaa pää alas | akŭp akŏ | Joh. 19:30 |
+| kiireinen | bŏ hrŏ | 1 Kun. 20:40 |
+| esimerkki (hyvä) | tơlơi hơmutu | 1 Tess. 1:7 |
+| levoton, hyvin huolissaan | bơngơ̆t bơngañ | Ps. 55:4 |
+| vaatimus | tơlơi pơgŏ̱ | 1 Kun. 20:9 |
+| petollinen | pơblư̆ pơƀlŏr | Jer. 17:9 |
+| tyytyväinen | čơhao mơak | Saarn. 6:9 |
+| nälkäiset ihmiset | ƀing tơua | Jes. 58:7 |
+| itkuääni, parku | hia ĭng ăng | 1 Sam. 4:14 |
+| unohtaa, laiminlyödä | ngưi ngai | Hepr. 13:2 |
+| luvata, antaa lupaus | ƀuăn rơ̆ng | Ps. 15:4 |
+| taudit, sairaudet | tơlơi dju djuăm | Matt. 4:23 |
+| korottaa (Jumalaa) | pơdun đĭ | Ps. 99:5 |
+| silmäterä | alăk mơta | Ps. 17:8 |
+| kedon kukka | bơnga pông | Matt. 6:28 |
+| keksiä | pơčeh mă | Neh. 6:8 |
+| auttaa kantamaan | gŭm djru | Gal. 6:2 |
+| levitä joka paikkaan | pơlar hyu | 3 Moos. 14:39 |
+| rikkomus, rikkomukset | tơlơi wĕ wŏ | Jes. 43:25 |
+| sorto, sorrettuna oleminen | tơlơi kơtư̆ juă | Jes. 61:1 |
+| on aikaa | hơmâo wăn | Ap. t. 24:25 |
+| pieni liekki, pieni tuli | đơset apui | Jaak. 3:5 |
+| kuuluisa nimi, maine | tơlơi hing ang | Ps. 8:9 |
+| rakentaa (vahvistaa toista) | rŭ̱ pơdơ̆ng đĭ | 1 Kor. 8:1 |
+| hämähäkki | wăng wăi | Jes. 59:5 |
+| palmu | đung kri | Joh. 12:13 |
+| hopearaha | prăk kăk amrăk | Matt. 26:15 |
+| ravita, tehdä kylläiseksi | pơhrăp | Ps. 90:14 |
+| kumartunut, koukussa (selkä) | gô trŭn | Luuk. 13:11 |
+| likainen ja huono | djăh djap | Jaak. 2:2 |
+| hyvin kaunis (nainen) | hiam hơdjă djo̱ng | Est. 2:7 |
+| tyyntyä (aallot) | dŏ hĭ lơlĕh | Ps. 107:29 |
+| sulaa (lumi) | pơli̱k hĭ | Job 24:19 |
+| vieraanvarainen | rơhao rơhmač | Tit. 1:8 |
+| hylätä kokonaan | lui raih | Joos. 1:5 |
+| kertoa kaikille, levittää (uutinen) | pơhing hyu | Ps. 68:11 |
+| kovettunut (sydän) | khăng tiu | Ps. 119:70 |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
