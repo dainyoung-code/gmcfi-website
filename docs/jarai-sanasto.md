@@ -7942,6 +7942,61 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | mennä kaupunkiin | mŭt nao pơ plei | Ap. t. 22:10 |
 | kuulla ja tietää | hơmư̆ hăng thâo | Mark. 4:12 |
 
+### Verbit: perusmuodot (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| aloittaa | čơdơ̆ng | 1 Moos. 17:17 |
+| hajottaa | pơčơlah | 1 Moos. 11:8 |
+| halveksia | djik djak | Matt. 27:29 |
+| hermostua | rŭng răng | Ps. 142:6 |
+| huolehtia, murehtia | ƀlơ̆ng bơngơ̆t | Luuk. 10:41 |
+| juosta | đuaĭ | 1 Moos. 33:4 |
+| kadehtia | pơiăng | 1 Moos. 37:11 |
+| kehottaa | pơtrŭt | Neh. 2:18 |
+| kerskua | pơang | 1 Kor. 1:29 |
+| keskustella | pơrơklah hăng tơdruă | Jes. 1:18 |
+| kestää, olla kärsivällinen | gir run | Gal. 5:22 |
+| kirota | hơtŏm păh | 1 Moos. 3:14 |
+| kokeilla | lông lăng | 1 Moos. 22:1 |
+| koputtaa | khŏk bah amăng | Matt. 7:7 |
+| kuivata | pơthu | Joos. 5:1 |
+| kulkea | rơbat | 4 Moos. 20:19 |
+| kääntää | wir | Sananl. 4:27 |
+| laittaa, panna (jonnekin) | pioh | 5 Moos. 26:2 |
+| langeta | rơbuh | Sananl. 4:16 |
+| menettää, kadottaa | rơngiă hĭ | Luuk. 16:4 |
+| muuttaa | pơplih | Mal. 3:6 |
+| muuttua | jing hĭ | Joh. 16:20 |
+| nimetä | pơanăn | Luuk. 2:21 |
+| nostaa | yŏng đĭ | Room. 9:17 |
+| palaa (tulessa) | apui ƀơ̆ng | 2 Moos. 3:2 |
+| pelätä | huĭ | Ps. 118:6 |
+| pitää (täytyä) | khŏm | Joh. 6:28 |
+| purjehtia | đĭ sŏng nao | Ap. t. 27:1 |
+| pysähtyä | dơ̆ng glaĭ | Nah. 2:8 |
+| ratsastaa | đĭ ƀơi aseh | Job 39:18 |
+| rauhoittua | hơđơ̆ng pran jua | Tuom. 6:23 |
+| saarnata | pơtô pơblang | 1 Kor. 1:23 |
+| sataa | hơjan | Ap. t. 28:2 |
+| seistä | dŏ dơ̆ng | Neh. 8:5 |
+| sopia | pơrơno̱m | 2 Kor. 5:18 |
+| sotia | pơblah | 1 Sam. 17:1 |
+| suuttua | hil | Sananl. 25:28 |
+| syyttää | phŏng kơđi | Ap. t. 25:5 |
+| särkeä | taih pơčah | 3 Moos. 11:33 |
+| todistaa | ngă gơ̆ng jơlan | Joh. 1:7 |
+| tulkita | pơblang | Neh. 8:8 |
+| tunnustaa | pơhaih | Jaak. 5:16 |
+| tuulla | angĭn thut | 1 Moos. 8:1 |
+| työskennellä | mă bruă | Matt. 20:12 |
+| uudistaa | pơphrâo | 2 Kor. 4:16 |
+| vaieta | dŏ rơiăt | Saarn. 3:7 |
+| vainota | mưč mač kơpĭ kơpe̱t | Matt. 5:44 |
+| voittaa (taistelussa) | dưi hĭ | 1 Kor. 15:57 |
+| vuotaa | ƀlĕ | Saarn. 10:18 |
+| väitellä | pơrơsua | 1 Moos. 13:8 |
+| väsyä | gleh rơmơ̆n | Joh. 4:6 |
+| yhdistää, liittyä | pơgop | 1 Joh. 1:3 |
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 

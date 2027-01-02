@@ -18,5 +18,6 @@ Koodi on kansiossa `jarai-sanasto/`, ja sillä on oma Vercel-projekti `jarai-san
 - Raamatun ääni (bible.com/audio-bible/894): sovelluksessa on vain linkki. Ääntä ei ladata eikä leikata sanoiksi ilman oikeudenomistajan lupaa.
 - `src/lause.js`: suomi → jarai -luonnoksen sanajärjestys (kielto ƀu … ôh, omistaja sanan jälkeen, adjektiivi sanan jälkeen, etusanat amăng/pơ/mơ̆ng). Lisää sääntö vain, jos malli näkyy sanaston lauseissa.
 - `src/suomeksi.js`: jarai → suomi -luonnos (verbien ja sijojen taivutus, kielto, omistusliitteet). Molemmat luonnokset ovat luonnoksia: pidä varoitusteksti näkyvissä.
+- Aihe "Verbit" kokoaa verbit kaikista aiheista (`isVerbEntry` tiedostossa `src/suomeksi.js`). Uusi verbi tulee mukaan itsestään; jos väärä sana näkyy listalla, lisää se listaan LOOKS.
 - `src/Fix.jsx`: käyttäjän korjaukset kääntäjässä (localStorage `jarai-korjaukset`). Hän lähettää ne tekstinä. Ne ovat jarain puhujan omia käännöksiä: lisää ne sanastoon kohtaan "Seurakunnan vahvistamat" tai omaan osioon lähteellä "Puhuja", ei Raamatun kohdalla.
 - Jorai Bible -puhelinsovellus (Kalaam Media, tehty SAB-ohjelmalla): käyttäjä voi kopioida sieltä jakeita ja lähettää ne. Sovelluksen tiedostoja ei pureta. Tarkista lisenssi sovelluksen About-sivulta ennen äänen käyttöä.

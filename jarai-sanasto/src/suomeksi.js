@@ -88,14 +88,14 @@ const P = { "kâo": [1, "minä", "minun", "minua"], "ih": [2, "sinä", "sinun", 
 const NUM = { 1: "yksi", 2: "kaksi", 3: "kolme", 4: "neljä", 5: "viisi", 6: "kuusi", 7: "seitsemän", 8: "kahdeksan", 9: "yhdeksän", 10: "kymmenen", 11: "yksitoista", 12: "kaksitoista", 20: "kaksikymmentä", 40: "neljäkymmentä", 70: "seitsemänkymmentä", 100: "sata", 1000: "tuhat" };
 const MODAL = /^(haluta|voida|täytyä|saada|osata|mennä|tulla|yrittää|tietää|olla)$/, WAY = new Set(["rai", "nao", "đĭ", "trŭn", "glaĭ"]);
 const NO = [, "en", "et", "ei", "emme", "ette", "eivät"];
-const ADJ = new Set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas kipeä sokea kuuro vihreä kallis herkullinen helppo vaikea väsynyt nälkäinen rohkea kypsä laiska viisas matala syvä sileä liukas lihava laiha kova kylläinen janoinen märkä ahkera vapaa rikki valmis".split(" "));
+const ADJ = new Set("kateellinen iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas kipeä sokea kuuro vihreä kallis herkullinen helppo vaikea väsynyt nälkäinen rohkea kypsä laiska viisas matala syvä sileä liukas lihava laiha kova kylläinen janoinen märkä ahkera vapaa rikki valmis".split(" "));
 const PREP = { "amăng": "ssa", "ƀơi": "lla", "mơ̆ng": "sta", "pơ": "in", "kơ": "lle", "nao pơ": "in", "glaĭ pơ": "in", "truh kơ": "in" };
 const DROP = new Set(["ôh", "yơh", "laih", "đa", "ăh", "hơi", "či", "hĭ", "kơ", "sĭt yơh"]), QUEST = new Set(["lĕ", "hă", "mơ̆", "mơ̆n"]);
 const VERB = /(taa|tää|kaa|kää|paa|pää|vaa|vää|naa|nää|laa|lää|ella|ellä|illa|illä|oida|öidä|iedä|uoda|yödä|yydä|aada|hdä|nua|hua|sua|skea|lkea|tkeä|skeä|ksyä|syä|sty[aä]|ntua|ntyä|oa|stua|stuä|ata|ätä|ota|uta|ytä|usta|estä|uosta|ulla|uolla|urra|ennä|ia|iä|lvää|ymmärtää)$/;
 const NOTVERB = new Set("maa pää vapaa kunnia asia leipä".split(" "));
 const headVerb = t => { const w = t.split(" ")[0]; return isVerb(w) && (t === w || !/^(ja|tai)$/.test(t.split(" ")[1])); };
 const conjAll = (t, p) => { const [w, ...rest] = t.split(" "); return [conj(w, p), ...rest].join(" "); };
-const isVerb = w => w === "olla" || (VERBS.has(fold(w)) && !!verbStem(w)) || w === "lähteä" || w === "nähdä" || (VERB.test(w) && !NOTVERB.has(w) && !ADJ.has(w) && !!verbStem(w));
+export const isVerb = w => w === "olla" || (VERBS.has(fold(w)) && !!verbStem(w)) || w === "lähteä" || w === "nähdä" || (VERB.test(w) && !NOTVERB.has(w) && !ADJ.has(w) && !!verbStem(w));
 
 // parts = translate()-palat, short = sanaston rivi → lyhyt suomennos. Palauttaa [{ t, miss }].
 export function finnish(parts, short, question) {
@@ -107,7 +107,8 @@ export function finnish(parts, short, question) {
     if (j === "yang" && /^yêsu/.test(nfc(next?.src || ""))) return;
     const own = j.match(/^(.+) yơh$/), no = j.match(/^ƀu (.+)$/), rest = no && no[1] !== "hơmâo" && parts.length > 1 && translate(no[1], "j")?.whole;
     if (own && P[own[1]]) { open.push({ src: own[1], words: [{ fi: P[own[1]][1], jra: own[1] }] }); return; }
-    if (rest && headVerb(short(rest[0]))) { open.push({ src: "ƀu", words: p.words }, { src: no[1], words: rest }); return; }
+    const act = rest && rest.find(w => headVerb(short(w)));
+    if (act) { open.push({ src: "ƀu", words: p.words }, { src: no[1], words: [act] }); return; }
     const sub = j.match(/^(.+) hơmâo$/);
     if (sub && P[sub[1]] && next) open.push({ src: sub[1], words: [{ fi: P[sub[1]][1], jra: sub[1] }] }, { src: "hơmâo", words: p.words });
     else if (j === "kiăng kơ" && i && (P[nfc(parts[i - 1].src)] || /(^| )ƀu$/.test(nfc(parts[i - 1].src)))) open.push({ src: "kiăng", words: [{ fi: "haluta", jra: "kiăng" }] });
@@ -275,3 +276,10 @@ export function finnish(parts, short, question) {
   if (ask && res.length) res[res.length - 1] = { ...res.at(-1), t: res.at(-1).t + "?" };
   return res;
 }
+
+// Aihe "Verbit" kokoaa verbit kaikista aiheista. Listalla ovat sanat, jotka vain näyttävät verbeiltä.
+const LOOKS = new Set("miniä lähellä rauta pöytä siellä kantapää sota juhla-ateria pyydä hauta nälänhätä muta pata savipata villa huomenaamulla hääateria mätä aamulla ympärillä yläpää yhtäkkiä tuolla vakaa luuta puuvilla sata keskellä oikeusasia enää ainoa kaukaa ateria liikaa tiellä kotoa ovella sisäpuolella terveisiä kultaa olkapää".split(" "));
+export const isVerbEntry = w => {
+  const t = w.fi.replace(/\s*\([^)]*\)/g, "").split(/[,/]/)[0].trim();
+  return /^\p{Ll}+$/u.test(t) && !LOOKS.has(t) && !/(kaa|kää|aa?t?ko)$/.test(t) && isVerb(t);
+};

@@ -2,11 +2,14 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { WORDS, TOPIC_LIST, TOPIC_COUNT, BY_ALPHA, LETTERS, search } from "./words.js";
 import { translate, similar } from "./translate.js";
 import { inOrder } from "./lause.js";
-import { finnish } from "./suomeksi.js";
+import { finnish, isVerbEntry } from "./suomeksi.js";
 import { play, soundUrl, stopPlaying } from "./sound.js";
 import Recorder from "./Recorder.jsx";
 import Fix from "./Fix.jsx";
 import "./app.css";
+
+const inTopic = (w, t) => w.topic === t || (t === "Verbit" && isVerbEntry(w));
+const VERB_COUNT = WORDS.filter(w => inTopic(w, "Verbit")).length;
 
 const STEP = 60;
 const other = d => (d === "j" ? "f" : "j");
@@ -198,7 +201,7 @@ export default function App() {
   }, []);
   useEffect(() => { store("jarai-suunta", dir); }, [dir]);
 
-  const scope = useMemo(() => topic ? WORDS.filter(w => w.topic === topic) : tab === "saved" ? saved.map(id => WORDS.find(w => w.id === id)).filter(Boolean).reverse() : null, [topic, tab, saved]);
+  const scope = useMemo(() => topic ? WORDS.filter(w => inTopic(w, topic)) : tab === "saved" ? saved.map(id => WORDS.find(w => w.id === id)).filter(Boolean).reverse() : null, [topic, tab, saved]);
   const { items, flipped } = useMemo(() => {
     if (!q.trim()) return { items: scope || (letter ? BY_ALPHA[dir].filter(w => w[dir].letter === letter) : BY_ALPHA[dir]), flipped: false };
     const hits = search(q, dir, scope || WORDS);
@@ -253,7 +256,7 @@ export default function App() {
 
         {showTopics && <>
           <h2 className="title">Aiheet</h2>
-          <ul className="topics">{TOPIC_LIST.map(t => <li key={t}><button onClick={() => go({ topic: t, q: "" }, true)}>{t}<span>{TOPIC_COUNT[t]}</span></button></li>)}</ul>
+          <ul className="topics">{TOPIC_LIST.map(t => <li key={t}><button onClick={() => go({ topic: t, q: "" }, true)}>{t}<span>{t === "Verbit" ? VERB_COUNT : TOPIC_COUNT[t]}</span></button></li>)}</ul>
           <p className="more"><button className="btn line" onClick={() => go({ tab: "record", topic: "", q: "" }, true)}>Nauhoita ääntämyksiä</button>
             <a className="btn line" href="https://www.bible.com/audio-bible/894/GEN.1.JBSV14" target="_blank" rel="noreferrer">Kuuntele Raamattua jaraiksi</a></p>
         </>}
