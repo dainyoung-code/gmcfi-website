@@ -119,8 +119,22 @@ export function inOrder(parts, short, question) {
   if (items[0]?.f === "mista" && items.at(-1).f === "kotoisin") { items.pop(); const v = items.find(x => /^(olet|olette|on|ovat)$/.test(x.f)); if (v) { v.t = "rai"; v.k = "v"; v.f = v.f === "olet" ? "tulet" : v.f === "olette" ? "tulette" : "tulee"; v.raw = v.f; } }
   // tuletteko te → ƀing gih rai hă
   for (let i = 0; i + 1 < items.length; i++) if (items[i].k === "v" && /(ko|kö)$/.test(low(items[i].raw)) && SUBJ.has(items[i + 1].f) && !(i > 0 && SUBJ.has(items[i - 1].f)) && !/^(onko|oliko|ovatko)$/.test(items[i].f)) { const [w] = items.splice(i + 1, 1); items.splice(i, 0, w); i++; }
+  const mk = (it, t, k) => { it.t = t; it.k = k; it.miss = false; it.p = { ...it.p, guessed: true }; };
+  items.forEach((it, i) => {
+    const n = items[i + 1];
+    if (/^(hae|haen|haemme|hakee|haki|hain)$/.test(it.f)) mk(it, "nao mă", "v");
+    if (/^(heraan|heraat|heraatko|heraamme)$/.test(it.f)) mk(it, "mơdưh", "v");
+    // pidän sinusta → khăp kơ ih
+    if (/^(pidan|pidat|pidatko|pidamme|pidatte|pitaa|pitavat|pida)$/.test(it.f) && n && /(sta|stä)$/.test(low(n.raw))) { mk(it, "khăp kơ", "v"); const pr = { minusta: "kâo", sinusta: "ih", hanesta: "ñu", meista: "ƀing gơmơi", teista: "ƀing gih", heista: "ƀing gơñu", siita: "anŭn" }[n.f]; if (pr) { n.t = pr; n.k = "x"; n.miss = false; } n.p = { ...n.p, guessed: false }; if (n.f === "kalasta") { n.t = "akan"; n.k = "n"; } }
+    if (/^(pidan|en|et|emme|ei)$/.test(it.f) && n && /^pida$/.test(n.f) && items[i + 2]?.f === "siita") mk(n, "khăp kơ", "v");
+    if (it.f === "jotain" && i === items.length - 1) { it.t = "hơget"; it.k = "x"; it.miss = false; }
+    if (it.f === "ristilla") { it.t = "ƀơi kơyâo bơrơkal"; it.k = "x"; }
+    if (it.f === "ole" && items[i - 1]?.f === "ei" && i === 1 && n && i + 2 === items.length && !/^(taalla|siella|kotona)$/.test(n.f) && n.k !== "a") it.t = "hơmâo";
+    if (/^(nousi|nousen|nousee|nousivat|nousimme)$/.test(it.f) && n && /(vuorelle|veneeseen|laivaan|katolle|puuhun)$/.test(n.f)) it.t = "đĭ";
+  });
+  if (items[0]?.f === "joka" && items[1]?.k === "v") { items[0].t = "hlơi pô"; }
   const pair = (a, b, t, k = "v") => { for (let i = 0; i + 1 < items.length; i++) if (a.test(items[i].f) && b.test(items[i + 1].f)) { items[i] = { ...items[i], t, k, miss: false }; items.splice(i + 1, 1); } };
-  pair(/^maistu/, /^hyvalta$/, "jing jơma̱n"); pair(/^mihin$/, /^aikaan/, "hơbĭn", "x"); pair(/^(olen|olet|on|olemme|olette|ovat)$/, /^naimisissa$/, "hơmâo sang anŏ laih"); pair(/^jotain$/, /^syotavaa$/, "gơnam ƀơ̆ng", "n");
+  pair(/^(tulen|tulet|tulee|tulemme|tulevat|tule|tuli|tulivat|tulin)$/, /^takaisin$/, "wơ̆t glaĭ"); pair(/^maistu/, /^hyvalta$/, "jing jơma̱n"); pair(/^mihin$/, /^aikaan/, "hơbĭn", "x"); pair(/^(olen|olet|on|olemme|olette|ovat)$/, /^naimisissa$/, "hơmâo sang anŏ laih"); pair(/^jotain$/, /^syotavaa$/, "gơnam ƀơ̆ng", "n");
   if (items.length === 2 && items[0].f === "minua" && /^pelottaa$/.test(items[1].f)) return [{ t: "kâo huĭ" }];
   if (items[0]?.f === "tuo" && /^(minulle|hanelle|meille|heille)$/.test(items[1]?.f)) items[0] = { ...items[0], t: "ba rai", k: "v", miss: false, p: { ...items[0].p, guessed: true } };
   items.forEach((it, i) => {

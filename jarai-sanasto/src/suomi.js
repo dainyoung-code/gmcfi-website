@@ -1,6 +1,8 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "ihmetellä": "ihmettelen ihmettelee ihmettelevät ihmetteli ihmettelivät",
+  "vaikeus": "ongelma ongelmaa ongelman ongelmia ongelmat",
   "herättää": "herätä herätän herättää heräti herätti",
   "tavata": "tapaan tapaat tapaa tapaamme tapaavat tapasi tapasin tapasimme tapasivat tavannut",
   "keittää": "keitän keität keitämme keittävät keitä keitti keitin keittivät keittänyt",
