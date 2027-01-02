@@ -1,6 +1,7 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "ommella": "ompelen ompelet ompelee ompelemme ompelevat ompele ompeli ompelin",
   "uida": "ui uin uit uimme uivat uinut uimaan",
   "paha": "huono huonoa huonon huonot huonoja",
   "valehdella": "valehtelen valehtelet valehtelee valehtelemme valehtelevat valehteli valehtelin valehtelit valehtelivat valehtele valehdellut",
@@ -50,8 +51,8 @@ export const FORMS = {
   "panna talteen": "panna laittaa pane panen laitan laita pani", "olla valmis": "valmis valmista valmiina", "saada valmiiksi": "valmiiksi", "täynnä": "täyteen", "rohkea": "rohkeat rohkeasti", "sisällä": "sisään sisälle", "kylmä": "kylmää", "kova": "kovaa",
   "yhdessä": "yhteen", "huoli": "huolta huolet huolesi", "kulua, mennä ohi": "ohi kului", "henkilö, se joka": "itse itsensä", "joki": "joessa joesta joet joen jokea joella joelle", "vuori": "vuoren vuorta vuorella vuorelle vuoret", "ilta": "illalla iltana illan",
   "veri": "verta veren verensä", "ääni": "äänen ääntä äänesi ääneni äänensä", "koti": "kotona", "jalka": "jalat jalan jalkani jalassa", "kasvot": "kasvonsa kasvosi kasvoni kasvojen", "vielä": "yhä", "siellä": "sinne sieltä",
-  "rakentaa": "rakenna rakennan rakensi rakentavat", "lähettää": "lähetän lähetä lähetti lähettäkää", "rakkaani": "rakas rakkaat rakkaalle", "ensimmäinen": "ensin", "kukka": "kukat kukkia kukan", "kieli": "kieltä kielen kielellä kielet", "kuuma": "kuumempi kuumaa", "lämmin": "lämpimänä lämmintä",
-  "syntiset": "syntinen syntiselle syntisiä", "väärä": "väärää väärät väärin", "vähän": "vähäinen", "pitkä, korkea": "pitkä pitkää pitkän pitkät korkea korkealla", "toinen, muu": "toinen toista toisen toiselle muu muita muut", "vain": "ainoastaan", "paimen": "paimenta", "liha": "lihan",
+  "rakentaa": "rakenna rakennan rakensi rakentavat", "lähettää": "lähetän lähetä lähetti lähettäkää", "rakkaani": "rakas rakkaat rakkaalle", "ensimmäinen": "ensin", "kukka": "kukat kukkia kukan", "kieli": "kieltä kielen kielellä kielet", "kuuma": "kuumempi kuumaa", "lämmin": "lämpimät lämpimän lämpimiä lämpimässä lämpimänä lämmintä",
+  "syntiset": "syntinen syntiselle syntisiä", "väärä": "väärää väärät väärin", "vähän": "vähäinen", "pitkä, korkea": "pitkä pitkää pitkän pitkät korkea korkealla", "toinen, muu": "toinen toista toisen toiselle muu muita muut", "vain": "ainoastaan", "paimen": "paimeneni paimenesi paimenen paimenet paimenemme paimenta", "liha": "lihan",
   "lopuksi": "viimeinen viimeisen viimeisenä viimeiseksi", "ylin kerros": "yläkerta yläkerrassa", "alin kerros": "alakerta alakerrassa", "toisiaan": "keskenään keskenänne keskenämme toisillenne toisilleen toistenne toisianne toisiltaan", "pelastaja": "vapahtaja vapahtajan", "evankeliumi": "ilosanoma ilosanoman",
   "jalkineet, sandaalit": "kenkä kengät kenkiä kengissä sandaalit", "armollinen": "laupias", "lapset": "lapsukaiset", "ylittää": "yli", "vartioida": "vartioi", "kaikkialla": "kaikkialle", "samanlainen, sama": "sama samaa samat saman samanlaisia", "erilainen, eri": "eri erilaisia", "vahva": "voimakas",
   "12": "kaksitoista", "20": "kaksikymmentä", "40": "neljäkymmentä", "70": "seitsemänkymmentä", "kolmannen kerran": "kolmas kolmannen kolmantena", "kuudes": "kuudennen kuudentena", "seitsemäs": "seitsemännen seitsemäntenä", "köyhä, vailla oleva": "puuttuu puuttua", "voitto": "korko korkoa koron",

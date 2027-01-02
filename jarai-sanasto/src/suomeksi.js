@@ -29,6 +29,7 @@ export function conj(w, p) { // p: 1–6 = minä…he, 0 = kiellon ja käskyn mu
   if (w === "olla") return { 0: "ole", 1: "olen", 2: "olet", 3: "on", 4: "olemme", 5: "olette", 6: "ovat", nut: "ollut" }[p];
   const st = verbStem(w);
   if (!st) return w;
+  if (w === "sulkea") st[1] = "sulje";
   const [s, k] = st;
   if (p === "nut") {
     if (/(tehdä|nähdä)$/.test(w)) return w.slice(0, -2) + "nyt";
@@ -89,7 +90,7 @@ const P = { "kâo": [1, "minä", "minun", "minua"], "ih": [2, "sinä", "sinun", 
 const NUM = { 1: "yksi", 2: "kaksi", 3: "kolme", 4: "neljä", 5: "viisi", 6: "kuusi", 7: "seitsemän", 8: "kahdeksan", 9: "yhdeksän", 10: "kymmenen", 11: "yksitoista", 12: "kaksitoista", 20: "kaksikymmentä", 40: "neljäkymmentä", 70: "seitsemänkymmentä", 100: "sata", 1000: "tuhat" };
 const MODAL = /^(haluta|voida|täytyä|saada|osata|mennä|tulla|yrittää|tietää|olla)$/, WAY = new Set(["rai", "nao", "đĭ", "trŭn", "glaĭ"]);
 const NO = [, "en", "et", "ei", "emme", "ette", "eivät"];
-const ADJ = new Set("kateellinen kiireinen iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas kipeä sokea kuuro vihreä kallis herkullinen helppo vaikea väsynyt nälkäinen rohkea kypsä laiska viisas matala syvä sileä liukas lihava laiha kova kylläinen janoinen märkä ahkera vapaa rikki valmis".split(" "));
+const ADJ = new Set("kateellinen kiireinen lämmin ahkera laiska iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas kipeä sokea kuuro vihreä kallis herkullinen helppo vaikea väsynyt nälkäinen rohkea kypsä laiska viisas matala syvä sileä liukas lihava laiha kova kylläinen janoinen märkä ahkera vapaa rikki valmis".split(" "));
 const PREP = { "amăng": "ssa", "ƀơi": "lla", "mơ̆ng": "sta", "pơ": "in", "kơ": "lle", "nao pơ": "in", "glaĭ pơ": "in", "truh kơ": "in" };
 const DROP = new Set(["ôh", "yơh", "laih", "đa", "ăh", "hơi", "či", "hĭ", "kơ", "sĭt yơh"]), QUEST = new Set(["lĕ", "hă", "mơ̆", "mơ̆n"]);
 const VERB = /(taa|tää|kaa|kää|paa|pää|vaa|vää|naa|nää|laa|lää|ella|ellä|illa|illä|oida|öidä|iedä|uoda|yödä|yydä|aada|hdä|nua|hua|sua|skea|lkea|tkeä|skeä|ksyä|syä|sty[aä]|ntua|ntyä|oa|stua|stuä|ata|ätä|ota|uta|ytä|usta|estä|uosta|ulla|uolla|urra|ennä|ia|iä|lvää|ymmärtää)$/;
@@ -105,6 +106,23 @@ export function finnish(parts, short, question) {
   parts.forEach((p, i) => {
     const j = nfc(p.src), next = parts[i + 1], m = j.match(/^hơmâo (.+)$/);
     if (j === "kâo ruă" && next) { open.push({ src: "kâo", words: [{ fi: "minä", jra: "kâo" }] }, { src: "ruă", words: [{ fi: "kipeä", jra: "ruă" }] }); return; }
+    const one = (src, fi) => ({ src, words: [{ fi, jra: src }] }), nx = next ? nfc(next.src) : "", pv = i ? nfc(parts[i - 1].src) : "";
+    if (/^(huă ƀơ̆ng|ƀơ̆ng huă)$/.test(j)) { open.push(one(j, "syödä")); return; }
+    if (j === "huă" && nx === "ƀơ̆ng") { open.push(one("huă ƀơ̆ng", "syödä")); return; }
+    if (j === "ƀơ̆ng" && pv === "huă") return;
+    if (j === "hiam" && nx === "rô̆") { open.push(one("hiam rô̆", "kaunis")); return; }
+    if (j === "rô̆" && pv === "hiam") return;
+    if (j === "triăng" && nx === "mă bruă") { open.push(one("triăng", "ahkera")); return; }
+    if (j === "mă bruă" && pv === "triăng") { open.push(one("mă bruă", "työssä")); return; }
+    if (/(^| )pơ sang$/.test(j) && nx === "hră") { if (j !== "pơ sang") open.push(one("nao", "mennä")); open.push(one("pơ", "johonkin"), one("sang hră", "koulu")); return; }
+    if (j === "hră" && /(^| )(pơ )?sang$/.test(pv)) return;
+    if (j === "mlam" && nx === "anai") { open.push(one("mlam anai", "tänä yönä")); return; }
+    if (j === "anai" && pv === "mlam") return;
+    if (j === "rơngiă" && next && P[pv]) { open.push(one(j, "kadottaa")); return; }
+    if (j === "buh ao" && next && nx !== "bĕ") { open.push(one("buh", "pukea"), one("ao", "vaate")); return; }
+    if (/^ƀu dưi nao$/.test(j)) { open.push(one("ƀu", "ei"), one("dưi", "voida"), one("nao", "mennä")); return; }
+    if (j === "ƀu dưi" && next) { open.push(one("ƀu", "ei"), one("dưi", "voida")); return; }
+    if (j === "hơmư̆ bĕ" && next) { open.push(one("hơmư̆", "kuulla"), one("bĕ", "bĕ")); return; }
     if (j === "thâo hluh") { open.push({ src: j, words: [{ fi: "ymmärtää", jra: j }] }); return; }
     if (j === "phŭn" && next && nfc(next.src) === "kơyâo") { open.push({ src: "phŭn kơyâo", words: [{ fi: "puu", jra: "phŭn kơyâo" }] }); return; }
     if (j === "kơyâo" && i && nfc(parts[i - 1].src) === "phŭn") return;
@@ -142,6 +160,8 @@ export function finnish(parts, short, question) {
   // Mukana olevat ilmaukset, joiden merkitys tulee säännöstä
   for (const x of it) { if (x.j === "dŏ") { x.t = "olla"; x.kind = "v"; } if (x.j === "huĭ") { x.t = "pelätä"; x.kind = "v"; } if (x.j === "hră") { x.t = "kirja"; x.kind = "n"; } if (x.j === "jing") { x.t = "olla"; x.kind = "v"; } if (x.j === "hơmâo") { x.t = "olla"; x.kind = "have"; } if (x.j === "nao pơ") { x.t = "mennä"; x.kind = "v"; } if (x.j === "glaĭ pơ") { x.t = "palata"; x.kind = "v"; } }
   // dua čô ană → kaksi lasta (čô, drơi, boh … ovat laskusanoja)
+  // tơlơi kâo iâu laĭ → rukoukseni
+  for (let i = 0; i + 2 < it.length; i++) if (it[i].j === "tơlơi" && P[it[i + 1].j] && it[i + 2].j === "iâu laĭ") { const q = P[it[i + 1].j][0]; it.splice(i, 3, { j: "", t: owned("rukouksen", "rukouksen", q).replace("rukouksen" + OWN[q], "rukoukse" + OWN[q]), kind: "x" }); }
   // Omistaja on jaraissa sanan jälkeen: hiăp Ơi Adai → Jumalan sana, ană pơtao → kuninkaan lapsi
   for (let i = it.length - 2; i >= 0; i--) {
     const own = /^(hiăp|ană|anăn|tơngan|pran jua|bruă|ding kơna)$/.test(it[i].j) && /^(ơi adai|yahweh|khua yang|ama|amĭ|pơtao|krist)$/.test(it[i + 1].j) && decl(it[i + 1].t, "n");
@@ -235,7 +255,7 @@ export function finnish(parts, short, question) {
       if (!verbDone || verbDone === "no") {
         say(command && !who && !neg ? conjAll(x.t, 0) : neg ? conjAll(x.t, 0) : who ? conjAll(x.t, who) : it.length > 1 && i > 0 && ["n", "a"].includes(prev?.kind) ? conjAll(x.t, 3) : command ? conjAll(x.t, 0) : x.t);
         verbDone = true; if (!who) who = 3;
-      } else say(/^(oppia|mennä|tulla|opettaa)$/.test(lastWas) && !x.t.includes(" ") ? conj(x.t, "maan") : x.t);
+      } else say(/^(oppia|mennä|tulla|opettaa|kutsua|pyytää)$/.test(lastWas) && !x.t.includes(" ") ? conj(x.t, "maan") : x.t);
       if ((x.j === "nao pơ" || x.j === "glaĭ pơ") && n?.kind === "n") { const f = decl(n.t === "talo" ? "koti" : n.t, "in"), a = it[i + 2]; if (f) { if (a?.kind === "p" && it[i + 3]?.kind !== "v") { poss(P[a.j]); say(owned(f, n.t, P[a.j][0])); i++; } else say(f); i++; } }
       continue;
     }
@@ -284,6 +304,7 @@ export function finnish(parts, short, question) {
     // hrơi anai rơŏt → tänään on kylmä
     if (x.kind === "a" && !verbDone && !who && !n && /^(tänään|huomenna|eilen|nyt|täällä|siellä)$/.test(prev?.t)) { say("on"); verbDone = true; }
     if (/^(kaukana|lähellä)$/.test(x.t) && !verbDone && who && !neg) { say(conj("olla", who)); verbDone = true; lastVerb = "olla"; }
+    if (x.kind === "a" && verbDone === "no") { say("ole"); verbDone = true; lastVerb = "olla"; }
     if (x.kind === "a" && !verbDone && who && !neg) { say(conj("olla", who)); verbDone = true; lastVerb = "olla"; }
     if (!who && !verbDone && /^\p{L}{4,}t$/u.test(x.t) && it.slice(i + 1).some(y => y.kind === "v")) who = 6;
     if (x.adv) say(x.adv);

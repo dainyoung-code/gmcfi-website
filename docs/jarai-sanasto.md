@@ -7974,7 +7974,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | muuttua | jing hĭ | Joh. 16:20 |
 | nimetä | pơanăn | Luuk. 2:21 |
 | nostaa | yŏng đĭ | Room. 9:17 |
-| palaa (tulessa) | apui ƀơ̆ng | 2 Moos. 3:2 |
+| tuli polttaa | apui ƀơ̆ng | 2 Moos. 3:2 |
 | pelätä | huĭ | Ps. 118:6 |
 | pitää (täytyä) | khŏm | Joh. 6:28 |
 | purjehtia | đĭ sŏng nao | Ap. t. 27:1 |

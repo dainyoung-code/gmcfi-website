@@ -14,7 +14,7 @@ for (const [jra, list] of Object.entries({
 })) for (const f of list.split(" ")) PRON[fold(f)] = jra;
 const SUBJ = set("minä sinä hän me te he mä sä"), GEN = set("minun sinun hänen meidän teidän heidän mun sun");
 const NEG = { en: "kâo", et: "ih", ei: "", emme: "ƀing gơmơi", ette: "ƀing gih", eivat: "" };
-const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi milloin miten kuinka montako");
+const ASK = set("mitä mikä missä mistä minne mihin kuka kenen kenet miksi milloin miten kuinka montako paljonko");
 const BREAK = set("ja mutta koska että jos kun sillä vai tai");
 const THIS = Object.fromEntries([..."tämä tämän tätä tässä tällä tähän".split(" ").map(f => [fold(f), "anai"]), ..."tuo tuon tuota tuossa tuolla se sen siinä siihen".split(" ").map(f => [fold(f), "anŭn"])]);
 const ADJ = set("iso suuri pieni uusi vanha hyvä huono paha kaunis kylmä kuuma lämmin raskas pitkä lyhyt köyhä rikas pyhä musta valkoinen punainen vahva heikko kuiva märkä puhdas likainen iloinen vihainen surullinen makea tyhjä sairas sokea kuuro kallis helppo vaikea väsynyt nälkäinen janoinen rohkea kypsä kipeä laiska ahkera viisas tyhmä leveä kapea matala syvä sileä liukas vihreä sininen tuore lihava laiha vapaa nopea hidas");
@@ -86,11 +86,21 @@ export function inOrder(parts, short, question) {
     if (it.f === "jaa" && i === 0 && n) verb("dŏ");
     if (it.f === "nain" && n && (n.k === "n" || n.k === "a" || n.f in PRON)) { verb("ƀuh"); it.p = { ...it.p, guessed: true }; }
   });
-  items.slice(0, -1).forEach(it => { it.t = it.t.replace(/( lĕ| hă| mơ̆)?\?$/, ""); }); // kysymyksen merkki vain loppuun
+  items.slice(0, -1).forEach(it => { it.t = it.t.replace(/( lĕ| hă| mơ̆)?[?!]$/, ""); }); // kysymyksen merkki vain loppuun
   // poikani (kun en puhuttele häntä) → ană đah rơkơi kâo
   items.forEach(it => { const m = low(it.raw).match(/^poika(ni|si|nsa|mme|nne)$/); if (m && items.length > 1) { it.t = "ană đah rơkơi " + { ni: "kâo", si: "ih", nsa: "ñu", mme: "ƀing gơmơi", nne: "ƀing gih" }[m[1]]; it.k = "x"; it.miss = false; } });
   // isoisäni on vanha → tha
   if (items.some(x => /^(aiti|isa|iso|ukki|mummo|mies|miehe|vaimo|nainen|ihminen|veli|velje|sisko)/.test(x.f))) items.forEach(it => { if (it.f === "vanha") it.t = "tha"; });
+  // loi (luoda) ja löi (lyödä) näyttävät samalta ilman pisteitä
+  items.forEach(it => { if (/^(loi|loit|loivat)$/.test(low(it.raw))) { it.t = "hrih pơjing"; it.k = "v"; it.miss = false; } });
+  // paljonko kala maksaa → hiư̆m lu akan kla lĕ
+  if (items[0]?.f === "paljonko") { items[0].t = "hiư̆m lu"; items[0].k = "x"; items[0].miss = false; }
+  // olen vihainen sinulle → kâo hil kơ ih
+  for (let i = 0; i + 1 < items.length; i++) if (/^(olen|olet|on|olemme|olette|ovat|oli|olin)$/.test(items[i].f)) { const j = [i + 1, i + 2].find(k => items[k]?.f === "vihainen" || items[k]?.f === "vihaisia"); if (j && items.some(x => /^(minulle|sinulle|hanelle|meille|teille|heille)$/.test(x.f))) { items[i] = { ...items[i], t: "hil", k: "v" }; items.splice(j, 1); } }
+  // minulla on kolme lasta → hơmâo klâo čô ană
+  if (items.some(it => HAVE[it.f] || /^(minulla|sinulla|hanella|meilla|teilla|heilla) /.test(it.f))) items.forEach((it, i) => { if (it.t === "čơđai") it.t = /^(kaksi|kolme|nelja|viisi|kuusi|seitseman|kahdeksan)$/.test(items[i - 1]?.f) ? "čô ană" : "ană"; });
+  // haluan kotiin → kiăng nao pơ sang
+  for (let i = 1; i < items.length; i++) if (/^kotiin$/.test(items[i].f) && /^halua/.test(items[i - 1].f)) { items[i] = { ...items[i], t: "nao pơ sang", k: "x" }; }
   // oma lapsi = ană, lapsi yleensä = čơđai
   items.forEach((it, i) => { if (it.t === "čơđai" && (/^(laps|last).+(ni|si|nsa|mme|nne)$|^lastaan$/.test(low(it.raw)) || GEN.has(items[i - 1]?.f))) it.t = "ană"; });
   // mene kotiisi → pơ sang ih
