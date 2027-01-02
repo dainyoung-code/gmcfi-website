@@ -1676,7 +1676,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | häät | tơlơi dŏ rơkơi bơnai | Joh. 2:1 |
 | Kaana | plei Kana | Joh. 2:1 |
 | hääjuhla | tơlơi pơdŏ | Joh. 2:2 |
-| viini | tơpai boh kơƀâo | Joh. 2:3 |
+| viini | tơpai boh kơƀâo, ia tơpai | Joh. 2:3, Sananl. 31:6 |
 | viini on loppu | tơpai boh kơƀâo abih laih | Joh. 2:3 |
 | tehkää, mitä hän käskee | ngă bĕ tui hăng tơlơi Ñu pơđar | Joh. 2:5 |
 | täyttäkää ruukut vedellä | tuh pơbă bĕ ia amăng rĭm čeh | Joh. 2:7 |
@@ -3994,7 +3994,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Arki: Koti: ompelu ja kankaat (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| kehrätä lankaa | dui mơrai | 2 Moos. 35:25 |
+| kehrätä lankaa | dui mơrai, rơwơi mơrai | 2 Moos. 35:25, Sananl. 31:13 |
 | ommella, kirjailla | sĭt jă̱ | 2 Moos. 35:35 |
 | kutojat | ƀing mơñam | 2 Moos. 35:35 |
 | tehdä puutöitä | mă bruă kơyâo | 2 Moos. 35:33 |
@@ -5042,7 +5042,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | ruoka ja vaatteet riittävät meille | tơdah ƀing ta hơmâo gơnam ƀơ̆ng hăng sum ao, ƀing ta či tŭ djŏp | 1 Tim. 6:8 |
 | minä istutin, toinen kasteli | kâo pla laih pơjĕh, Apollos pruih laih ia | 1 Kor. 3:6 |
 | rakentaa talo perustukselle | pơdơ̆ng sang ƀơi atur | 1 Kor. 3:10 |
-| ahkera työssä | mă bruă laih triăng biă mă | 2 Kor. 11:23 |
+| ahkera työssä | mă bruă laih triăng biă mă, triăng mă bruă | 2 Kor. 11:23, Sananl. 31:13 |
 | tänään tai huomenna | hrơi anai ƀôdah pơgi | Jaak. 4:13 |
 | asua siellä yksi vuosi | dŏ sa thŭn pơ anih anŭn | Jaak. 4:13 |
 
@@ -7634,6 +7634,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Tuomarien kirja | Khua Phat Kơđi | Jorai Bible -sovellus |
 | Ruutin kirja | HʼRut | Jorai Bible -sovellus |
 | elokuva | phim | Jorai Bible -sovellus |
+| Sananlaskut | Pơrơtưh | Sananl. 31:1 |
 | Matteuksen evankeliumi | Mathiơ | Matt. 15:1 |
 | Luukkaan evankeliumi | Luk | Luuk. 14:1 |
 | Apostolien teot | Bruă Mơnuă | Ap. t. 19:1 |
@@ -8310,6 +8311,58 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | vanhurskaiden ylösnousemus | hrơi Ñu pơhơdip glaĭ ƀing mơnuih tơpă hơnơ̆ng | Luuk. 14:14 |
 | pitää Jeesusta tärkeimpänä | yap Kâo jing yom pơphan hloh | Luuk. 14:26 |
 | olla Jeesuksen opetuslapsi | jing hĭ ding kơna Kâo | Luuk. 14:27 |
+
+### Arki: Sananlaskut 31, koti, käsityö ja perhe (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hyvä vaimo | bơnai hơmâo kơnuih hiam klă | Sananl. 31:10 |
+| hyvä luonne | kơnuih hiam klă | Sananl. 31:10 |
+| jalokivi, kallis kivi | boh pơtâo yom biă mă | Sananl. 31:10 |
+| ahkeruus | tơlơi triăng | Sananl. 31:11 |
+| lampaanvilla | blâo triu | Sananl. 31:13 |
+| puuvilla tai pellava (kuitu) | hơmlơi kơpaih | Sananl. 31:13 |
+| käsillään, omin käsin | hăng tơngan ñu | Sananl. 31:13 |
+| kauppalaiva | sŏng prŏng sĭ mơnia | Sananl. 31:14 |
+| aamulla on vielä pimeää | hrơi mơguah ăt dŏ mơmŏt | Sananl. 31:15 |
+| valmistaa ruokaa perheelle | prap pre gơnam ƀơ̆ng kơ sang anŏ | Sananl. 31:15 |
+| antaa työtä | jao brơi bruă | Sananl. 31:15 |
+| palvelustyttö | ding kơna đah kơmơi | Sananl. 31:15 |
+| istuttaa viinitarha | pla sa boh đang boh kơƀâo | Sananl. 31:16 |
+| vahvat käsivarret | hơpăl tơngan kơtang | Sananl. 31:17 |
+| kannattava työ, työ tuottaa voittoa | bruă hơmâo kơmlai | Sananl. 31:18 |
+| käyttää lamppua | yua apui kơđen | Sananl. 31:18 |
+| kehrätä (langaksi) | wa̱i mơrai | Sananl. 31:19 |
+| värttinä, kehruupuu | gai wa̱i | Sananl. 31:19 |
+| ojentaa käsi | yơr tơbiă tơngan | Sananl. 31:20 |
+| talvi, lumen aika | bơyan hơmâo ple̱r tơpŭng | Sananl. 31:21 |
+| lämmin vaate | ao pơđao | Sananl. 31:21 |
+| pukea vaatteet | buh hơô | Sananl. 31:21 |
+| peitto, peite (sänkyyn) | abăn kơ anih pĭt | Sananl. 31:22 |
+| pellavapaita, hieno vaate | ao blâo ƀlĭ | Sananl. 31:22 |
+| arvostettu, kunnioitettu | arăng pơpŭ pơyom | Sananl. 31:23 |
+| kokouspaikka | anih pơjơnum | Sananl. 31:23 |
+| myydä kauppiaille | sĭ kơ ƀing sĭ mơnia | Sananl. 31:24 |
+| voima ja arvokkuus | tơlơi kơtang hăng tơlơi kơdrưh kơang | Sananl. 31:25 |
+| tuleva päivä, tulevaisuus | hrơi pơanăp | Sananl. 31:25 |
+| nauraa iloisesti | klao mơak | Sananl. 31:25 |
+| puhua viisaasti | pơhiăp hăng tơlơi rơgơi | Sananl. 31:26 |
+| huolehtia perheestä | ƀlơ̆ng brơi tơlơi kơƀah kiăng sang anŏ | Sananl. 31:27 |
+| laiska ihminen | pô thô alah | Sananl. 31:27 |
+| lapset kiittävät häntä | Ƀing ană bă ñu bơni kơ ñu | Sananl. 31:28 |
+| sinä olet paras kaikista | ih rơgao hĭ hloh kơ abih bang | Sananl. 31:29 |
+| äiti, sinä olet onnellinen | Ơ amĭ, mơyŭn mơak kơ ih | Sananl. 31:28 |
+| pettää ulkonäöllä, petollinen | plư pleč | Sananl. 31:30 |
+| kauneus katoaa | tơlơi hiam rô̆ jing đôč đač | Sananl. 31:30 |
+| väkevä juoma, viina | tơpai blŭk | Sananl. 31:4 |
+| ei sovi, ei ole sopivaa | ƀu năng lăp | Sananl. 31:4 |
+| unohtaa kaikki | wơr bĭt hĭ hơdôm | Sananl. 31:5 |
+| ihminen, joka on kuolemaisillaan | mơnuih jĕ či tơĭ pran | Sananl. 31:6 |
+| ei ole toivoa | ƀu hơmâo tơlơi čang rơmang | Sananl. 31:6 |
+| puhua toisen puolesta | pơhiăp djru brơi | Sananl. 31:8 |
+| ihmisen oikeudet | tơlơi dưi găl djơ̆ | Sananl. 31:8 |
+| tuomita oikein | phat kơđi djơ̆ hơnơ̆ng | Sananl. 31:9 |
+| puolustaa köyhiä | Pơgang brơi bĕ kơ tơlơi dưi găl djơ̆ ƀing ƀun rin | Sananl. 31:9 |
+| kuningas Lemuel | pơtao Lemuel | Sananl. 31:1 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
