@@ -492,7 +492,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | lopuksi | hơnăl tuč | Fil. 4:8 |
 | koska / mutta / siksi | yuakơ / samơ̆ / hơnŭn yơh | 1 Joh. 4:7, Joh. 11:10, Room. 12:1 |
 | se tarkoittaa | anŭn kiăng laĭ | Ef. 5:2 |
-| muistakaa | hơdơr bĕ | Kol. 3:24 |
+| muistakaa | hơdơr bĕ, Brơi hơdơr bĕ | Kol. 3:24, Ps. 4:3 |
 | Kristus antoi itsensä puolestamme | Ñu jao lui hĭ Ñu pô pơala kơ ƀing ta | Ef. 5:2 |
 | anteeksianto | tơlơi pap brơi | Jaak. 5:20 |
 | pysykää lujina uskossa | dŏ kơjăp bĕ amăng tơlơi đaŏ kơnang | 1 Piet. 5:9 |
@@ -7634,6 +7634,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Tuomarien kirja | Khua Phat Kơđi | Jorai Bible -sovellus |
 | Ruutin kirja | HʼRut | Jorai Bible -sovellus |
 | elokuva | phim | Jorai Bible -sovellus |
+| Psalmit | Adoh Bơni Hơơč | Ps. 4:1 |
 | Sananlaskut | Pơrơtưh | Sananl. 31:1 |
 | Matteuksen evankeliumi | Mathiơ | Matt. 15:1 |
 | Luukkaan evankeliumi | Luk | Luuk. 14:1 |
@@ -8418,6 +8419,36 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | Jumalan kaltainen | hrup hăng Ơi Adai | 1 Moos. 1:27 |
 | Jumala siunasi heidät | Ơi Adai bơni hiam kơ ƀing gơñu | 1 Moos. 1:28 |
 | hallita kaikkia eläimiä | git gai djŏp hlô mơnơ̆ng | 1 Moos. 1:28 |
+
+### Rukous: Psalmi 4 (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| vastaa minulle, kun huudan | Laĭ glaĭ kơ kâo bĕ tơdang kâo iâu kwưh Ih | Ps. 4:1 |
+| Jumala, sinä puolustat minua | Ơi Adai hơi, jing Pô pơgang kâo | Ps. 4:1 |
+| olla hädässä, olla vaikeuksissa | dŏ amăng tơlơi rŭng răng | Ps. 4:1 |
+| sinä olet auttanut minua | Ih djru laih kâo | Ps. 4:1 |
+| armahda minua, kuule rukoukseni | Pap kơ kâo đa laih anŭn hơmư̆ bĕ kơ tơlơi kâo iâu laĭ | Ps. 4:1 |
+| Herra on valinnut minut | Yahweh hơmâo ruah mă laih kâo | Ps. 4:3 |
+| uskollinen palvelija | ding kơna tŏng ten | Ps. 4:3 |
+| Herra kuulee, kun huudan | Ñu hơmư̆ kâo tơdang kâo iâu kwưh Ñu | Ps. 4:3 |
+| uhratkaa oikeita uhreja | Pơyơr bĕ khul gơnam pơyơr djơ̆ lăp kơ Yahweh | Ps. 4:5 |
+| luottakaa häneen | đaŏ kơnang bĕ kơ Ñu | Ps. 4:5 |
+| anna kasvojesi loistaa meille | Brơi bĕ ƀô̆ mơta Ih pơčrang hiam klă ƀơi ƀing gơmơi | Ps. 4:6 |
+| milloin sinä siunaat meitä? | hơbĭn Ih či pha brơi kơ ƀing gơmơi tơlơi bơni hiam dơ̆ng lĕ? | Ps. 4:6 |
+| täyttää sydän ilolla | pơbă hĭ laih amăng pran jua kâo hăng tơlơi hơ̆k mơak | Ps. 4:7 |
+| menen nukkumaan rauhassa | kâo dưi nao pĭt rơnŭk rơnua | Ps. 4:8 |
+| sinä yksin, Herra | kơnơ̆ng hơjăn Ih yơh, Ơ Yahweh hơi | Ps. 4:8 |
+| sinä varjelet minut turvassa | Pô răk wai kâo rơnŭk rơnua klă tu̱m | Ps. 4:8 |
+
+### Arki: Psalmi 4, levätä ja ajatella (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| turhat asiat | tơlơi đôč đač | Ps. 4:2 |
+| valhe, petos | tơlơi pleč ƀlŏr | Ps. 4:2 |
+| jos olet vihainen | Tơdah ih hil | Ps. 4:4 |
+| mennä makuulle, mennä nukkumaan | nao đih pĭt | Ps. 4:8 |
+| ajattele tarkasti | pơmĭn dơlăm bĕ | Ps. 4:4 |
+| on paljon riisiä ja viiniä | hơmâo pơdai laih anŭn ia boh kơƀâo rơbeh rơbai | Ps. 4:7 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
