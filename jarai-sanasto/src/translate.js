@@ -48,13 +48,14 @@ const sameLetters = (key, raw, n) => !/[äö]/.test(raw) || INDEX.f.get(key).som
 function guess(word, raw) {
   const plain = word.replace(/ko$/, ""); // oletko → olet
   for (const w of [word, plain]) { if (FI[w]) return FI[w]; if (w !== word && INDEX.f.has(w)) return w; }
-  if (word.length < 5 || NO_GUESS.test(word)) return null;
+  if (word.length < 4 || NO_GUESS.test(word)) return null;
   // Ensin oikea taivutus (pisin vartalo), sitten pelkkä samanlainen alku.
   for (let n = word.length; n > 2; n--) for (const kind of ["n", "v"]) {
     if (!fits(kind, word.slice(n))) continue;
     const hit = (STEMS.get(kind + word.slice(0, n)) || []).find(k => sameLetters(k, nfc(raw), Math.min(n, k.length) - 2));
     if (hit) return hit;
   }
+  if (word.length < 5) return null;
   let best = null, top = 0;
   for (const k of WORD_LIST) {
     let n = 0;
