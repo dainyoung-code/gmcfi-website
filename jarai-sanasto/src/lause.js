@@ -31,7 +31,7 @@ function prep(it) {
   const f = low(it.raw).replace(/(ni|si|nsa|nsä|mme|nne)$/, "").replace(/(lle|ssa|ssä|sta|stä|lta|ltä|lla|llä)(en|an|än)$/, "$1"), base = bases(it);
   const is = s => base.some(b => s.has(b));
   if (!it.p.guessed) return null;
-  if (/^koti|^koton/.test(f) && !/(sta|lta)$/.test(f)) return /(in|na|ona|ssa)$/.test(f) ? "pơ" : null;
+  if (/^koti|^koton/.test(f) && !/(sta|lta)$/.test(f)) return /(ii|in|na|ona|ssa)$/.test(f) ? "pơ" : null;
   if (/(ssa|ssä)$/.test(f)) return "amăng";
   if (base.some(b => fold(f) === b + "ta" || (/nen$/.test(b) && fold(f) === b.slice(0, -3) + "sta")) || f === "lasta") return null; // partitiivi: sairasta, naista
   if (/(sta|stä|lta|ltä)$/.test(f)) return "mơ̆ng";
@@ -86,6 +86,14 @@ export function inOrder(parts, short, question) {
     if (it.f === "jaa" && i === 0 && n) verb("dŏ");
     if (it.f === "nain" && n && (n.k === "n" || n.k === "a" || n.f in PRON)) { verb("ƀuh"); it.p = { ...it.p, guessed: true }; }
   });
+  items.slice(0, -1).forEach(it => { it.t = it.t.replace(/( lĕ| hă| mơ̆)?\?$/, ""); }); // kysymyksen merkki vain loppuun
+  // oma lapsi = ană, lapsi yleensä = čơđai
+  items.forEach((it, i) => { if (it.t === "čơđai" && (/^(laps|last).+(ni|si|nsa|mme|nne)$|^lastaan$/.test(low(it.raw)) || GEN.has(items[i - 1]?.f))) it.t = "ană"; });
+  // mene kotiisi → pơ sang ih
+  items.forEach(it => { const m = low(it.raw).match(/^kotii(ni|si|nsa|mme|nne)$/); if (m) { it.t = "pơ sang " + { ni: "kâo", si: "ih", nsa: "ñu", mme: "ƀing gơmơi", nne: "ƀing gih" }[m[1]]; it.k = "x"; it.miss = false; } });
+  if (items.some(it => HAVE[it.f] || /^(minulla|sinulla|hanella|meilla|teilla|heilla) /.test(it.f))) items.forEach(it => { if (/^aika(a)?$/.test(it.f)) { it.t = "wăn"; it.miss = false; } }); // minulla on aikaa = hơmâo wăn
+  // en ole vielä syönyt → kâo aka ƀu ƀơ̆ng ôh
+  items.forEach((it, i) => { if (it.f in NEG && /^(ole viela|viela ole)$/.test(items.slice(i + 1, i + 3).map(x => x.f).join(" ")) && items[i + 3]?.k === "v") { it.aka = true; items.splice(i + 1, 2); } });
   // Verbissä on jo sama sana: leipoa leipää = ŏm ƀañ tơpŭng, salata asia = pơdŏp tơlơi
   for (let i = items.length - 1; i > 0; i--) if (items[i].k === "n" && items[i - 1].k === "v" && !items[i].miss && items[i - 1].t.endsWith(" " + items[i].t)) items.splice(i, 1);
   // Kiinteät parit: teen työtä = mă bruă, sataa vettä = hơjan, anna meille anteeksi = pap brơi kơ ƀing gơmơi
@@ -149,7 +157,7 @@ function oneClause(c, question) {
     // kieltosana: en tule → kâo ƀu rai ôh
     if (it.f in NEG && c.length > 1) {
       if (NEG[it.f] && !res.some(x => x.t === NEG[it.f] || PRON[x.f] === NEG[it.f])) res.push({ t: NEG[it.f] });
-      if (!res.some(x => /^ƀu /.test(x.t))) res.push({ t: "ƀu" });
+      if (!res.some(x => /^ƀu /.test(x.t))) res.push({ t: it.aka ? "aka ƀu" : "ƀu" });
       neg = hasSubj = true; tail = ["ôh"];
       continue;
     }
@@ -159,7 +167,7 @@ function oneClause(c, question) {
     // kenen talo → sang hlơi
     if (it.f === "kenen" && next?.k === "n") { res.push(next, { t: "hlơi" }); i++; continue; }
     // talossa on kolme huonetta → amăng sang hơmâo klâo adŭ
-    if (/^(on|oli)$/.test(it.f) && i === 1 && c[0].k === "n" && local(c[0]) && next) { res.push({ ...it, k: "v", t: "hơmâo" }); continue; }
+    if (/^(on|oli)$/.test(it.f) && i === 1 && c[0].k === "n" && local(c[0]) && next) { if (next.k === "a" && i + 2 === c.length) continue; res.push({ ...it, k: "v", t: "hơmâo" }); continue; }
     const post = next && POST.test(low(next.raw)) && !next.miss;
     if (post && (GEN.has(it.f) || it.k === "n")) { res.push(next, ...(GEN.has(it.f) ? [{ t: PRON[it.f] }] : noun(it, false))); i++; continue; }
     if (POST.test(low(it.raw)) && !it.miss && /(ni|si|mme|nne)$/.test(low(it.raw))) { res.push(it, { t: { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih" }[low(it.raw).match(/(ni|si|mme|nne)$/)[1]] }); continue; }
@@ -189,8 +197,8 @@ function oneClause(c, question) {
         else if (i === 0 && !isBase && !/(ko|kö|i|nut|nyt|vat|vät|ella|ellä|illa|illä|oida|öidä|[^v]aa|ää|ea|eä|ia|iä|ua|yä|oa)$/.test(low(it.raw)) && !/^(on|oli)$/.test(it.f)) tail = ["bĕ"];
       }
       if (first && /(ko|kö)$/.test(low(it.raw)) && !ask && !neg) tail.push("hă");
-      const done = /^(olen|olet|on|olemme|olette|ovat|ole|oli|olivat)$/.test(it.f) && c.slice(i + 1, i + 4).some(x => x.k === "v" && /(nut|nyt|neet|lut|lyt|leet|ssut|ssyt|sseet|rrut)$/.test(low(x.raw)));
-      if (done) { if (!neg) { res.push({ ...it, k: "x", t: "hơmâo" }); tail.push("laih"); } continue; }
+      const done = /^(olenko|oletko|onko|olemmeko|oletteko|ovatko|olen|olet|on|olemme|olette|ovat|ole|oli|olivat)$/.test(it.f) && c.slice(i + 1, i + 4).some(x => x.k === "v" && /(nut|nyt|neet|lut|lyt|leet|ssut|ssyt|sseet|rrut)$/.test(low(x.raw)));
+      if (done) { if (!neg) { if (next && SUBJ.has(next.f) && !hasSubj) { res.push(next); hasSubj = true; c.splice(i + 1, 1); } res.push({ ...it, k: "x", t: "hơmâo" }); tail.splice(tail.includes("hă") ? tail.indexOf("hă") : tail.length, 0, "laih"); } continue; }
       // olla + paikka → dŏ
       if (/^(olen|olet|on|olemme|olette|ovat|oli|olin|ole|olenko|oletko|onko)$/.test(it.f) && (c.slice(0, i).some(x => x.f === "missa") || (next && ((next.k !== "a" && local(next) && !/(sta|stä)$/.test(low(next.raw))) || c.slice(i + 1).some(x => /^kanssa/.test(x.f)) || /^(täällä|siellä|tässä|missä)/.test(low(next.raw)))))) { res.push({ ...it, t: "dŏ" }); continue; }
     }
@@ -207,7 +215,7 @@ function oneClause(c, question) {
 // äitini → amĭ kâo (omistusliite)
 const lead = it => { const t = it.p && prep(it); return t ? [{ t }] : []; };
 function noun(it, withPrep = true) {
-  const m = low(it.raw).match(/(ni|si|mme|nne)$/), base = it.p.words[0] && fold(it.p.words[0].fi);
-  const own = m && it.t !== "tơdruă" && it.p.guessed && base !== it.f ? { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih" }[m[1]] : null;
+  const m = low(it.raw).match(/(ni|si|mme|nne|nsa|nsä)$/), base = it.p.words[0] && fold(it.p.words[0].fi);
+  const own = m && it.t !== "tơdruă" && it.p.guessed && base !== it.f ? { ni: "kâo", si: "ih", mme: "ƀing gơmơi", nne: "ƀing gih", nsa: "ñu", "nsä": "ñu" }[m[1]] : null;
   return [...(withPrep ? lead(it) : []), it, ...(own ? [{ t: own }] : [])];
 }
