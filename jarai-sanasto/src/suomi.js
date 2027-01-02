@@ -1,6 +1,9 @@
 // Suomen taivutetut muodot ja synonyymit → sanaston oma sana (vasen puoli on sanaston suomi-sarakkeesta).
 // Muotoa käytetään vain, jos sanastossa ei ole sanaa itsellään. Jos vasenta sanaa ei ole sanastossa, rivi jää pois.
 export const FORMS = {
+  "turvapaikka": "turvani turvamme turvasi",
+  "aloittaa": "aloitetaan aloitetaanko",
+  "riidellä": "riitelevät riitelen riitelee riitelemme riiteli riitelivät",
   "luvata": "lupaan lupaat lupaa lupaamme lupaavat lupasi lupasin luvannut",
   "ihmetellä": "ihmettelen ihmettelee ihmettelevät ihmetteli ihmettelivät",
   "vaikeus": "ongelma ongelmaa ongelman ongelmia ongelmat",
