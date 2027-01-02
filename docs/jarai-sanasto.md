@@ -7622,6 +7622,19 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | olla auki, avautua | pŏk hĭ | Ap. t. 16:26 |
 | olla lukossa, lukittu | krư̆ kăl | Joh. 20:19 |
 
+### Raamatun kirjat (käyttäjän kuvakaappauksesta 2.1.2027)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| 1. Mooseksen kirja (alku) | Čơdơ̆ng Phŭn | Jorai Bible -sovellus |
+| 2. Mooseksen kirja (lähtö) | Tơbiă | Jorai Bible -sovellus |
+| 3. Mooseksen kirja | Lêwi | Jorai Bible -sovellus |
+| 4. Mooseksen kirja (laskeminen) | Yap | Jorai Bible -sovellus |
+| 5. Mooseksen kirja (laki) | Juăt | Jorai Bible -sovellus |
+| Joosuan kirja | Yôsua | Jorai Bible -sovellus |
+| Tuomarien kirja | Khua Phat Kơđi | Jorai Bible -sovellus |
+| Ruutin kirja | HʼRut | Jorai Bible -sovellus |
+| elokuva | phim | Jorai Bible -sovellus |
+
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
 
