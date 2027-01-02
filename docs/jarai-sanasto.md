@@ -610,7 +610,7 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 ### Arki: Tunteet (luettu suoraan JBSV14:stä)
 | Suomi | Jarai | Kohta |
 |---|---|---|
-| iloinen | mơak | Joh. 11:15 |
+| iloinen | mơak, hơ̆k | Joh. 11:15, Ps. 100:1 |
 | surullinen | rơngot hơning | Mark. 10:22 |
 | vihainen | hil | Luuk. 15:28 |
 | peloissaan | huĭ | Matt. 28:4 |
@@ -6985,6 +6985,199 @@ Luettu luku kerrallaan. Koko Raamattua ei ole luettu; luettujen lukujen lista on
 | inhota | hơƀak jrak | Hes. 6:9 |
 | piiritysvalli | bơnư̆ toa | Jer. 6:6 |
 | aavikko | tơdron tač | Hoos. 2:12 |
+
+### Pikkusanat: perussanoja lauseista (ihmiset ja perhe) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| isä | ama | 1 Moos. 22:7 |
+| äiti | amĭ | Ef. 6:1 |
+| isoisä, esi-isä | ơi | Joh. 4:20 |
+| nainen, naispuolinen (sanan edessä) | đah kơmơi | 2 Kun. 5:2 |
+| mies, miespuolinen (sanan edessä) | đah rơkơi | 5 Moos. 22:5 |
+| muut ihmiset, joku (tekijää ei sanota) | arăng | Sananl. 17:19 |
+| ystävä | gơyut | 1 Joh. 4:7 |
+| ihmiskunta | mơnuih mơnam | 1 Sam. 16:7 |
+| nuori ihminen | hlak ai | Saarn. 11:10 |
+| köyhä | ƀun rin | Mark. 10:21 |
+
+### Pikkusanat: perussanoja lauseista (usko) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| uskoa | đaŏ | Ap. t. 20:7 |
+| henki, sielu | bơngăt | Room. 1:13 |
+| ylistää, kiittää | hơơč | Ps. 139:14 |
+| kumartaa, tervehtiä | kơkuh | Luuk. 1:28 |
+| pyytää hartaasti, anoa | kwưh | Fil. 4:6 |
+| toivo, toivoa | čang rơmang | Room. 15:13 |
+| rauha, rauhallinen | rơno̱m | Ps. 34:14 |
+| rauhassa, turvassa | rơnua | Ps. 4:8 |
+| liitto, liittyä yhteen | pơgop | 1 Joh. 1:3 |
+| kunnia, maine | ang | Luuk. 2:14 |
+| laki, käsky, tapa | juăt | Joh. 13:34 |
+| oikeamielinen, vanhurskas | hơnơ̆ng | Matt. 9:13 |
+| kokoontua | pơjơnum | Ap. t. 1:6 |
+| uhrata, antaa lahjaksi | pơyơr | 2 Kor. 9:5 |
+| kaste | baptem | Joh. 1:26 |
+
+### Pikkusanat: perussanoja lauseista (tekeminen) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kävellä | rơbat | 1 Moos. 33:13 |
+| maata, käydä makuulle | đih | 5 Moos. 6:7 |
+| levätä, lopettaa | pơdơi | Esra 4:21 |
+| pudota, kaatua | lê̆ | Ap. t. 20:9 |
+| kertoa | ruai | Sananl. 30:4 |
+| alkaa | čơdơ̆ng | 1 Moos. 17:17 |
+| rakentaa | pơdơ̆ng | Matt. 7:24 |
+| tehdä, valmistaa | pơkra | 2 Moos. 5:7 |
+| valmistella | prap pre | Joh. 14:2 |
+| pestä | rao | Joh. 13:5 |
+| pitää kädessä, pitää kiinni | djă̱ | 2 Moos. 16:23 |
+| säilyttää, panna talteen | pioh | Saarn. 2:6 |
+| jättää, antaa olla | lui | Ap. t. 5:38 |
+| antaa (jonkun) hoitoon, luovuttaa | jao | 1 Sam. 1:28 |
+| reisi | pha | 2 Kun. 4:20 |
+| saada, ottaa vastaan | tŭ | Joh. 1:12 |
+| toivottaa tervetulleeksi | ju̱m | Joh. 1:12 |
+| laskea (numeroita) | yap | 3 Moos. 25:27 |
+| vetää, johdattaa | dui | Ap. t. 7:58 |
+| ylittää, kulkea läpi | găn | 2 Moos. 14:22 |
+| kulkea ympäriinsä | hyu | Ps. 107:4 |
+| käydä vierailulla | čuă | Ps. 41:6 |
+| leikkiä, olla kylässä | ngui | Sak. 8:5 |
+| kantaa (raskasta) | glăm | Neh. 4:10 |
+| särkyä | pơčah | Ap. t. 27:44 |
+| kadota, olla kadoksissa | rơngiă | Luuk. 15:4 |
+| unohtaa | wơr bĭt | Ps. 103:2 |
+| olla hereillä | mơdưh | Luuk. 12:39 |
+| yrittää, ponnistella | gir | Room. 2:7 |
+| suojella, puolustaa | pơgang | Ps. 84:11 |
+| vartioida, paimentaa | wai | 1 Sam. 16:11 |
+| hoitaa, säilyttää | răk | 1 Moos. 41:49 |
+| ruokkia, kasvattaa | rong | 2 Sam. 12:3 |
+| kuulua jollekin | lŏm kơ | Jes. 43:1 |
+| ilmoittaa, tiedottaa | pơthâo | Kol. 4:7 |
+| heittää verkko, kalastaa | trah | Luuk. 5:4 |
+| syödä riisiä, aterioida | huă | Ap. t. 1:4 |
+| käyttää | yua | 2 Tim. 3:16 |
+| tuntea (joku) | krăn | Ps. 139:1 |
+| ymmärtää | hluh | Sananl. 3:13 |
+
+### Pikkusanat: perussanoja lauseista (ominaisuudet) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| kipeä, kipu | ruă | Luuk. 4:40 |
+| kuume, sairas | duăm | Luuk. 4:39 |
+| heikko, hento | tơdu | Room. 8:26 |
+| surra | hơning | 1 Tess. 4:13 |
+| huolestunut | ƀlơ̆ng | 1 Piet. 5:7 |
+| levoton, sekava | rŭng | Est. 3:15 |
+| hauska, mukava | mơai | Sananl. 15:13 |
+| vaikea | tơnap | Sananl. 25:3 |
+| luja, kestävä | kơjăp | 2 Tim. 2:1 |
+| suora, oikeudenmukainen | tơpă | Ap. t. 9:11 |
+| selvä, selvästi | rơđah | Mark. 7:35 |
+| kirkas, valoisa | bơngač | 2 Moos. 34:29 |
+| pimeä | kơnăm | Luuk. 12:54 |
+| illalla pimeä, hämärä | mơmŏt | Luuk. 24:29 |
+| kylmä | rơŏt | Sananl. 25:13 |
+| hiljaa, vaiti | rơiăt | Saarn. 3:7 |
+| tyyni, rauhallisesti | hơđơ̆ng | Ps. 77:6 |
+| kallis, arvokas | yom | 1 Piet. 1:19 |
+| hyvä, selkeä | klă | Ps. 100:5 |
+| köyhä, vailla oleva | kơƀah | Fil. 4:6 |
+| matala, lyhyt | be̱r | 2 Moos. 28:42 |
+| samanlainen | hrup | 1 Moos. 11:6 |
+| tuoksu, haju | ƀâo | 2 Moos. 16:20 |
+
+### Pikkusanat: perussanoja lauseista (aika, määrä ja paikka) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| tunti, kellonaika | mông | Ap. t. 3:1 |
+| vuodenaika, kausi | bơyan | 1 Moos. 8:22 |
+| huominen | pơgi | Ruut 3:13 |
+| ennen, edellä, viime | hlâo | 2 Kor. 8:10 |
+| myöhemmin, jälkeen | tơdơi | Joh. 21:1 |
+| kauan, pitkään | sui | 1 Moos. 46:29 |
+| kerta (kuinka monta kertaa) | wơ̆t | Matt. 18:21 |
+| jokainen, joka | rĭm | Ap. t. 2:47 |
+| kuinka monta | hơdôm | 1 Moos. 47:8 |
+| kaikki, koko joukko | bang | 2 Sam. 18:28 |
+| liian | đơi | Sananl. 25:16 |
+| enemmän, enemmän kuin | hloh | Ps. 19:10 |
+| järjestysluvun merkki (tal dua = toinen) | tal | Joh. 21:14 |
+| sata (sanan osa) | rơtuh | Tuom. 7:6 |
+| tuhat (sanan osa) | rơbâo | Joh. 6:10 |
+| ensimmäinen | blung hlâo | Ilm. 2:4 |
+| tuo tuolla (kaukana) | adih | 2 Kun. 4:25 |
+| edessä | anăp | Jer. 36:22 |
+| tulevaisuudessa, eteenpäin | pơanăp | Sananl. 4:25 |
+| ympäri | dar | Ps. 128:3 |
+| keskellä | tŏng krah | 1 Moos. 6:16 |
+| yhdessä, kaikki koolla | hơbĭt | Ap. t. 2:42 |
+| mikä, mikä niistä (kysymys) | pă | Luuk. 10:26 |
+| miten, kuinka | hiư̆m | 1 Moos. 15:8 |
+| kysymyksen loppusana (onko?) | hă | 1 Kun. 20:32 |
+| pyynnön loppusana (ole kiltti) | đa | 2 Kun. 6:26 |
+| ihan vain, pelkkä | đôč | 2 Kun. 8:13 |
+| ääni; hengitys; mieli | jua | 1 Kun. 17:17 |
+| sana, ääni | hiăp | 1 Kor. 14:19 |
+
+### Pikkusanat: perussanoja lauseista (esineet ja luonto) (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| hedelmä; pyöreä esine | boh | Luuk. 13:6 |
+| leipä, kakku | ƀañ | Sananl. 17:1 |
+| hunaja, mehiläinen | hơni | Mark. 1:6 |
+| maa, maan pinta | tơnah | Joona 1:9 |
+| pelto, viljelys | hơma | Sananl. 31:16 |
+| maa, valtio | čar | Matt. 28:19 |
+| meri | rơsĭ | 2 Moos. 14:22 |
+| ranta, reuna | ha̱ng | Joh. 6:25 |
+| olento, eläin | mơnơ̆ng | 1 Moos. 6:20 |
+| keppi, tikku | gai | 2 Moos. 4:2 |
+| köysi, naru | hrĕ | Hes. 47:3 |
+| kärryt, vaunut, ajoneuvo | rơdêh | 2 Moos. 14:6 |
+| vaatteet, housut | sum | Matt. 25:36 |
+| hinta, arvo | nua | 3 Moos. 25:27 |
+| tyvi, alku, puun runko | phŭn | Jes. 11:1 |
+| oikeusasia, riita | kơđi | Ap. t. 25:5 |
+
+### Pikkusanat: lyhyet muodot (luettu suoraan JBSV14:stä)
+| Suomi | Jarai | Kohta |
+|---|---|---|
+| odottaa (lyhyt muoto) | tơguan | Mark. 15:36 |
+| valita (lyhyt muoto) | ruah | Ef. 1:4 |
+| lohduttaa (lyhyt muoto) | pơjuh | Saarn. 4:1 |
+| kunnioittaa (lyhyt muoto) | pơpŭ | Ps. 100:2 |
+| autuas, onnellinen (lyhyt muoto) | mơyŭn | Matt. 5:3 |
+| väsynyt (lyhyt muoto) | gleh | Joh. 4:6 |
+| surullinen (lyhyt muoto) | rơngot | 1 Moos. 34:7 |
+| kivi (lyhyt muoto) | pơtâo | 1 Aik. 29:2 |
+| joki (lyhyt muoto) | krong | Jes. 41:18 |
+| sade (lyhyt muoto) | hơjan | Sananl. 27:15 |
+| lintu (lyhyt muoto) | čim | 1 Kun. 17:4 |
+| kasvot (lyhyt muoto) | ƀô̆ | 1 Sam. 5:3 |
+| viinirypäle (lyhyt muoto) | kơƀâo | Matt. 26:29 |
+| pestä kasvot (lyhyt muoto) | pač | 1 Moos. 43:31 |
+| seurata, jatkaa, lisäksi | tui | 1 Moos. 44:4 |
+| mieli, voima | pran | Joh. 21:17 |
+| aina, ikuisesti (lyhyt muoto) | hlŏng | Ps. 121:8 |
+| samoin, kuten | kar | 1 Kor. 15:52 |
+| keho, vartalo | jan | Ef. 4:12 |
+| enää (kieltolauseessa) | tah | Saarn. 12:3 |
+| nainen (lyhyt muoto) | kơmơi | 5 Moos. 22:5 |
+| toivoa, luottaa (lyhyt muoto) | rơmang | 1 Piet. 1:3 |
+| toivoa, odottaa innolla | čang | Job 7:2 |
+| varoa, olla varovainen | răng | Kol. 2:8 |
+| talonväki, oma | anŏ | 2 Moos. 22:9 |
+| kuulua, olla jonkun oma | lŏm | Laul. l. 7:10 |
+| keskellä (lyhyt muoto) | tŏng | 1 Moos. 6:16 |
+| ystävyys, kaveri | gơyâo | Luuk. 15:6 |
+| mitään (kieltolauseessa) | gĕt | Luuk. 22:35 |
+| unohtaa (lyhyt muoto) | wơr | 1 Moos. 40:23 |
+| valmistella (lyhyt muoto) | prap | Jes. 40:3 |
+| enkeli (lyhyt muoto) | ling jang | Ilm. 19:17 |
 
 ### Epävarmat (älä käytä tarkistamatta)
 esimerkki = tơlơi hơmutu
